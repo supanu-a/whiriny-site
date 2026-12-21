@@ -9,7 +9,7 @@
 <meta property="og:title" content="'천사의 몫'은 정말 오래된 전통일까 · 위스키 인문학">
 <meta property="og:description" content="오크통에서 사라지는 술, 그 이름의 정체">
 <meta property="og:locale" content="ko_KR">
-<meta name="theme-color" content="#1a120d">
+<meta name="theme-color" content="#f3ecdd">
 <!-- GA4: 측정 ID를 받으면 아래 따옴표 안에만 넣으면 돼요. 비어 있으면 gtag.js를 불러오지 않아요. -->
 <script>
   const GA4_ID = "G-TL0P00GGMT";
@@ -26,147 +26,206 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@300;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#1a120d; --bg2:#241913; --panel:rgba(255,240,220,.05);
-  --cream:#f0e6d6; --muted:#b9a891; --gold:#e8b56a; --line:rgba(232,181,106,.28);
+  --paper:#f3ecdd; --paper2:#fbf7ee; --ink:#141210; --soft:#4a443d; --red:#d42a1f;
+  --line:3px solid var(--ink);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%; overflow-x:hidden}
 body{
-  margin:0; color:var(--cream);
-  background:radial-gradient(ellipse at 50% 20%, #2e2018 0%, var(--bg) 60%) fixed, var(--bg);
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   font:16px/1.75 "Noto Sans KR", system-ui, -apple-system, sans-serif;
   word-break:keep-all; overflow-wrap:anywhere;
 }
-a{color:var(--gold)}
-.wrap{max-width:640px; margin:0 auto; padding:0 20px}
-.topbar{display:flex; justify-content:space-between; align-items:center; padding:18px 0 12px; border-bottom:1px solid var(--line); font-size:13px; font-weight:700; color:var(--gold); letter-spacing:.02em}
-.serif{font-family:"Noto Serif KR", "Nanum Myeongjo", serif; font-weight:300}
-.g{color:var(--gold)}
-b,strong{color:var(--gold); font-weight:700}
+a{color:var(--ink); text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:3px}
+.wrap{max-width:620px; margin:0 auto; padding:0 16px 8px}
+.display{font-family:"Black Han Sans", "Noto Sans KR", sans-serif; font-weight:400; letter-spacing:-.01em}
+.hand{font-family:"Gaegu", "Noto Sans KR", cursive}
+.red{color:var(--red)}
+b,strong{font-weight:900}
+strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)}
+
+/* 상단 띠 */
+.mast{display:flex; align-items:center; justify-content:space-between; margin:16px 0 18px; padding:8px 12px; background:var(--ink); color:var(--paper)}
+.mast .display{font-size:18px}
+.mast .hand{font-size:16px; font-weight:700}
+
+/* 패널(만화 컷) */
+.panel{position:relative; background:var(--paper2); border:var(--line); box-shadow:6px 6px 0 var(--ink); padding:22px 18px 20px; margin:0 6px 26px 0}
+.tag{position:absolute; top:-3px; left:-3px; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; padding:3px 10px; letter-spacing:.06em}
+.no{position:absolute; top:-3px; right:-3px; background:var(--paper2); border:var(--line); font-size:12px; font-weight:700; padding:1px 8px}
+.panel h2{font-size:clamp(26px, 7.4vw, 34px); line-height:1.3; margin:10px 0 14px}
+.panel p{margin:0 0 12px}
+.stamp{display:inline-block; color:var(--red); border:3px solid var(--red); padding:2px 12px 0; transform:rotate(-4deg); font-family:"Black Han Sans", sans-serif; font-size:18px; letter-spacing:.04em; margin:6px 0 4px}
+.narr{background:#efe3c8; border:var(--line); padding:6px 12px; display:inline-block; font-size:14px; font-weight:700; margin-bottom:10px}
+.caption{border:var(--line); background:var(--paper); padding:12px 14px; margin-top:14px; font-size:15px}
+.caption.red{border-color:var(--red); color:var(--red); font-weight:700; background:#fff6f2}
+
+/* 말풍선 */
+.bubble{position:relative; background:#fff; border:var(--line); border-radius:26px; padding:16px 18px; margin:14px 0 26px; font-size:22px; line-height:1.45}
+.bubble::after{content:""; position:absolute; left:34px; bottom:-20px; width:26px; height:20px; background:#fff; border-right:var(--line); border-bottom:var(--line); transform:skewX(-35deg); border-bottom-right-radius:4px}
+.bubble.small{font-size:18px; margin-bottom:22px}
 
 /* 표지 */
-.cover{padding:56px 0 40px; position:relative; overflow:hidden}
-.cover::after{content:""; position:absolute; right:-40px; top:20px; width:180px; height:180px; border:1px solid var(--line); border-radius:50%; pointer-events:none}
-.pill{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--gold); border:1px solid var(--line); border-radius:999px; padding:3px 12px}
-.cover h1{font-size:clamp(32px, 9vw, 48px); line-height:1.3; margin:20px 0 24px}
-.sub{border-left:3px solid var(--gold); padding-left:14px; font-size:17px; color:var(--cream)}
+.cover{padding-top:30px}
+.cover h1{font-size:clamp(40px, 12vw, 60px); line-height:1.12; margin:14px 0 12px}
+.cover h1 .u{color:var(--red); position:relative; white-space:nowrap}
+.cover h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.02em; height:.12em; background:var(--red)}
+.cover .sub{font-size:17px; font-weight:700}
+.art{display:block; width:100%; height:auto; margin:8px 0 0}
 
-/* 카드 */
-.card{padding:36px 0 32px; border-top:1px solid var(--line)}
-.card .meta{display:flex; justify-content:space-between; font-size:12px; color:var(--muted); letter-spacing:.06em; margin-bottom:14px}
-.card h2{font-size:clamp(24px, 6.6vw, 32px); line-height:1.4; margin:6px 0 18px}
-.card p{margin:0 0 14px}
-.kicker{font-size:13px; font-weight:700; color:var(--gold)}
-.myth{background:var(--panel); border-radius:16px; padding:22px 20px 18px; margin:14px 0 22px}
-.myth .q{font-size:40px; line-height:.6; color:var(--gold); font-family:Georgia, serif}
-.myth p{font-size:20px; line-height:1.6; margin:10px 0 0}
-.turn{font-size:17px}
-.keybox{border:1px solid var(--gold); border-radius:14px; padding:16px 18px; color:var(--gold); font-weight:700; margin-top:18px}
-.quote{border-left:3px solid var(--line); padding:4px 0 4px 16px; color:var(--muted); margin-top:18px}
-.big{font-size:clamp(64px, 22vw, 104px); line-height:1; color:var(--gold); margin:10px 0 6px}
-.btnlike{display:inline-block; border:1px solid var(--line); border-radius:999px; padding:8px 18px; font-size:14px; color:var(--cream); margin-top:8px}
-.sign{text-align:right; color:var(--gold); font-weight:700; font-size:14px; margin-top:20px}
+/* 숫자 컷 */
+.num{background:var(--paper2) radial-gradient(rgba(212,42,31,.22) 1.4px, transparent 1.6px) 0 0/10px 10px}
+.big{font-family:"Black Han Sans", sans-serif; font-size:clamp(96px, 34vw, 150px); line-height:.95; color:var(--red); -webkit-text-stroke:2px var(--ink); margin:6px 0 4px}
+.row{display:flex; gap:12px; align-items:stretch; margin:12px 0 14px}
+.mini{flex:1; border:var(--line); background:#fff; padding:10px 12px}
+.mini .display{font-size:36px; line-height:1.05}
+.mini small{display:block; font-size:13px; color:var(--soft); font-weight:700}
 
-/* 확장 글 */
-.essay{padding:44px 0 20px; border-top:1px solid var(--line)}
-.essay h2{font-size:clamp(22px, 6vw, 28px); line-height:1.45; margin:8px 0 22px}
-.essay p{margin:0 0 18px}
-.glossary{list-style:none; padding:0; margin:28px 0 0; display:grid; gap:12px}
-.glossary li{background:var(--panel); border-radius:12px; padding:14px 16px}
-.glossary dt, .glossary .term{color:var(--gold); font-weight:700}
-.sources{padding:36px 0 20px; border-top:1px solid var(--line); font-size:14px}
-.sources ol{padding-left:20px; margin:12px 0}
-.sources li{margin-bottom:8px}
-.sources .extra{color:var(--muted); font-size:13px}
+/* 마무리 컷 */
+.btnlike{display:inline-block; border:var(--line); border-radius:999px; padding:6px 18px; font-weight:700; background:#fff; box-shadow:3px 3px 0 var(--ink); margin-top:6px}
+.sign{text-align:right; font-weight:900; margin-top:16px}
+
+/* 확장 글: 내레이션 박스 */
+.essay-head{margin:40px 0 16px}
+.essay-head h2{font-size:clamp(24px, 6.8vw, 30px); line-height:1.35; margin:8px 0 0}
+.essay-head h2 span{display:block; color:var(--red); font-size:.72em; margin-top:6px}
+.box{background:#efe3c8; border:var(--line); padding:16px 16px 4px; margin:0 6px 16px 0; box-shadow:4px 4px 0 var(--ink)}
+.box p{margin:0 0 12px}
+.gloss{display:grid; gap:12px; margin:22px 0 30px}
+.gloss div{border:var(--line); background:var(--paper2); padding:12px 14px}
+.gloss b{display:block; color:var(--red)}
+
+/* 출처 */
+.sources{font-size:14px}
+.sources ol{padding-left:22px; margin:8px 0 12px}
+.sources li{margin-bottom:6px}
+.sources .extra{color:var(--soft); font-size:13px; margin:0}
 
 /* 다음 주제 */
-.next{padding:40px 0 30px; border-top:1px solid var(--line)}
-.next h2{font-size:22px; margin:6px 0 18px}
-.topic{display:block; width:100%; text-align:left; background:var(--panel); color:var(--cream); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:12px; font:inherit; cursor:pointer}
-.topic:hover,.topic:focus-visible{border-color:var(--gold); outline:none}
-.topic small{display:block; color:var(--muted); font-size:13px; margin-top:2px}
-.notice{display:none; border:1px solid var(--gold); border-radius:14px; padding:16px 18px; margin-top:6px}
+.next h2{margin-bottom:16px}
+.topic{display:block; width:100%; text-align:left; background:#fff; color:var(--ink); border:var(--line); box-shadow:4px 4px 0 var(--ink); padding:14px 16px; margin:0 0 14px; font:inherit; font-weight:700; font-size:17px; cursor:pointer; transition:transform .08s, box-shadow .08s}
+.topic small{display:block; font-weight:400; font-size:14px; color:var(--soft); margin-top:2px}
+.topic:hover,.topic:focus-visible{box-shadow:4px 4px 0 var(--red); outline:none}
+.topic:active{transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink)}
+.notice{display:none}
 .notice.show{display:block}
-footer{padding:28px 0 48px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; display:flex; justify-content:space-between}
+.notice strong{color:var(--red)}
+
+footer{display:flex; justify-content:space-between; border-top:var(--line); margin-top:10px; padding:14px 2px 40px; font-weight:700; font-size:14px}
+@media (min-width:560px){ .panel{padding:26px 26px 22px} }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="topbar"><span>위스키 인문학</span></div>
+  <div class="mast"><span class="display">위스키 인문학</span><span class="hand">@whi_riny</span></div>
 
-  <header class="cover">
-    <span class="pill">CRAFT · 숙성</span>
-    <h1 class="serif">'천사의 몫'은<br>정말 <span class="g">오래된</span> 전통일까</h1>
-    <p class="sub">오크통에서 사라지는 술,<br>그 이름의 정체</p>
+  <header class="panel cover">
+    <span class="tag">CRAFT · 숙성</span>
+    <h1 class="display">'천사의 몫'은<br>정말 <span class="u">오래된</span><br>전통일까</h1>
+    <p class="sub narr">오크통에서 사라지는 술,<br>그 이름의 정체</p>
+    <svg class="art" viewBox="0 0 320 210" role="img" aria-label="오크통 위에 앉아 한 모금 하는 천사 그림">
+  <g fill="none" stroke="#141210" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 오크통 -->
+    <path d="M70 112 C 62 140, 62 170, 70 198 L 230 198 C 238 170, 238 140, 230 112 Z" fill="#fbf7ee"/>
+    <ellipse cx="150" cy="112" rx="80" ry="16" fill="#fbf7ee"/>
+    <ellipse cx="150" cy="112" rx="58" ry="10"/>
+    <path d="M66 132 L 234 132 M64 178 L 236 178"/>
+    <path d="M100 126 C 97 150, 97 175, 100 198 M130 128 C 128 150, 128 176, 130 198 M170 128 C 172 150, 172 176, 170 198 M200 126 C 203 150, 203 175, 200 198" stroke-width="1.6"/>
+    <circle cx="150" cy="156" r="5" fill="#141210"/>
+    <!-- 김(증발) -->
+    <path d="M118 96 c -8 -10, 8 -16, 0 -28 M182 96 c 8 -10, -8 -16, 0 -28" stroke="#d42a1f" stroke-width="2.4"/>
+    <!-- 천사 -->
+    <ellipse cx="150" cy="22" rx="16" ry="5" stroke="#d42a1f" stroke-width="3"/>
+    <circle cx="150" cy="44" r="14" fill="#fff"/>
+    <path d="M144 44 q 2 2 4 0 M154 44 q 2 2 4 0" stroke-width="2"/>
+    <path d="M147 51 q 3 3 6 0" stroke-width="2"/>
+    <path d="M138 58 C 132 72, 132 86, 136 100 L 164 100 C 168 86, 168 72, 162 58 Z" fill="#fff"/>
+    <path d="M136 66 C 112 52, 96 60, 98 76 C 108 72, 112 80, 120 78 C 126 84, 132 82, 136 80" fill="#fff"/>
+    <path d="M164 66 C 188 52, 204 60, 202 76 C 192 72, 188 80, 180 78 C 174 84, 168 82, 164 80" fill="#fff"/>
+    <!-- 잔 -->
+    <path d="M160 70 L 178 62" stroke-width="2.6"/>
+    <path d="M176 52 L 190 52 L 187 68 L 179 68 Z" fill="#fff"/>
+    <path d="M178 58 L 188 58" stroke="#d42a1f" stroke-width="2.4"/>
+    <!-- 효과선 -->
+    <path d="M40 60 L 58 66 M36 86 L 56 86 M266 60 L 284 54 M262 86 L 284 86" stroke-width="2.4"/>
+  </g>
+</svg>
   </header>
 
-  <section class="card" aria-label="2장">
-    <div class="meta"><span>CRAFT · 숙성</span><span>2 / 7</span></div>
-    <div class="kicker">흔히 이렇게 알고 있죠</div>
-    <div class="myth"><div class="q">“</div><p class="serif">스코틀랜드 증류업자들이 수백 년 전부터 그렇게 불러온 낭만적인 표현이잖아.</p></div>
-    <p class="turn">아쉽지만,<br><strong>생각보다 훨씬 최근 말입니다.</strong></p>
+  <section class="panel" aria-label="2장">
+    <span class="tag">CRAFT · 숙성</span><span class="no">2 / 7</span>
+    <p class="narr" style="margin-top:14px">흔히 이렇게 알고 있죠</p>
+    <div class="bubble hand"><b>“</b> 스코틀랜드 증류업자들이 수백 년 전부터 그렇게 불러온 낭만적인 표현이잖아.</div>
+    <p style="font-size:18px">아쉽지만,<br><strong class="red display" style="font-size:26px; font-weight:400">생각보다 훨씬 최근 말입니다.</strong></p>
   </section>
 
-  <section class="card" aria-label="3장">
-    <div class="meta"><span>CRAFT · 숙성</span><span>3 / 7</span></div>
-    <span class="pill">사실은</span>
-    <h2 class="serif">영어 기록은 1970년,<br><span class="g">코냑</span> 이야기에서 시작됩니다</h2>
+  <section class="panel" aria-label="3장">
+    <span class="tag">CRAFT · 숙성</span><span class="no">3 / 7</span>
+    <div class="stamp" style="margin-top:14px">사실은</div>
+    <h2 class="display">영어 기록은 1970년,<br><span class="red">코냑</span> 이야기에서 시작됩니다</h2>
     <p>메리엄웹스터 사전이 꼽는 이 말의 첫 사용 연도는 1970년입니다. 그해 영국 「Illustrated London News」와 미국 「LA타임스」에 실린 기록은 둘 다 위스키가 아니라 코냑 이야기였고, 프랑스에서는 이를 la part des anges(천사의 몫)라고 부른다고 소개했어요.</p>
-    <div class="keybox">1970년 이전 스코틀랜드 위스키 문헌에서 쓰인 기록은 아직 확인되지 않습니다.</div>
+    <div class="caption red">1970년 이전 스코틀랜드 위스키 문헌에서 쓰인 기록은 아직 확인되지 않습니다.</div>
   </section>
 
-  <section class="card" aria-label="4장">
-    <div class="meta"><span>CRAFT · 숙성</span><span>4 / 7</span></div>
-    <h2 class="serif">해마다 조금씩 사라진다</h2>
-    <p>오크통 속 위스키는 나무를 통해 조금씩 증발합니다. 스코틀랜드에서는 해마다 통 속 양의 <strong>약 2%</strong>가 사라지고, 통에 술을 처음 채운 <strong>첫해</strong>에 가장 많이 줄어듭니다.</p>
-    <p class="quote">위스키가 유독 귀하고 비싸게 느껴진다면, 그건 오랜 세월 천사와 나눈 값이기도 합니다.</p>
+  <section class="panel" aria-label="4장">
+    <span class="tag">CRAFT · 숙성</span><span class="no">4 / 7</span>
+    <h2 class="display" style="margin-top:18px">해마다 조금씩 사라진다</h2>
+    <p>오크통 속 위스키는 나무를 통해 조금씩 증발합니다. 스코틀랜드에서는 해마다 통 속 양의 <strong class="mark">약 2%</strong>가 사라지고, 통에 술을 처음 채운 <strong class="mark">첫해</strong>에 가장 많이 줄어듭니다.</p>
+    <div class="bubble small hand">위스키가 유독 귀하고 비싸게 느껴진다면, 그건 오랜 세월 천사와 나눈 값이기도 합니다.</div>
   </section>
 
-  <section class="card" aria-label="5장">
-    <div class="meta"><span>CRAFT · 숙성</span><span>5 / 7</span></div>
-    <h2 class="serif">같은 오크통, 반대 방향</h2>
-    <p>흥미로운 건 기후에 따라 방향이 뒤집힌다는 점입니다. 습한 스코틀랜드에서는 알코올이 물보다 빨리 날아가 도수가 <strong>떨어지고</strong>, 덥고 건조한 켄터키에서는 물이 더 빨리 날아가 도수가 <strong>올라갑니다</strong>. 같은 원리인데 결과가 정반대예요.</p>
-    <p class="quote">더운 곳일수록 손실은 커집니다. 켄터키는 연 4% 안팎, 인도는 연 11~12%, 대만 카발란은 연 15%까지 보고됩니다.</p>
+  <section class="panel" aria-label="5장">
+    <span class="tag">CRAFT · 숙성</span><span class="no">5 / 7</span>
+    <h2 class="display" style="margin-top:18px">같은 오크통, <span class="red">반대 방향</span></h2>
+    <p>흥미로운 건 기후에 따라 방향이 뒤집힌다는 점입니다. 습한 스코틀랜드에서는 알코올이 물보다 빨리 날아가 도수가 <strong class="mark">떨어지고</strong>, 덥고 건조한 켄터키에서는 물이 더 빨리 날아가 도수가 <strong class="mark">올라갑니다</strong>. 같은 원리인데 결과가 정반대예요.</p>
+    <div class="caption">더운 곳일수록 손실은 커집니다. 켄터키는 연 4% 안팎, 인도는 연 11~12%, 대만 카발란은 연 15%까지 보고됩니다.</div>
   </section>
 
-  <section class="card" aria-label="6장">
-    <div class="meta"><span>CRAFT · 숙성</span><span>6 / 7</span></div>
-    <div class="kicker">숫자로 보는 숙성</div>
-    <div class="big serif">2%</div>
+  <section class="panel num" aria-label="6장">
+    <span class="tag">CRAFT · 숙성</span><span class="no">6 / 7</span>
+    <p class="narr" style="margin-top:14px">숫자로 보는 숙성</p>
+    <div class="big">2%</div>
     <p><strong>스코틀랜드의 연평균 증발량</strong></p>
+    <div class="row">
+      <div class="mini"><small>20년이면</small><span class="display red">약 33%</span></div>
+      <div class="mini"><small>스카치 최소 숙성</small><span class="display">3년</span></div>
+    </div>
     <p>작아 보이지만 남은 양에 계속 곱해집니다. 20년이면 처음 양의 <strong>약 33%</strong>가 사라지는 셈이에요. 스카치는 법적으로 오크통에서 최소 <strong>3년</strong>을 숙성해야 하니, 이 손실은 피할 수 없는 비용입니다.</p>
   </section>
 
-  <section class="card" aria-label="7장">
-    <div class="meta"><span>CRAFT · 숙성</span><span>7 / 7</span></div>
-    <div class="kicker">TODAY'S SIP</div>
-    <h2 class="serif">긴 이야기를<br>함께 마셔주셔서 감사합니다.</h2>
+  <section class="panel" aria-label="7장">
+    <span class="tag">CRAFT · 숙성</span><span class="no">7 / 7</span>
+    <p class="narr" style="margin-top:14px">TODAY'S SIP</p>
+    <h2 class="display">긴 이야기를<br>함께 마셔주셔서 감사합니다.</h2>
     <p>증류소 근처 건물과 나무가 검게 변하는 건 증발한 알코올을 먹고 자라는 곰팡이(<i>Baudoinia compniacensis</i>) 때문입니다. 미국 켄터키와 테네시에서는 이 곰팡이 때문에 주민들이 소송을 내기도 했어요.</p>
     <span class="btnlike">저장하고 다시 읽기</span>
-    <div class="sign">@whi_riny · 위린이</div>
+    <div class="sign">@whi_riny · <span class="red">위린이</span></div>
   </section>
 
-  <article class="essay">
-    <div class="kicker">조금 더 깊이</div>
-    <h2 class="serif">'천사의 몫'은 정말 오래된 전통일까<br><span class="g">사라지는 술과 최근에 생긴 이름</span></h2>
-    <p>오크통에서 위스키가 조금씩 증발하는 현상은 진짜다. 그런데 그걸 '천사의 몫'이라 부르는 이름은 생각보다 최근이다. 메리엄웹스터가 꼽는 영어 'angels' share'의 첫 사용은 1970년이고, 그해 영국과 미국 신문의 기록은 둘 다 위스키가 아니라 코냑 이야기였다. 프랑스어 la part des anges를 소개한 글이었다. 1970년 이전 스코틀랜드 위스키 문헌에서 쓰인 기록은 아직 확인되지 않았다. 그러니 "수백 년 된 스코틀랜드 전통"이라 단정하면 안 되고, 현상은 오래됐어도 이름의 영어 기록은 1970년부터라고 말하는 게 정확하다.</p>
-    <p>양으로 보면 스코틀랜드에서는 해마다 약 2%가 사라지고, 통에 처음 채운 첫해에 가장 많이 준다. 작아 보여도 남은 양에 계속 곱해져 20년이면 처음의 약 33%가 없어진다. 스카치는 법적으로 오크통에서 최소 3년 숙성해야 하니 이 손실은 피할 수 없는 비용이다. 더운 곳일수록 커서 켄터키는 연 4% 안팎, 인도는 연 11~12%, 대만 카발란은 연 15%까지 보고된다(카발란 수치는 2차 자료 기준).</p>
-    <p>방향도 기후 따라 뒤집힌다. 습한 스코틀랜드에서는 알코올이 물보다 빨리 날아가 도수가 떨어지고, 덥고 건조한 켄터키에서는 물이 더 빨리 날아가 도수가 오른다. 증발한 알코올을 먹고 자라는 검은 곰팡이(<i>Baudoinia compniacensis</i>)가 증류소 근처 건물을 검게 만드는 것도 이 현상의 흔적이다.</p>
+  <article>
+    <div class="essay-head">
+      <span class="narr">조금 더 깊이</span>
+      <h2 class="display">'천사의 몫'은 정말 오래된 전통일까<span>사라지는 술과 최근에 생긴 이름</span></h2>
+    </div>
+    <div class="box"><p>오크통에서 위스키가 조금씩 증발하는 현상은 진짜다. 그런데 그걸 '천사의 몫'이라 부르는 이름은 생각보다 최근이다. 메리엄웹스터가 꼽는 영어 'angels' share'의 첫 사용은 1970년이고, 그해 영국과 미국 신문의 기록은 둘 다 위스키가 아니라 코냑 이야기였다. 프랑스어 la part des anges를 소개한 글이었다. 1970년 이전 스코틀랜드 위스키 문헌에서 쓰인 기록은 아직 확인되지 않았다. 그러니 "수백 년 된 스코틀랜드 전통"이라 단정하면 안 되고, 현상은 오래됐어도 이름의 영어 기록은 1970년부터라고 말하는 게 정확하다.</p></div>
+    <div class="box"><p>양으로 보면 스코틀랜드에서는 해마다 약 2%가 사라지고, 통에 처음 채운 첫해에 가장 많이 준다. 작아 보여도 남은 양에 계속 곱해져 20년이면 처음의 약 33%가 없어진다. 스카치는 법적으로 오크통에서 최소 3년 숙성해야 하니 이 손실은 피할 수 없는 비용이다. 더운 곳일수록 커서 켄터키는 연 4% 안팎, 인도는 연 11~12%, 대만 카발란은 연 15%까지 보고된다(카발란 수치는 2차 자료 기준).</p></div>
+    <div class="box"><p>방향도 기후 따라 뒤집힌다. 습한 스코틀랜드에서는 알코올이 물보다 빨리 날아가 도수가 떨어지고, 덥고 건조한 켄터키에서는 물이 더 빨리 날아가 도수가 오른다. 증발한 알코올을 먹고 자라는 검은 곰팡이(<i>Baudoinia compniacensis</i>)가 증류소 근처 건물을 검게 만드는 것도 이 현상의 흔적이다.</p></div>
 
-    <div class="kicker" style="margin-top:30px">용어 풀이</div>
-    <ul class="glossary">
-      <li><span class="term">천사의 몫(angels' share)</span><br>숙성 중 오크통을 통해 증발해 사라지는 술의 몫</li>
-      <li><span class="term">캐스크</span><br>숙성용 오크통</li>
-      <li><span class="term">숙성</span><br>통 안에서 산소·나무 성분과 만나 색과 향이 생기는 과정</li>
-    </ul>
+    <span class="narr" style="margin-top:14px">용어 풀이</span>
+    <div class="gloss">
+      <div><b>천사의 몫(angels' share)</b>숙성 중 오크통을 통해 증발해 사라지는 술의 몫</div>
+      <div><b>캐스크</b>숙성용 오크통</div>
+      <div><b>숙성</b>통 안에서 산소·나무 성분과 만나 색과 향이 생기는 과정</div>
+    </div>
   </article>
 
-  <section class="sources">
-    <div class="kicker">참고 자료</div>
-    <ol>
+  <section class="panel sources">
+    <span class="tag">참고 자료</span>
+    <ol style="margin-top:18px">
       <li><a href="https://www.merriam-webster.com/dictionary/angel's%20share" target="_blank" rel="noopener">Merriam-Webster, "angel's share"</a></li>
       <li>Illustrated London News (1970.3.14), <a href="https://wordhistories.net/2019/11/04/angels-share/" target="_blank" rel="noopener">Word Histories 정리</a></li>
       <li>Los Angeles Times (1970.6.11), <a href="https://wordhistories.net/2019/11/04/angels-share/" target="_blank" rel="noopener">Word Histories 정리</a></li>
@@ -179,17 +238,17 @@ footer{padding:28px 0 48px; border-top:1px solid var(--line); color:var(--muted)
   </section>
 
   <section class="next">
-    <div class="kicker">다음에 읽을 이야기</div>
-    <h2 class="serif">이어서 궁금하다면</h2>
+    <span class="narr">다음에 읽을 이야기</span>
+    <h2 class="display" style="font-size:28px; margin:6px 0 16px">이어서 <span class="red">궁금하다면</span></h2>
     <button class="topic" type="button" data-topic="악마의 몫">악마의 몫<small>통 나무에 스며들어 끝내 못 꺼내는 위스키</small></button>
     <button class="topic" type="button" data-topic="위스키 색의 비밀">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></button>
     <button class="topic" type="button" data-topic="생명의 물 어원">'생명의 물' 위스키 이름의 어원<small>위스키라는 이름은 어디서 왔을까</small></button>
-    <div class="notice" id="notice" role="status" aria-live="polite">
+    <div class="notice bubble small" id="notice" role="status" aria-live="polite">
       <strong id="noticeTopic"></strong><br>다음 편 준비 중이에요. 인스타 <a href="https://www.instagram.com/whi_riny/" target="_blank" rel="noopener" id="igLink">@whi_riny</a>에서 먼저 만나보세요.
     </div>
   </section>
 
-  <footer><span>위스키 인문학</span><span class="g">@whi_riny · 위린이</span></footer>
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
 </div>
 
 <script>
