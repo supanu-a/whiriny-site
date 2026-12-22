@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>'악마의 몫'은 정말 사라진 것일까 · 위스키 인문학</title>
+<meta name="description" content="오크통 나무 속에 스며들어 끝내 꺼내지 못하는 술, '악마의 몫'. 그 이름은 2011년 짐 빔 버번에서 대중화됐습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="'악마의 몫'은 정말 사라진 것일까 · 위스키 인문학">
+<meta property="og:description" content="통 나무에 스며들어 끝내 못 꺼내는 위스키">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/devils-cut/assets/cover-devil.webp">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4: 측정 ID를 받으면 아래 따옴표 안에만 넣으면 돼요. 비어 있으면 gtag.js를 불러오지 않아요. -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#4a443d; --red:#d42a1f;
+  --line:3.5px solid var(--ink);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:16px/1.75 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+}
+a{color:var(--ink); text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:3px}
+.display{font-family:"Black Han Sans", "Noto Sans KR", sans-serif; font-weight:400; letter-spacing:-.01em}
+.hand{font-family:"Gaegu", "Noto Sans KR", cursive}
+.red{color:var(--red)}
+b,strong{font-weight:900}
+strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)}
+
+.page{max-width:1040px; margin:0 auto; padding:0 18px 20px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:center; justify-content:space-between; margin:16px 0 18px; padding:9px 14px; background:var(--ink); color:var(--paper); box-shadow:5px 5px 0 var(--red)}
+.masthead .display{font-size:19px; letter-spacing:.02em}
+.masthead .hand{font-size:18px; font-weight:700; line-height:1.2}
+
+/* 만화 페이지 그리드 */
+.comic{display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); gap:20px; align-items:stretch}
+.panel{
+  position:relative; display:flex; flex-direction:column;
+  background:var(--paper2); border:var(--line); box-shadow:8px 8px 0 var(--ink);
+  padding:24px 20px 20px;
+}
+.cover{grid-column:span 12}
+.p2{grid-column:span 4}
+.p3{grid-column:span 8}
+.p4{grid-column:span 4}
+.p5{grid-column:span 8}
+.p6{grid-column:span 4}
+.p7{grid-column:span 8}
+.compare{grid-column:span 12}
+
+/* 컷 번호 칩 */
+.cut-no{position:absolute; top:-4px; right:-4px; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; line-height:1; letter-spacing:.08em; padding:7px 10px 6px; z-index:3}
+.chip{display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; letter-spacing:.08em; padding:4px 10px 3px; line-height:1.5}
+
+/* 내레이션 캡션 박스 */
+.caption{display:inline-block; align-self:flex-start; background:var(--cream); border:2.5px solid var(--ink); padding:4px 11px 3px; font-size:13.5px; font-weight:700; line-height:1.5; margin:0 0 12px; box-shadow:3px 3px 0 rgba(20,18,16,.22); transform:rotate(-1deg)}
+.note{border:3px solid var(--red); background:#fff6f2; color:var(--red); font-weight:700; padding:10px 12px; font-size:14.5px; line-height:1.6; margin-top:12px}
+
+/* 말풍선 */
+.bubble{position:relative; background:var(--white); border:3px solid var(--ink); border-radius:24px; padding:14px 16px; margin:12px 0 24px; font-size:21px; line-height:1.45; box-shadow:4px 4px 0 rgba(20,18,16,.2)}
+.bubble::after{content:""; position:absolute; left:30px; bottom:-17px; width:22px; height:18px; background:var(--white); border-right:3px solid var(--ink); border-bottom:3px solid var(--ink); transform:skewX(-35deg); border-bottom-right-radius:4px}
+.bubble.small{font-size:17px; line-height:1.55; margin:12px 0 20px; padding:12px 15px}
+.bubble b{color:var(--red)}
+
+/* 도장 */
+.stamp{display:inline-block; align-self:flex-start; color:var(--red); border:3px solid var(--red); padding:2px 12px 0; transform:rotate(-4deg); font-family:"Black Han Sans", sans-serif; font-size:18px; letter-spacing:.05em; line-height:1.5; margin:2px 0 10px}
+
+/* 표지 */
+.cover{padding:26px 22px 22px; overflow:hidden}
+.cover::before{content:""; position:absolute; left:-24px; bottom:-24px; width:230px; height:150px; background:radial-gradient(rgba(212,42,31,.38) 1.5px, transparent 1.7px) 0 0/9px 9px; transform:rotate(-7deg); pointer-events:none}
+.cover-inner{position:relative; z-index:1; display:grid; grid-template-columns:1.06fr .94fr; gap:24px; align-items:center}
+.cover h1{font-size:clamp(38px, 6.3vw, 66px); line-height:1.12; margin:14px 0 16px; letter-spacing:-.01em}
+.cover h1 .u{color:var(--red); position:relative; white-space:nowrap}
+.cover h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.02em; height:.12em; background:var(--red)}
+.cover .sub{display:inline-block; font-size:19px; font-weight:700; line-height:1.45; background:var(--cream); border:2.5px solid var(--ink); padding:7px 14px 5px; box-shadow:4px 4px 0 var(--ink); transform:rotate(-1.2deg); margin:0}
+.cover-art{position:relative}
+.cover-art img{display:block; width:100%; height:auto; border:3px solid var(--ink); box-shadow:6px 6px 0 rgba(20,18,16,.3); background:#efe5cf}
+.mini-bubble{position:absolute; top:7%; left:5%; z-index:2; background:var(--white); border:3px solid var(--ink); border-radius:16px; padding:4px 10px 2px; font-family:"Gaegu", cursive; font-weight:700; font-size:17px; line-height:1.3; transform:rotate(-5deg); box-shadow:3px 3px 0 rgba(20,18,16,.25)}
+.mini-bubble::after{content:""; position:absolute; right:-11px; top:42%; width:12px; height:12px; background:var(--white); border-top:3px solid var(--ink); border-right:3px solid var(--ink); transform:rotate(45deg)}
+
+/* 패널 공통 타이포 */
+.panel h2{font-size:clamp(24px, 3vw, 34px); line-height:1.25; margin:4px 0 12px; letter-spacing:-.01em}
+.panel p{margin:0 0 12px}
+.panel .art{margin:4px 0 14px}
+.art{position:relative; margin:0}
+.art img{display:block; width:100%; height:auto; border:3px solid var(--ink); background:#efe5cf; box-shadow:5px 5px 0 rgba(20,18,16,.28)}
+.art figcaption{font-family:"Gaegu", cursive; font-weight:700; font-size:16px; line-height:1.35; color:var(--soft); margin-top:7px}
+
+/* 2장 */
+.p2{background:var(--paper2) radial-gradient(rgba(212,42,31,.16) 1.3px, transparent 1.5px) 0 0/11px 11px}
+.p2 .caption{margin-top:4px}
+.slam{font-size:clamp(28px, 3.3vw, 38px); line-height:1.22; margin:2px 0 6px}
+.p2 .stamp{margin-top:auto}
+
+/* 3장 · 7장 나란한 컷 */
+.split{display:grid; gap:20px; align-items:start}
+.p3 .split{grid-template-columns:1.2fr .8fr}
+.p7 .split{grid-template-columns:1.28fr .72fr}
+.p3 h2{font-size:clamp(24px, 3vw, 32px)}
+.p3 .art{margin-top:0}
+.p7 h2{font-size:clamp(24px, 2.75vw, 29px)}
+
+/* 5장 */
+.p5 h2{margin-bottom:14px}
+.p5 .art{margin-bottom:14px}
+.p5 .art figcaption{display:flex; flex-wrap:wrap; gap:6px 14px; font-family:"Noto Sans KR", sans-serif; font-size:13px; font-weight:700; color:var(--soft); margin-top:8px}
+.p5 .art figcaption span::before{content:"■ "; color:var(--red)}
+
+/* 4장 · 숫자 컷 */
+.p6{background:var(--paper2) radial-gradient(rgba(212,42,31,.22) 1.4px, transparent 1.6px) 0 0/10px 10px}
+.big{font-family:"Black Han Sans", sans-serif; font-size:clamp(96px, 12vw, 132px); line-height:.95; color:var(--red); -webkit-text-stroke:2px var(--ink); text-shadow:5px 5px 0 var(--ink); margin:4px 0 6px; letter-spacing:-.02em}
+.big-label{margin:0 0 10px !important}
+.row{display:flex; gap:10px; align-items:stretch; margin:10px 0 14px}
+.mini{flex:1; border:3px solid var(--ink); background:var(--white); padding:8px 9px 7px; box-shadow:3px 3px 0 var(--ink)}
+.mini .display{font-size:clamp(20px, 2.5vw, 32px); line-height:1.05; display:block; margin-top:2px; white-space:nowrap}
+.mini small{display:block; font-size:12px; color:var(--soft); font-weight:700; line-height:1.4}
+.p4 h2{font-size:clamp(25px, 3vw, 34px)}
+.p4 .bubble{margin-top:0; margin-bottom:22px}
+.sfx{position:absolute; right:14px; top:44px; font-family:"Gaegu", cursive; font-weight:700; font-size:21px; color:var(--red); transform:rotate(9deg); pointer-events:none; line-height:1}
+.steam{display:block; width:min(100%,210px); height:auto; margin:10px auto 12px; margin-top:auto}
+
+/* 7장 */
+.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font-weight:700; font-size:15px; background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px}
+.sign{text-align:right; font-weight:900; margin-top:16px}
+
+/* 한눈에 비교 */
+.compare h2{margin-bottom:14px}
+.bars{display:grid; gap:13px; margin:2px 0 12px}
+.bar-head{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:4px}
+.bar-name{font-weight:900; font-size:15px}
+.bar-name small{font-weight:700; font-size:11.5px; color:var(--soft); margin-left:5px}
+.bar-val{font-size:27px; line-height:1}
+.bar-track{position:relative; height:26px; border:3px solid var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink)}
+.bar-fill{display:block; height:100%; background-color:var(--red); background-image:radial-gradient(rgba(20,18,16,.5) 1.3px, transparent 1.5px); background-size:6px 6px; border-right:3px solid var(--ink)}
+.compare-note{font-size:13.5px; color:var(--soft); font-weight:700; margin:10px 0 0; border-top:2px dashed rgba(20,18,16,.35); padding-top:9px}
+
+/* 아래 섹션 공통 */
+.below{margin-top:34px}
+.below-head{display:flex; align-items:center; gap:10px; margin:0 0 14px; flex-wrap:wrap}
+.below-head .caption{margin:0; transform:none}
+.below-head h2{margin:0; font-size:clamp(22px, 2.4vw, 28px)}
+
+/* 핵심 용어 */
+.gloss{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px}
+.gloss-card{position:relative; border:var(--line); background:var(--paper2); box-shadow:6px 6px 0 var(--ink); padding:20px 16px 16px}
+.gloss-card b{display:block; font-family:"Black Han Sans", sans-serif; font-weight:400; font-size:21px; line-height:1.35; color:var(--red); margin-bottom:4px; letter-spacing:0}
+.gloss-card b i{font-family:"Noto Sans KR", sans-serif; font-style:normal; font-size:13px; font-weight:700; color:var(--soft)}
+.gloss-card p{margin:0; font-size:15px; line-height:1.65}
+.g-no{position:absolute; top:-4px; right:-4px; background:var(--ink); color:var(--paper); font-size:11px; font-weight:700; letter-spacing:.08em; padding:5px 8px 4px; line-height:1}
+
+/* 참고 자료 */
+.sources ol{margin:2px 0 10px; padding-left:20px; font-size:14px; line-height:1.6; columns:2; column-gap:34px}
+.sources li{margin:0 0 7px; break-inside:avoid}
+.sources .extra{color:var(--soft); font-size:13px; line-height:1.65; margin:6px 0 0; border-top:2px dashed rgba(20,18,16,.35); padding-top:9px}
+
+/* 다음 주제 */
+.next{margin-top:36px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px}
+.next-head h2{margin:0; font-size:clamp(24px, 2.8vw, 30px)}
+.topics{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:var(--line); box-shadow:6px 6px 0 var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:900; font-size:17px; line-height:1.45; cursor:pointer; transition:transform .08s, box-shadow .08s}
+.topic::before{content:"NEXT 0" counter(next); counter-increment:next; display:block; font-family:"Black Han Sans", sans-serif; font-weight:400; font-size:13px; letter-spacing:.14em; color:var(--red); margin-bottom:7px}
+.topic small{display:block; font-weight:400; font-size:14px; color:var(--soft); margin-top:6px; line-height:1.5}
+.topic:hover,.topic:focus-visible{box-shadow:6px 6px 0 var(--red); outline:none}
+.topic:active{transform:translate(3px,3px); box-shadow:2px 2px 0 var(--ink)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+.notice strong{color:var(--red)}
+
+footer{display:flex; justify-content:space-between; border-top:var(--line); margin-top:34px; padding:14px 2px 34px; font-weight:700; font-size:14px}
+
+/* 모바일: 1열 리듬 */
+@media (max-width:880px){
+  .page{padding:0 13px 18px}
+  .comic{grid-template-columns:1fr; gap:17px}
+  .comic > .panel{grid-column:auto}
+  .panel{padding:20px 16px 18px; box-shadow:5px 5px 0 var(--ink)}
+  .cover{padding:22px 16px 18px}
+  .cover-inner{grid-template-columns:1fr; gap:16px}
+  .cover::before{width:150px; height:100px}
+  .cover h1{font-size:clamp(36px, 11.4vw, 52px); margin:12px 0 14px}
+  .cover .sub{font-size:17px}
+  .mini .display{font-size:30px}
+  .split{grid-template-columns:1fr; gap:14px}
+  .p7 .split{grid-template-columns:1fr}
+  .steam{display:none}
+  .p3 .art figcaption{margin-bottom:2px}
+  .gloss{grid-template-columns:1fr}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .below{margin-top:30px}
+  .big{font-size:clamp(100px, 32vw, 128px)}
+  .sfx{top:42px}
+}
+/* 좁은 휴대폰: 세로 일러스트가 너무 커지지 않게 */
+@media (max-width:639px){
+  .cover-art, .p3 .art, .p7 .art{max-width:460px; width:100%; margin-left:auto; margin-right:auto}
+}
+/* 태블릿 세로(640~880px): 바깥은 1열, 안쪽 2칸은 유지 */
+@media (min-width:640px) and (max-width:880px){
+  .cover-inner{grid-template-columns:1.06fr .94fr; gap:20px}
+  .cover h1{font-size:clamp(34px, 5.4vw, 46px)}
+  .p3 .split{grid-template-columns:1.2fr .8fr}
+  .p7 .split{grid-template-columns:1.28fr .72fr}
+  .cover-art, .p3 .art, .p7 .art{max-width:none}
+}
+
+/* 공용 연관 추천: 링크 카드 */
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+/* 긴 영문 숫자·단어용 */
+.big.word{font-size:clamp(42px, 6vw, 74px); letter-spacing:-.01em}
+.big.year{font-size:clamp(56px, 7.2vw, 88px); letter-spacing:-.02em; white-space:nowrap}
+/* 이미지 없는 TODAY'S SIP */
+.p7.solo .p7-copy{max-width:700px}
+
+/* 한눈에 비교: 천사의 몫 vs 악마의 몫 */
+.vs-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:6px 0 12px}
+.vs-card{border:3px solid var(--ink); background:var(--white); box-shadow:5px 5px 0 var(--ink); padding:14px 16px 12px}
+.vs-card.hot{background:#fff6f2}
+.vs-card h3{margin:0 0 0; font-family:"Black Han Sans", sans-serif; font-weight:400; font-size:clamp(22px, 2.6vw, 30px); line-height:1.2}
+.vs-card .hand{font-size:19px; color:var(--soft); font-weight:700; margin:0 0 10px; line-height:1.3}
+.vs-card dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:6px 12px; font-size:14.5px; line-height:1.55}
+.vs-card dt{font-weight:900; color:var(--red); white-space:nowrap}
+.vs-card dd{margin:0}
+@media (max-width:639px){.vs-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body data-story-id="devils-cut">
+<div class="page">
+
+  <div class="masthead">
+    <span class="display">위스키 인문학</span>
+    <span class="hand">@whi_riny</span>
+  </div>
+
+  <main class="comic">
+
+    <!-- 1장 · 표지 -->
+    <header class="panel cover" aria-label="표지">
+      <div class="cover-inner">
+        <div class="cover-copy">
+          <span class="chip">CRAFT · 숙성</span>
+          <h1 class="display">'악마의 몫'은<br>정말 <span class="u">사라진</span><br>것일까</h1>
+          <p class="sub hand">통 나무에 스며들어<br>끝내 못 꺼내는 위스키</p>
+        </div>
+        <figure class="cover-art art">
+          <span class="mini-bubble" aria-hidden="true">숨었네…</span>
+          <img src="assets/cover-devil.webp" width="864" height="1152" alt="오크통 위에 앉아 통 속을 내려다보는 작은 악마와, 앞면 단면에 위스키가 스며든 숯 오크통" loading="eager" decoding="async">
+        </figure>
+      </div>
+    </header>
+
+    <!-- 2장 · 천사의 몫이 있다면 -->
+    <section class="panel p2" aria-label="2장 · 천사의 몫이 있다면">
+      <span class="cut-no" aria-hidden="true">2 / 7</span>
+      <p class="caption">천사의 몫이 있다면</p>
+      <div class="bubble hand"><b>“</b> 천사가 공기로 데려간 몫이 있다면, 그럼 악마는?</div>
+      <p style="font-size:17px; font-weight:700; margin-bottom:2px">그 답은,</p>
+      <p class="display slam">통 <span class="red">나무</span>가<br>가져갑니다.</p>
+      <span class="stamp">악마의 몫</span>
+    </section>
+
+    <!-- 3장 · 술은 오크통 나무 속으로 스며듭니다 -->
+    <section class="panel p3" aria-label="3장 · 술은 오크통 나무 속으로 스며듭니다">
+      <span class="cut-no" aria-hidden="true">3 / 7</span>
+      <div class="split">
+        <div class="p3-copy">
+          <h2 class="display">술은 오크통의<br><span class="red">나무 속</span>으로 스며듭니다</h2>
+          <p>짐 빔의 7대 증류사 프레드 노에 따르면, 새 술을 통에 채우면 곧바로 약 <strong>2갤런</strong>이 불에 그을린 오크 통널의 결 사이로 스며들어요. 통 안이 더워졌다 식기를 반복하는 동안 술은 나무 안쪽으로 더 깊이 들어가고, 한번 스며든 술은 다시 꺼내기 쉽지 않습니다.</p>
+          <div class="note">스며드는 양은 통 크기·기후·숙성 기간에 따라 달라요. 모든 통에 똑같이 적용되는 숫자는 아닙니다.</div>
+        </div>
+        <figure class="art p3-art">
+          <img src="assets/stave-soak.webp" width="864" height="1152" alt="오크통 안쪽 숯층과 토스트층을 단면으로 본 그림. 갈색 위스키가 나무결을 따라 깊이 스며든다" loading="lazy" decoding="async">
+          <figcaption>숯층 아래 토스트층까지 — 통널을 단면으로 본 모습</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4장 · 통은 숨을 쉰다 -->
+    <section class="panel p4" aria-label="4장 · 통은 숨을 쉰다">
+      <span class="cut-no" aria-hidden="true">4 / 7</span>
+      <h2 class="display">통은<br><span class="red">숨</span>을 쉰다</h2>
+      <p>여름에 창고가 더워지면 술이 팽창해 나무결 속으로 밀려 들어가고, 겨울에 식으면 다시 수축합니다. 그런데 다 빠져나오지는 않아요. 이 팽창과 수축이 해마다 반복되며 술은 나무를 조금씩 더 깊이 적십니다.</p>
+      <div class="bubble small hand">그래서 오래 숙성한 통 속엔, 술이 가득 배어 있어요.</div>
+      <p style="font-size:14px; color:var(--soft); font-weight:700; margin:0">미국 버번 기준, 통에 넣은 첫해에는 스며듦까지 겹쳐 내용물의 최대 10%가 줄 수 있다고 해요.</p>
+    </section>
+
+    <!-- 5장 · 배럴 스웨트 -->
+    <section class="panel p5" aria-label="5장 · 켄터키에서는 그것을 배럴 스웨트라 불렀습니다">
+      <span class="cut-no" aria-hidden="true">5 / 7</span>
+      <h2 class="display">켄터키에서는 그것을 <span class="red">'배럴 스웨트'</span>라 불렀습니다</h2>
+      <figure class="art p5-art">
+        <img src="assets/barrel-sweat.webp" width="1344" height="756" alt="왼쪽은 뜨거운 마당에서 빈 오크통을 굴리며 남은 술을 빼는 증류소 작업자, 오른쪽은 숯 오크통이 줄지어 놓인 높은 숙성 창고" loading="lazy" decoding="async">
+        <figcaption><span>왼쪽 · 통을 굴려 남은 술을 빼는 '배럴 스웨트'</span><span>오른쪽 · 숯 오크통이 놓인 숙성 창고</span></figcaption>
+      </figure>
+      <p>2011년 짐 빔은 6년 숙성한 버번을 빈 통에서 비운 뒤, 통을 흔들어 나무 속에 남은 술과 오크 향을 뽑아내는 공정으로 <strong>Devil's Cut</strong> 버번(도수 45%)을 만들었어요. 그전까지 켄터키 사람들은 빈 통에 물을 넣고 뜨거운 마당에서 굴린 뒤, 뚜껑을 열어 남은 '배럴 위스키'를 받아 마시곤 했는데 — 그게 바로 '배럴 스웨트(barrel sweat)'였죠.</p>
+    </section>
+
+    <!-- 6장 · 숫자로 보는 이름 -->
+    <section class="panel p6" aria-label="6장 · 숫자로 보는 이름">
+      <span class="cut-no" aria-hidden="true">6 / 7</span>
+      <p class="caption">숫자로 보는 이름</p>
+      <div class="big display year">2011</div>
+      <p class="big-label"><strong>'악마의 몫'이라는 이름이 대중화된 해</strong></p>
+      <div class="row">
+        <div class="mini"><small>짐 빔 Devil's Cut</small><span class="display red">45%</span></div>
+        <div class="mini"><small>바탕 버번 숙성</small><span class="display">6년</span></div>
+      </div>
+      <p>'악마의 몫'은 수백 년 된 전설이 아니라, 짐 빔이 '천사의 몫'에 빗대어 만든 비교적 최근의 이름입니다. 2011년 5월 보도자료로 공식 출시됐어요.</p>
+    </section>
+
+    <!-- 7장 · TODAY'S SIP -->
+    <section class="panel p7 solo" aria-label="7장 · 오늘의 한 잔">
+      <span class="cut-no" aria-hidden="true">7 / 7</span>
+      <div class="p7-copy">
+        <p class="caption">TODAY'S SIP</p>
+        <h2 class="display">사라진 게 아니라,<br>나무가 <span class="red">마신</span> 겁니다.</h2>
+        <p>천사의 몫이 하늘로 날아간 술이라면, 악마의 몫은 오크통이 품에 안고 놓지 않은 술입니다. 어느 쪽이든 그 시간이 위스키의 향과 색을 만들었어요.</p>
+        <p>그렇다면 — 통나무가 술을 머금는다면, 그 술은 왜 <strong>갈색</strong>이 될까요? 같은 오크통이 색도 빌려줍니다.</p>
+        <span class="btnlike">저장하고 다시 읽기</span>
+        <div class="sign">@whi_riny · <span class="red">위린이</span></div>
+      </div>
+    </section>
+
+    <!-- 한눈에 비교 -->
+    <section class="panel compare" aria-label="한눈에 비교 · 천사의 몫 vs 악마의 몫">
+      <span class="cut-no" aria-hidden="true">DATA</span>
+      <p class="caption">한눈에 비교</p>
+      <h2 class="display">천사의 몫 vs 악마의 몫</h2>
+      <div class="vs-grid">
+        <div class="vs-card">
+          <h3>천사의 몫</h3>
+          <p class="hand">Angel's share</p>
+          <dl>
+            <dt>어디로</dt><dd>공기 중으로 증발</dd>
+            <dt>언제</dt><dd>숙성하는 내내, 해마다</dd>
+            <dt>이름</dt><dd>1970년 영어 기록은 코냑 이야기</dd>
+          </dl>
+        </div>
+        <div class="vs-card hot">
+          <h3>악마의 몫</h3>
+          <p class="hand">Devil's cut</p>
+          <dl>
+            <dt>어디로</dt><dd>오크 통널 속으로 스며듦</dd>
+            <dt>얼마나</dt><dd>통 하나에 약 2갤런부터, 더 깊이 더 깊이</dd>
+            <dt>이름</dt><dd>2011년 짐 빔 버번에서 대중화</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="compare-note">천사의 몫은 증발하고, 악마의 몫은 나무에 남습니다.<br>둘 다 위스키가 오크통과 보낸 시간의 흔적이에요.</p>
+    </section>
+
+  </main>
+
+  <!-- 핵심 용어 -->
+  <section class="below" aria-label="핵심 용어 3개">
+    <div class="below-head">
+      <p class="caption">핵심 용어 3개</p>
+    </div>
+    <div class="gloss">
+      <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>악마의 몫 <i>(devil's cut)</i></b><p>숙성 중 오크통 나무 속에 스며들어 남은 술</p></div>
+      <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>배럴 스웨트 <i>(barrel sweat)</i></b><p>빈 통에 물을 넣고 굴려 나무에 남은 술을 빼는 켄터키의 오랜 방법</p></div>
+      <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>차링 <i>(charring)</i></b><p>오크통 안쪽을 불로 그을려 숯층을 만드는 것</p></div>
+    </div>
+  </section>
+
+  <!-- 참고 자료 -->
+  <section class="panel sources below" aria-label="참고 자료">
+    <span class="cut-no" aria-hidden="true">REF</span>
+    <p class="caption">참고 자료</p>
+    <ol>
+      <li><a href="https://www.prnewswire.com/news-releases/jim-beam-establishes-revolutionary-bourbon-making-process-with-release-of-devils-cut-122580388.html" target="_blank" rel="noopener">Jim Beam, Devil's Cut 출시 보도자료 (PR Newswire, 2011.5.25)</a></li>
+      <li><a href="https://www.cigaraficionado.com/article/jim-beam-takes-the-devils-due-15857" target="_blank" rel="noopener">Cigar Aficionado, "Jim Beam Takes the Devil's Due" (2011.3.4)</a></li>
+      <li><a href="https://www.tastingtable.com/1273164/devils-cut-means-bourbon-processing/" target="_blank" rel="noopener">Tasting Table, "What 'Devil's Cut' Means During Bourbon Processing" (2023.5.1)</a></li>
+      <li><a href="https://www.whiskymag.com/articles/flavour-factors/" target="_blank" rel="noopener">Whisky Magazine, "Flavour factors" (2012.4.27)</a></li>
+    </ol>
+    <p class="extra">확인에 함께 본 자료: <a href="https://digital.copcomm.com/i/35876-july-2011/55" target="_blank" rel="noopener">The Tasting Panel (2011.7)</a>(배럴 스웨트) · <a href="https://doi.org/10.1002/jsfa.2740620210" target="_blank" rel="noopener">Conner et al. (1993)</a>(오크 숙성 성분)</p>
+  </section>
+
+  <!-- 다음에 읽을 이야기: stories.json + assets/related.js 가 연관 글만 골라 무작위로 최대 3개를 다시 그립니다.
+       (스크립트를 못 불러오면 아래 기본 링크가 그대로 남습니다) -->
+  <section class="next" aria-label="다음에 읽을 이야기">
+    <div class="next-head">
+      <p class="caption" style="margin:0; transform:none">다음에 읽을 이야기</p>
+      <h2 class="display">이어서 <span class="red">궁금하다면</span></h2>
+    </div>
+    <div class="topics" data-related-list>
+      <a class="topic" href="../ep07/" data-story-id="ep07" data-topic="'천사의 몫'은 정말 오래된 전통일까">'천사의 몫'은 정말 오래된 전통일까<small>오크통에서 사라지는 술, 그 이름의 정체</small></a>
+      <a class="topic" href="../whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></a>
+      <a class="topic" href="../water-of-life/" data-story-id="water-of-life" data-topic="'생명의 물' 위스키 이름의 어원">'생명의 물' 위스키 이름의 어원<small>위스키라는 이름은 어디서 왔을까</small></a>
+    </div>
+  </section>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'devils-cut';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+</body>
+</html>

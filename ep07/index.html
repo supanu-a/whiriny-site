@@ -187,6 +187,8 @@ strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)
 .topic small{display:block; font-weight:400; font-size:14px; color:var(--soft); margin-top:6px; line-height:1.5}
 .topic:hover,.topic:focus-visible{box-shadow:6px 6px 0 var(--red); outline:none}
 .topic:active{transform:translate(3px,3px); box-shadow:2px 2px 0 var(--ink)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
 .notice{display:none}
 .notice.show{display:block}
 .notice strong{color:var(--red)}
@@ -230,7 +232,7 @@ footer{display:flex; justify-content:space-between; border-top:var(--line); marg
 }
 </style>
 </head>
-<body>
+<body data-story-id="ep07">
 <div class="page">
 
   <div class="masthead">
@@ -408,13 +410,12 @@ footer{display:flex; justify-content:space-between; border-top:var(--line); marg
       <p class="caption" style="margin:0; transform:none">다음에 읽을 이야기</p>
       <h2 class="display">이어서 <span class="red">궁금하다면</span></h2>
     </div>
-    <div class="topics">
-      <button class="topic" type="button" data-topic="악마의 몫">악마의 몫<small>통 나무에 스며들어 끝내 못 꺼내는 위스키</small></button>
-      <button class="topic" type="button" data-topic="위스키 색의 비밀">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></button>
-      <button class="topic" type="button" data-topic="생명의 물 어원">'생명의 물' 위스키 이름의 어원<small>위스키라는 이름은 어디서 왔을까</small></button>
-    </div>
-    <div class="notice bubble small" id="notice" role="status" aria-live="polite">
-      <strong id="noticeTopic"></strong><br>다음 편 준비 중이에요. 인스타 <a href="https://www.instagram.com/whi_riny/" target="_blank" rel="noopener" id="igLink">@whi_riny</a>에서 먼저 만나보세요.
+    <!-- assets/related.js 가 stories.json 의 연관 글 중에서 무작위로 최대 3개를 다시 그립니다.
+         (스크립트를 못 불러오면 아래 기본 링크가 그대로 남습니다) -->
+    <div class="topics" data-related-list>
+      <a class="topic" href="../devils-cut/" data-story-id="devils-cut" data-topic="'악마의 몫'은 정말 사라진 것일까">'악마의 몫'은 정말 사라진 것일까<small>통 나무에 스며들어 끝내 못 꺼내는 위스키</small></a>
+      <a class="topic" href="../whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></a>
+      <a class="topic" href="../water-of-life/" data-story-id="water-of-life" data-topic="'생명의 물' 위스키 이름의 어원">'생명의 물' 위스키 이름의 어원<small>위스키라는 이름은 어디서 왔을까</small></a>
     </div>
   </section>
 
@@ -446,19 +447,10 @@ footer{display:flex; justify-content:space-between; border-top:var(--line); marg
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // 다음 주제 클릭
-  var notice = document.getElementById('notice');
-  var noticeTopic = document.getElementById('noticeTopic');
-  document.querySelectorAll('.topic').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var topic = btn.getAttribute('data-topic');
-      track('next_topic_click', { topic: topic });
-      noticeTopic.textContent = btn.firstChild.textContent.trim();
-      notice.classList.add('show');
-      notice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    });
-  });
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
 })();
 </script>
+<script src="../assets/related.js" defer></script>
 </body>
 </html>

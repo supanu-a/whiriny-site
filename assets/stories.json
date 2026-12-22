@@ -1,0 +1,43 @@
+{
+  "site": "위스키 인문학 (@whi_riny)",
+  "updated": "2026-12-22",
+  "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
+  "stories": [
+    {
+      "id": "ep07",
+      "eyebrow": "CRAFT · 숙성",
+      "title": "'천사의 몫'은 정말 오래된 전통일까",
+      "subtitle": "오크통에서 사라지는 술, 그 이름의 정체",
+      "path": "ep07/",
+      "tags": ["숙성", "오크통", "증발", "용어"],
+      "related": ["devils-cut", "whisky-color", "water-of-life"]
+    },
+    {
+      "id": "devils-cut",
+      "eyebrow": "CRAFT · 숙성",
+      "title": "'악마의 몫'은 정말 사라진 것일까",
+      "subtitle": "통 나무에 스며들어 끝내 못 꺼내는 위스키",
+      "path": "devils-cut/",
+      "tags": ["숙성", "오크통", "증발", "용어"],
+      "related": ["ep07", "whisky-color", "water-of-life"]
+    },
+    {
+      "id": "whisky-color",
+      "eyebrow": "CRAFT · 색",
+      "title": "위스키는 왜 투명하게 태어나 갈색이 될까",
+      "subtitle": "위스키 색의 비밀",
+      "path": "whisky-color/",
+      "tags": ["숙성", "오크통", "색", "제조"],
+      "related": ["devils-cut", "ep07", "water-of-life"]
+    },
+    {
+      "id": "water-of-life",
+      "eyebrow": "CULTURE · 어원",
+      "title": "'생명의 물' 위스키 이름의 어원",
+      "subtitle": "위스키라는 이름은 어디서 왔을까",
+      "path": "water-of-life/",
+      "tags": ["어원", "역사", "용어", "스코틀랜드"],
+      "related": ["ep07", "whisky-color", "devils-cut"]
+    }
+  ]
+}
