@@ -9,7 +9,7 @@
       "title": "'천사의 몫'은 정말 오래된 전통일까",
       "subtitle": "오크통에서 사라지는 술, 그 이름의 정체",
       "path": "ep07/",
-      "tags": ["숙성", "오크통", "증발", "용어"],
+      "tags": ["숙성", "오크통", "증발"],
       "related": ["devils-cut", "whisky-color", "water-of-life"]
     },
     {
@@ -18,7 +18,7 @@
       "title": "'악마의 몫'은 정말 사라진 것일까",
       "subtitle": "통 나무에 스며들어 끝내 못 꺼내는 위스키",
       "path": "devils-cut/",
-      "tags": ["숙성", "오크통", "증발", "용어"],
+      "tags": ["숙성", "오크통", "증발"],
       "related": ["ep07", "whisky-color", "water-of-life"]
     },
     {
@@ -38,6 +38,33 @@
       "path": "water-of-life/",
       "tags": ["어원", "역사", "용어", "스코틀랜드"],
       "related": ["ep07", "whisky-color", "devils-cut"]
+    },
+    {
+      "id": "whisky-vs-whiskey",
+      "eyebrow": "CULTURE · 어원",
+      "title": "whisky vs whiskey — 왜 'e'가 붙고 빠질까",
+      "subtitle": "한 글자에 담긴 서로 다른 자존심",
+      "path": "whisky-vs-whiskey/",
+      "tags": ["어원", "역사", "용어", "스코틀랜드", "아일랜드"],
+      "related": ["water-of-life", "single-malt-vs-blended", "ep07"]
+    },
+    {
+      "id": "sherry-vs-bourbon",
+      "eyebrow": "CRAFT · 오크통",
+      "title": "셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까",
+      "subtitle": "오크통 하나가 바꾸는 향·맛·색",
+      "path": "sherry-vs-bourbon/",
+      "tags": ["숙성", "오크통", "색", "제조"],
+      "related": ["whisky-color", "devils-cut", "ep07"]
+    },
+    {
+      "id": "single-malt-vs-blended",
+      "eyebrow": "CRAFT · 용어",
+      "title": "싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다?",
+      "subtitle": "초보가 가장 많이 헷갈리는 스카치 용어",
+      "path": "single-malt-vs-blended/",
+      "tags": ["제조", "스코틀랜드", "용어", "역사"],
+      "related": ["whisky-vs-whiskey", "sherry-vs-bourbon", "whisky-color"]
     }
   ]
 }

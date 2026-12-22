@@ -10,9 +10,12 @@
 | `devils-cut` | `devils-cut/` | '악마의 몫'은 정말 사라진 것일까 |
 | `whisky-color` | `whisky-color/` | 위스키는 왜 투명하게 태어나 갈색이 될까 |
 | `water-of-life` | `water-of-life/` | '생명의 물' 위스키 이름의 어원 |
+| `whisky-vs-whiskey` | `whisky-vs-whiskey/` | whisky vs whiskey — 왜 'e'가 붙고 빠질까 |
+| `sherry-vs-bourbon` | `sherry-vs-bourbon/` | 셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까 |
+| `single-malt-vs-blended` | `single-malt-vs-blended/` | 싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다? |
 
 - `index.html`: `ep07/`로 이동 (쿼리 문자열 유지)
-- 각 글 폴더: `index.html` + `assets/`(일러스트 — `ep07`은 `.webp`·`.png`, 신규 3편은 `.webp`)
+- 각 글 폴더: `index.html` + `assets/`(일러스트 — `ep07`은 `.webp`·`.png`, 나머지 6편은 `.webp`)
 - 공용: `assets/stories.json`(글 목록), `assets/related.js`(연관 글 무작위 추천)
 
 ## 측정 (GA4)
