@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "subtitle": "오크통에서 사라지는 술, 그 이름의 정체",
       "path": "ep07/",
       "tags": ["숙성", "오크통", "증발"],
-      "related": ["devils-cut", "whisky-color", "water-of-life"]
+      "related": ["devils-cut", "whisky-color", "water-of-life", "three-year-rule"]
     },
     {
       "id": "devils-cut",
@@ -19,7 +19,7 @@
       "subtitle": "통 나무에 스며들어 끝내 못 꺼내는 위스키",
       "path": "devils-cut/",
       "tags": ["숙성", "오크통", "증발"],
-      "related": ["ep07", "whisky-color", "water-of-life"]
+      "related": ["ep07", "whisky-color", "water-of-life", "three-year-rule"]
     },
     {
       "id": "whisky-color",
@@ -55,7 +55,7 @@
       "subtitle": "오크통 하나가 바꾸는 향·맛·색",
       "path": "sherry-vs-bourbon/",
       "tags": ["숙성", "오크통", "색", "제조"],
-      "related": ["whisky-color", "devils-cut", "ep07"]
+      "related": ["whisky-color", "devils-cut", "ep07", "three-year-rule"]
     },
     {
       "id": "single-malt-vs-blended",
@@ -64,7 +64,34 @@
       "subtitle": "초보가 가장 많이 헷갈리는 스카치 용어",
       "path": "single-malt-vs-blended/",
       "tags": ["제조", "스코틀랜드", "용어", "역사"],
-      "related": ["whisky-vs-whiskey", "sherry-vs-bourbon", "whisky-color"]
+      "related": ["whisky-vs-whiskey", "sherry-vs-bourbon", "whisky-color", "peat", "three-year-rule"]
+    },
+    {
+      "id": "peat",
+      "eyebrow": "CRAFT · 피트",
+      "title": "피트(Peat) — 왜 병원 소독약 냄새가 매력적일까",
+      "subtitle": "아일라 스모키 향의 정체, PPM이라는 숫자",
+      "path": "peat/",
+      "tags": ["피트", "스모키", "아일라"],
+      "related": ["single-malt-vs-blended", "chill-filtration", "whisky-color"]
+    },
+    {
+      "id": "three-year-rule",
+      "eyebrow": "CRAFT · 숙성",
+      "title": "왜 위스키 숙성은 3년 이상일까 — 법으로 정한 기다림",
+      "subtitle": "1915년 전시법에서 스카치 규정 2009까지",
+      "path": "three-year-rule/",
+      "tags": ["숙성", "역사", "스코틀랜드", "아일랜드", "제조"],
+      "related": ["ep07", "devils-cut", "sherry-vs-bourbon", "single-malt-vs-blended", "whisky-vs-whiskey"]
+    },
+    {
+      "id": "chill-filtration",
+      "eyebrow": "CRAFT · 여과",
+      "title": "냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까",
+      "subtitle": "46% ABV라는 경계와 플록 현상",
+      "path": "chill-filtration/",
+      "tags": ["제조", "색", "여과", "병입"],
+      "related": ["peat", "whisky-color", "three-year-rule"]
     }
   ]
 }

@@ -13,9 +13,12 @@
 | `whisky-vs-whiskey` | `whisky-vs-whiskey/` | whisky vs whiskey — 왜 'e'가 붙고 빠질까 |
 | `sherry-vs-bourbon` | `sherry-vs-bourbon/` | 셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까 |
 | `single-malt-vs-blended` | `single-malt-vs-blended/` | 싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다? |
+| `peat` | `peat/` | 피트(Peat) — 왜 병원 소독약 냄새가 매력적일까 |
+| `three-year-rule` | `three-year-rule/` | 왜 위스키 숙성은 3년 이상일까 — 법으로 정한 기다림 |
+| `chill-filtration` | `chill-filtration/` | 냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까 |
 
 - `index.html`: `ep07/`로 이동 (쿼리 문자열 유지)
-- 각 글 폴더: `index.html` + `assets/`(일러스트 — `ep07`은 `.webp`·`.png`, 나머지 6편은 `.webp`)
+- 각 글 폴더: `index.html` + `assets/`(일러스트 — `ep07`은 `.webp`·`.png`, 나머지 9편은 `.webp`)
 - 공용: `assets/stories.json`(글 목록), `assets/related.js`(연관 글 무작위 추천)
 
 ## 측정 (GA4)
