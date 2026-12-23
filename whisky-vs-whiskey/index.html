@@ -488,9 +488,19 @@ a.topic:visited{color:var(--ink)}
       return ok;
     } catch (e) { return false; }
   }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
   if (copyBtn) {
     copyBtn.addEventListener('click', function(){
-      var url = location.href;
+      var url = cleanUrl();
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(
           function(){ showCopyStatus('링크를 복사했어요!'); },
