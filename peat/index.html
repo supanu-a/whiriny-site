@@ -144,7 +144,11 @@ strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)
 .steam{display:block; width:min(100%,210px); height:auto; margin:10px auto 12px; margin-top:auto}
 
 /* 7장 */
-.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font-weight:700; font-size:15px; background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px}
+.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font:inherit; font-weight:700; font-size:15px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:14px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
 .sign{text-align:right; font-weight:900; margin-top:16px}
 
 /* 한눈에 비교 */
@@ -303,7 +307,7 @@ a.topic:visited{color:var(--ink)}
         <div class="p3-copy">
           <h2 class="display">보리를 말리는<br>불이 <span class="red">피트</span>였습니다</h2>
           <p>위스키의 첫 재료는 맥아(malt), 즉 싹을 틔운 보리예요. 싹틔우기를 멈추려면 킬른(kiln)에서 말려야 하는데, 이때 피트를 태운 연기를 뜨거운 공기와 함께 보리 층으로 통과시킵니다.</p>
-          <p>페놀은 보리에 수분이 15~30% 남아 있을 때 겉면에 달라붙어요. 수분이 15% 아래로 떨어지면 연기는 그냥 지나갑니다. 그래서 킬른에서는 먼저 연기로, 나중에 열로 말립니다. 아일라의 포트엘런 몰팅스는 킬른 세 기를 두고, 한 기를 불 때마다 약 6톤의 피트를 태워요.</p>
+          <p>몰팅스 기술 노트에 따르면, 페놀은 보리에 수분이 15~30% 남아 있을 때 겉면에 달라붙어요. 수분이 15% 아래로 떨어지면 연기는 그냥 지나갑니다. 이 수분 기준은 측정 조건과 맥아 배치에 따라 달라질 수 있어요. 그래서 킬른에서는 먼저 연기로, 나중에 열로 말립니다. 아일라의 포트엘런 몰팅스는 킬른 세 기를 두고, 한 기를 불 때마다 약 6톤의 피트를 태워요.</p>
           <div class="note">피트 연기는 '향'을 입히는 단계예요. 그다음 오일 버너의 열로 바짝 말려 싹틔우기를 멈춥니다.</div>
         </div>
         <figure class="art p3-art">
@@ -344,7 +348,7 @@ a.topic:visited{color:var(--ink)}
         <div class="mini"><small>라가불린 16년 · 맥아 약</small><span class="display">35</span></div>
         <div class="mini"><small>라프로익 10년 · 맥아 약</small><span class="display red">40–45</span></div>
       </div>
-      <p>PPM은 '맥아에 붙은 페놀'의 숫자예요. 일반적인 맥아 규격은 0~50ppm, 옥토모어 8.3은 309ppm까지 갔습니다. 하지만 이 숫자는 술의 세기와 같지 않아요. 페놀은 당화·발효·증류 컷에서 줄고, 숙성 중에도 계속 빠져나갑니다. PPM은 맥아의 숫자이지, 잔 속 스모키함의 성적표가 아닙니다.</p>
+      <p>PPM은 '맥아에 붙은 페놀'의 숫자예요. 일반적으로 쓰는 맥아 규격은 0~50ppm 안팎이지만, 맥아 배치와 측정 조건에 따라 달라요. 옥토모어 8.3은 309ppm까지 갔습니다. 아래 라가불린 16년의 35, 라프로익 10년의 40~45 같은 브랜드 공개 수치도 특정 맥아 배치와 측정 조건에서 나온 대략적인 참고치일 뿐, 병마다 고정된 값이 아니에요. PPM은 술의 세기와 같지 않아요. 페놀은 당화·발효·증류 컷에서 줄고, 숙성 중에도 계속 빠져나갑니다. PPM은 맥아의 숫자이지, 잔 속 스모키함의 성적표가 아닙니다.</p>
     </section>
 
     <!-- 7장 · TODAY'S SIP -->
@@ -353,9 +357,9 @@ a.topic:visited{color:var(--ink)}
       <div class="p7-copy">
         <p class="caption">TODAY'S SIP</p>
         <h2 class="display">PPM은 맥아의 숫자,<br>스모키함은 <span class="red">한 잔의 경험</span>.</h2>
-        <p>같은 35ppm 맥아로 만든 라가불린과 카올일라의 스모키함이 다른 이유는 증류기 모양, 발효, 컷 포인트, 숙성이 모두 다르기 때문이에요. 숫자 하나로 향을 재려 하지 말고, 잔을 비춰 보세요.</p>
+        <p>같은 약 35ppm 맥아로 만든 라가불린과 카올일라의 스모키함이 다른 이유는 증류기 모양, 발효, 컷 포인트, 숙성이 모두 다르기 때문이에요. 숫자 하나로 향을 재려 하지 말고, 잔을 비춰 보세요.</p>
         <p>피트로 향을 입힌 신주가 오크통에 들어가면, 법은 왜 하필 '3년'을 기다리라고 할까요? 다음 이야기에서 이어집니다.</p>
-        <span class="btnlike">저장하고 다시 읽기</span>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
         <div class="sign">@whi_riny · <span class="red">위린이</span></div>
       </div>
     </section>
@@ -379,7 +383,7 @@ a.topic:visited{color:var(--ink)}
           <div class="bar-track"><span class="bar-fill" style="width:100%"></span></div>
         </div>
       </div>
-      <p class="compare-note">PPM은 맥아 1kg에 붙은 총페놀(mg). 병 속 페놀 농도는 맥아 수치보다 훨씬 낮고, 스모키함은 증류·숙성·컷에 따라 달라집니다.</p>
+      <p class="compare-note">PPM은 맥아 1kg에 붙은 총페놀(mg). 위 수치는 대략적인 참고치로 맥아 배치·측정 조건에 따라 달라지며, 병 속 페놀 농도는 맥아 수치보다 훨씬 낮고 스모키함은 증류·숙성·컷에 따라 달라집니다.</p>
     </section>
 
   </main>
@@ -454,7 +458,49 @@ a.topic:visited{color:var(--ink)}
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
 })();
+
 </script>
 <script src="../assets/related.js" defer></script>
 </body>

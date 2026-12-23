@@ -14,7 +14,7 @@
 | `sherry-vs-bourbon` | `sherry-vs-bourbon/` | 셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까 |
 | `single-malt-vs-blended` | `single-malt-vs-blended/` | 싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다? |
 | `peat` | `peat/` | 피트(Peat) — 왜 병원 소독약 냄새가 매력적일까 |
-| `three-year-rule` | `three-year-rule/` | 왜 위스키 숙성은 3년 이상일까 — 법으로 정한 기다림 |
+| `three-year-rule` | `three-year-rule/` | 스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림 |
 | `chill-filtration` | `chill-filtration/` | 냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까 |
 
 - `index.html`: `ep07/`로 이동 (쿼리 문자열 유지)

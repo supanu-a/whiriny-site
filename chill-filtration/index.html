@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까 · 위스키 인문학</title>
-<meta name="description" content="비냉각 여과 위스키에 물이나 얼음을 넣으면 하얗게 흐려질 수 있습니다. 원인은 긴 사슬 지방산 에스테르가 46% ABV 아래에서 뭉쳐 떠오르는 플록 현상. 냉각 여과는 이 성분을 미리 걸러내는 과정입니다.">
+<meta name="description" content="비냉각 여과 위스키에 물이나 얼음을 넣으면 하얗게 흐려질 수 있습니다. 원인은 긴 사슬 지방산 에스테르가 약 46% ABV 아래에서 뭉쳐 떠오르는 플록 현상. 냉각 여과는 이 성분을 미리 걸러내는 과정입니다.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까 · 위스키 인문학">
 <meta property="og:description" content="46% ABV라는 경계와 플록 현상">
@@ -144,7 +144,11 @@ strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)
 .steam{display:block; width:min(100%,210px); height:auto; margin:10px auto 12px; margin-top:auto}
 
 /* 7장 */
-.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font-weight:700; font-size:15px; background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px}
+.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font:inherit; font-weight:700; font-size:15px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:14px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
 .sign{text-align:right; font-weight:900; margin-top:16px}
 
 /* 한눈에 비교 */
@@ -291,7 +295,7 @@ a.topic:visited{color:var(--ink)}
       <div class="bubble hand"><b>“</b> 물 타면 술이 뿌옇게 변한다고?</div>
       <p style="font-size:17px; font-weight:700; margin-bottom:2px">그건,</p>
       <p class="display slam"><span class="red">플록</span> 현상</p>
-      <p style="font-size:14px; color:var(--soft); font-weight:700; margin:0 0 12px">비냉각 여과 위스키에 물이나 얼음을 넣으면, 긴 사슬 지방산 에스테르가 뭉쳐 작은 입자로 떠오르며 흐려져요. 맛이나 품질에 문제는 없습니다.</p>
+      <p style="font-size:14px; color:var(--soft); font-weight:700; margin:0 0 12px">비냉각 여과 위스키에 물이나 얼음을 넣으면, 긴 사슬 지방산 에스테르가 뭉쳐 작은 입자로 떠오르며 흐려져요. 흐림 자체는 품질 결함이 아니에요.</p>
       <span class="stamp">플록</span>
     </section>
 
@@ -303,7 +307,7 @@ a.topic:visited{color:var(--ink)}
           <h2 class="display">뿌옇게 만드는 건<br><span class="red">지방산 에스테르</span></h2>
           <p>발효 중 효모가 만드는 지방산이 에탄올과 결합하면 에틸 에스테르가 돼요. 사슬이 짧은 것(에틸 아세테이트 등)은 문제없지만, 사슬이 긴 지방산 에스테르 — 라우르산 에틸(C14), 팔미트산 에틸(C18) 같은 — 가 범인입니다.</p>
           <p>이 분자들은 알코올에는 녹지만 물에는 잘 안 녹아요. 물 비중이 늘어 알코올이 약 46% 아래로 내려가고 온도까지 낮아지면, 꼬리 쪽이 안쪽으로 모여 공 모양 다발(마이셸)을 이루고 용액 밖으로 떨어집니다. 이게 플록, 눈에 보이는 하얀 안개예요.</p>
-          <div class="note">거꾸로 말하면 — 온도를 올리면 다시 투명해진다는 뜻이에요.</div>
+          <div class="note">거꾸로 말하면 — 온도가 올라가면 탁도가 줄어들 수 있어요(도수·성분에 따라 다름).</div>
         </div>
         <figure class="art p3-art">
           <img src="assets/micelle.webp" width="864" height="1152" alt="커다란 돋보기로 위스키 잔을 들여다보는 손, 렌즈 안에는 동그란 머리와 물결치는 꼬리를 가진 분자들이 공 모양 다발로 뭉쳐 떠다니고, 잔 옆에는 얼음과 온도계가 놓여 있다" loading="lazy" decoding="async">
@@ -316,7 +320,7 @@ a.topic:visited{color:var(--ink)}
     <section class="panel p4" aria-label="4장 · 그래서 냉각 여과를 합니다">
       <span class="cut-no" aria-hidden="true">4 / 7</span>
       <h2 class="display">그래서 <span class="red">냉각 여과</span>를 합니다</h2>
-      <p>냉각 여과(chill filtration)는 병입 전 위스키를 0℃ 안팎(공정에 따라 -10℃까지)으로 차갑게 식힌 뒤, 미세한 여과지 시트로 걸러내는 과정이에요. 차가운 술에서 미리 뭉치게 한 지방산 에스테르 마이셸의 80~90%를 여기서 떼어냅니다.</p>
+      <p>냉각 여과(chill filtration)는 병입 전 위스키를 0℃ 안팎(공정에 따라 -10℃까지)으로 차갑게 식힌 뒤, 미세한 여과지 시트로 걸러내는 과정이에요. 차가운 술에서 미리 뭉치게 한 지방산 에스테르 마이셸을 걸러내는데, 일부 기술 노트는 이때 마이셸의 약 80~90%가 제거된다고 설명해요. 이 수치는 특정 공정·기술 노트의 근사치라 모든 여과에 똑같이 적용되는 보장 값은 아닙니다.</p>
       <p>목적은 맛이 아니라 '보이는 모습'이에요. 40~43%로 병입하는 대량 블렌디드나 싱글 몰트는 차게 하거나 물을 타면 흐려질 수 있어서, 상온에서도 맑게 보이도록 미리 거릅니다.</p>
       <div class="bubble small hand">대부분의 스카치가 40~43%로 병입되고, 그 대부분은 냉각 여과를 거쳐요.</div>
     </section>
@@ -330,7 +334,7 @@ a.topic:visited{color:var(--ink)}
         <figcaption><span>왼쪽 · 맑게 여과된 잔</span><span>오른쪽 · 물을 타 흐려진 잔</span></figcaption>
       </figure>
       <p>냉각 여과는 '위스키를 차갑게 만들어 일부러 플록을 일으킨 뒤, 그 안개를 걸러내 다시 생기지 않게 하는' 일이에요. 반면 '비냉각 여과(non-chill filtered)'는 이 과정을 하지 않아 지방산 에스테르를 그대로 둡니다.</p>
-      <p class="caption" style="transform:none; white-space:normal; margin-bottom:0">흐려짐은 결함이 아니에요 — 온도를 올리면 사라지는 가역적인 현상입니다.</p>
+      <p class="caption" style="transform:none; white-space:normal; margin-bottom:0">흐림 자체는 품질 결함이 아니에요 — 온도가 올라가면 탁도가 줄어들 수 있습니다(도수·성분에 따라 다름).</p>
     </section>
 
     <!-- 6장 · 숫자로 보는 46% -->
@@ -338,12 +342,12 @@ a.topic:visited{color:var(--ink)}
       <span class="cut-no" aria-hidden="true">6 / 7</span>
       <p class="caption">숫자로 보는 46%</p>
       <div class="big year display">46%</div>
-      <p class="big-label"><strong>법이 아닌 관례 — 비냉각 여과의 상징</strong></p>
+      <p class="big-label"><strong>법이 아닌 경험적 관례 — 비냉각 여과의 상징</strong></p>
       <div class="row">
         <div class="mini"><small>46% 미만 · 대부분 냉각 여과</small><span class="display">40–43%</span></div>
         <div class="mini"><small>46% 이상 · 비냉각 다수</small><span class="display red">46%+</span></div>
       </div>
-      <p>46%는 법으로 정한 선이 아니에요. 이 정도면 상온에서 안개가 잘 생기지 않는다는 경험칙이죠. 물이나 얼음으로 46% 아래가 되면 비냉각 여과 위스키도 다시 흐려질 수 있어요. 2010년 번 스튜어트는 번나하베인·딘스턴·토버모리·레데이그를 46.3%로 올리며 냉각 여과를 중단했고, 브루클래디는 46%로 병입하며 냉각 여과를 하지 않아요.</p>
+      <p>46%는 법으로 정한 선이 아니라, 이 정도면 상온에서 안개가 잘 생기지 않는다는 경험에서 굳어진 관례이자 경험칙이에요. 물이나 얼음으로 46% 아래가 되면 비냉각 여과 위스키도 다시 흐려질 수 있어요. 2010년 번 스튜어트는 번나하베인·딘스턴·토버모리·레데이그를 46.3%로 올리며 냉각 여과를 중단했고, 브루클래디는 46%로 병입하며 냉각 여과를 하지 않아요.</p>
     </section>
 
     <!-- 7장 · TODAY'S SIP -->
@@ -351,10 +355,10 @@ a.topic:visited{color:var(--ink)}
       <span class="cut-no" aria-hidden="true">7 / 7</span>
       <div class="p7-copy">
         <p class="caption">TODAY'S SIP</p>
-        <h2 class="display">흐려져도,<br>맛은 <span class="red">그대로</span>.</h2>
+        <h2 class="display">흐림 자체는<br><span class="red">품질 결함</span>이 아니다.</h2>
         <p>냉각 여과가 향을 얼마나 덜어내는지는 아직 의견이 갈려요. 지방산 에스테르를 빼면 과일 향과 질감이 조금 달라진다는 쪽도, 일부 블라인드 테이스팅에서는 전문가도 차이를 잘 구별하지 못했다는 쪽도 있습니다.</p>
-        <p>취향의 문제일 뿐, 흐린 잔이 고장 난 잔은 아니에요. 피트 향이 강한 아일라 위스키 중에도 비냉각 여과를 고집하는 브랜드가 많습니다. 다음엔 피트 이야기로 이어가 볼까요?</p>
-        <span class="btnlike">저장하고 다시 읽기</span>
+        <p>물이나 얼음을 넣으면 도수와 온도가 함께 바뀌어, 흐림과는 별개로 향·맛의 느낌이 달라질 수 있어요. 그래도 흐림 자체는 품질 결함이 아니고, 흐린 잔이 고장 난 잔은 아니에요. 피트 향이 강한 아일라 위스키 중에도 비냉각 여과를 고집하는 브랜드가 많습니다. 더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
         <div class="sign">@whi_riny · <span class="red">위린이</span></div>
       </div>
     </section>
@@ -370,7 +374,7 @@ a.topic:visited{color:var(--ink)}
           <p class="hand">Chill filtered</p>
           <dl>
             <dt>병입 도수</dt><dd>주로 40~43%</dd>
-            <dt>하는 일</dt><dd>0℃ 안팎으로 식혀 지방산 에스테르 마이셸을 80~90% 제거</dd>
+            <dt>하는 일</dt><dd>0℃ 안팎으로 식혀 마이셸을 약 80~90% 제거(일부 기술 노트 기준·공정마다 다름)</dd>
             <dt>물·얼음</dt><dd>넣어도 대체로 맑음</dd>
             <dt>향</dt><dd>일부가 빠진다는 논쟁</dd>
           </dl>
@@ -381,12 +385,12 @@ a.topic:visited{color:var(--ink)}
           <dl>
             <dt>병입 도수</dt><dd>46% 이상이 다수(관례)</dd>
             <dt>하는 일</dt><dd>거르지 않아 지방산 에스테르를 그대로 둠</dd>
-            <dt>물·얼음</dt><dd>넣으면 흐려질 수 있음 — 데우면 회복</dd>
+            <dt>물·얼음</dt><dd>넣으면 흐려질 수 있음 — 온도가 올라가면 탁도가 줄어들 수 있음(도수·성분에 따라 다름)</dd>
             <dt>향</dt><dd>향·질감을 그대로 둔다는 쪽</dd>
           </dl>
         </div>
       </div>
-      <p class="compare-note">46%는 법이 아니라 관례이고, 46% 이상이라고 반드시 비냉각 여과인 것도 아닙니다. 라벨 표기를 확인하세요. 스카치 최소 도수는 40%입니다.</p>
+      <p class="compare-note">46%는 법이 아니라 경험에서 굳어진 관례이고, 46% 이상이라고 반드시 비냉각 여과인 것도 아닙니다. 라벨 표기를 확인하세요. 스카치 최소 도수는 40%입니다.</p>
     </section>
 
   </main>
@@ -398,8 +402,8 @@ a.topic:visited{color:var(--ink)}
     </div>
     <div class="gloss">
       <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>지방산 에스테르 <i>(fatty acid esters)</i></b><p>발효·숙성에서 생기는 긴 사슬 지방산의 에틸 에스테르. 물에 잘 안 녹아 흐림을 만든다</p></div>
-      <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>플록 <i>(flocculation · louche)</i></b><p>긴 사슬 지방산 에스테르가 뭉쳐 마이셸을 이루고 흐려지는 현상. 데우면 되돌아온다</p></div>
-      <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>냉각 여과 <i>(chill filtration)</i></b><p>0℃ 안팎으로 식힌 술을 여과지로 걸러 미셸의 80~90%를 제거하는 병입 전 공정</p></div>
+      <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>플록 <i>(flocculation · louche)</i></b><p>긴 사슬 지방산 에스테르가 뭉쳐 마이셸을 이루고 흐려지는 현상. 온도를 올리면 탁도가 줄어들 수 있다(도수·성분에 따라 다름)</p></div>
+      <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>냉각 여과 <i>(chill filtration)</i></b><p>0℃ 안팎으로 식힌 술을 여과지로 걸러 병입 전에 마이셸을 덜어내는 공정. 제거율은 공정마다 다르며, 일부 기술 노트는 약 80~90%를 제시한다</p></div>
     </div>
   </section>
 
@@ -427,7 +431,7 @@ a.topic:visited{color:var(--ink)}
     <div class="topics" data-related-list>
       <a class="topic" href="../peat/" data-story-id="peat" data-topic="피트(Peat) — 왜 병원 소독약 냄새가 매력적일까">피트(Peat) — 왜 병원 소독약 냄새가 매력적일까<small>아일라 스모키 향의 정체, PPM이라는 숫자</small></a>
       <a class="topic" href="../whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></a>
-      <a class="topic" href="../three-year-rule/" data-story-id="three-year-rule" data-topic="왜 위스키 숙성은 3년 이상일까 — 법으로 정한 기다림">왜 위스키 숙성은 3년 이상일까 — 법으로 정한 기다림<small>1915년 전시법에서 스카치 규정 2009까지</small></a>
+      <a class="topic" href="../three-year-rule/" data-story-id="three-year-rule" data-topic="스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림">스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림<small>1915년 전시법에서 스카치 규정 2009까지</small></a>
     </div>
   </section>
 
@@ -461,7 +465,49 @@ a.topic:visited{color:var(--ink)}
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
 })();
+
 </script>
 <script src="../assets/related.js" defer></script>
 </body>
