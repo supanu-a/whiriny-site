@@ -144,7 +144,11 @@ strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)
 .steam{display:block; width:min(100%,210px); height:auto; margin:10px auto 12px; margin-top:auto}
 
 /* 7장 */
-.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font-weight:700; font-size:15px; background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px}
+.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font:inherit; font-weight:700; font-size:15px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:14px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
 .sign{text-align:right; font-weight:900; margin-top:16px}
 
 /* 한눈에 비교 */
@@ -350,7 +354,7 @@ a.topic:visited{color:var(--ink)}
         <h2 class="display">통이 바뀌면,<br>맛도 <span class="red">바뀝니다</span>.</h2>
         <p>같은 증류소의 같은 술이라도 어떤 통을 지나왔는지에 따라 향·맛·색이 달라집니다. 셰리 캐스크가 항상 더 좋은 것도 아니에요 — 취향의 문제죠.</p>
         <p>그런데 '싱글 몰트'와 '블렌디드'는 또 어떤 차이일까요? 이름만 봐서는 헷갈리는 스카치 용어, 다음에 이어서 짚어볼게요.</p>
-        <span class="btnlike">저장하고 다시 읽기</span>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
         <div class="sign">@whi_riny · <span class="red">위린이</span></div>
       </div>
     </section>
@@ -457,6 +461,47 @@ a.topic:visited{color:var(--ink)}
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
 })();
 </script>
 <script src="../assets/related.js" defer></script>
