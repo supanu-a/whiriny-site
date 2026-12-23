@@ -1,7 +1,7 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-23",
-  "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
+  "updated": "2026-12-24",
+  "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "stories": [
     {
       "id": "ep07",
@@ -9,8 +9,18 @@
       "title": "'천사의 몫'은 정말 오래된 전통일까",
       "subtitle": "오크통에서 사라지는 술, 그 이름의 정체",
       "path": "ep07/",
-      "tags": ["숙성", "오크통", "증발"],
-      "related": ["devils-cut", "whisky-color", "water-of-life", "three-year-rule"]
+      "tags": [
+        "숙성",
+        "오크통",
+        "증발"
+      ],
+      "related": [
+        "devils-cut",
+        "whisky-color",
+        "water-of-life",
+        "three-year-rule"
+      ],
+      "cover": "ep07/assets/cover-angel.webp"
     },
     {
       "id": "devils-cut",
@@ -18,8 +28,18 @@
       "title": "'악마의 몫'은 정말 사라진 것일까",
       "subtitle": "통 나무에 스며들어 끝내 못 꺼내는 위스키",
       "path": "devils-cut/",
-      "tags": ["숙성", "오크통", "증발"],
-      "related": ["ep07", "whisky-color", "water-of-life", "three-year-rule"]
+      "tags": [
+        "숙성",
+        "오크통",
+        "증발"
+      ],
+      "related": [
+        "ep07",
+        "whisky-color",
+        "water-of-life",
+        "three-year-rule"
+      ],
+      "cover": "devils-cut/assets/cover-devil.webp"
     },
     {
       "id": "whisky-color",
@@ -27,8 +47,18 @@
       "title": "위스키는 왜 투명하게 태어나 갈색이 될까",
       "subtitle": "위스키 색의 비밀",
       "path": "whisky-color/",
-      "tags": ["숙성", "오크통", "색", "제조"],
-      "related": ["devils-cut", "ep07", "water-of-life"]
+      "tags": [
+        "숙성",
+        "오크통",
+        "색",
+        "제조"
+      ],
+      "related": [
+        "devils-cut",
+        "ep07",
+        "water-of-life"
+      ],
+      "cover": "whisky-color/assets/cover-color.webp"
     },
     {
       "id": "water-of-life",
@@ -36,8 +66,18 @@
       "title": "'생명의 물' 위스키 이름의 어원",
       "subtitle": "위스키라는 이름은 어디서 왔을까",
       "path": "water-of-life/",
-      "tags": ["어원", "역사", "용어", "스코틀랜드"],
-      "related": ["ep07", "whisky-color", "devils-cut"]
+      "tags": [
+        "어원",
+        "역사",
+        "용어",
+        "스코틀랜드"
+      ],
+      "related": [
+        "ep07",
+        "whisky-color",
+        "devils-cut"
+      ],
+      "cover": "water-of-life/assets/cover-friar.webp"
     },
     {
       "id": "whisky-vs-whiskey",
@@ -45,8 +85,19 @@
       "title": "whisky vs whiskey — 왜 'e'가 붙고 빠질까",
       "subtitle": "한 글자에 담긴 서로 다른 자존심",
       "path": "whisky-vs-whiskey/",
-      "tags": ["어원", "역사", "용어", "스코틀랜드", "아일랜드"],
-      "related": ["water-of-life", "single-malt-vs-blended", "ep07"]
+      "tags": [
+        "어원",
+        "역사",
+        "용어",
+        "스코틀랜드",
+        "아일랜드"
+      ],
+      "related": [
+        "water-of-life",
+        "single-malt-vs-blended",
+        "ep07"
+      ],
+      "cover": "whisky-vs-whiskey/assets/cover-e.webp"
     },
     {
       "id": "sherry-vs-bourbon",
@@ -54,8 +105,19 @@
       "title": "셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까",
       "subtitle": "오크통 하나가 바꾸는 향·맛·색",
       "path": "sherry-vs-bourbon/",
-      "tags": ["숙성", "오크통", "색", "제조"],
-      "related": ["whisky-color", "devils-cut", "ep07", "three-year-rule"]
+      "tags": [
+        "숙성",
+        "오크통",
+        "색",
+        "제조"
+      ],
+      "related": [
+        "whisky-color",
+        "devils-cut",
+        "ep07",
+        "three-year-rule"
+      ],
+      "cover": "sherry-vs-bourbon/assets/cover-casks.webp"
     },
     {
       "id": "single-malt-vs-blended",
@@ -63,8 +125,20 @@
       "title": "싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다?",
       "subtitle": "초보가 가장 많이 헷갈리는 스카치 용어",
       "path": "single-malt-vs-blended/",
-      "tags": ["제조", "스코틀랜드", "용어", "역사"],
-      "related": ["whisky-vs-whiskey", "sherry-vs-bourbon", "whisky-color", "peat", "three-year-rule"]
+      "tags": [
+        "제조",
+        "스코틀랜드",
+        "용어",
+        "역사"
+      ],
+      "related": [
+        "whisky-vs-whiskey",
+        "sherry-vs-bourbon",
+        "whisky-color",
+        "peat",
+        "three-year-rule"
+      ],
+      "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
     {
       "id": "peat",
@@ -72,8 +146,17 @@
       "title": "피트(Peat) — 왜 병원 소독약 냄새가 매력적일까",
       "subtitle": "아일라 스모키 향의 정체, PPM이라는 숫자",
       "path": "peat/",
-      "tags": ["피트", "스모키", "아일라"],
-      "related": ["single-malt-vs-blended", "chill-filtration", "whisky-color"]
+      "tags": [
+        "피트",
+        "스모키",
+        "아일라"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "chill-filtration",
+        "whisky-color"
+      ],
+      "cover": "peat/assets/cover-peat.webp"
     },
     {
       "id": "three-year-rule",
@@ -81,8 +164,21 @@
       "title": "스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림",
       "subtitle": "1915년 전시법에서 스카치 규정 2009까지",
       "path": "three-year-rule/",
-      "tags": ["숙성", "역사", "스코틀랜드", "아일랜드", "제조"],
-      "related": ["ep07", "devils-cut", "sherry-vs-bourbon", "single-malt-vs-blended", "whisky-vs-whiskey"]
+      "tags": [
+        "숙성",
+        "역사",
+        "스코틀랜드",
+        "아일랜드",
+        "제조"
+      ],
+      "related": [
+        "ep07",
+        "devils-cut",
+        "sherry-vs-bourbon",
+        "single-malt-vs-blended",
+        "whisky-vs-whiskey"
+      ],
+      "cover": "three-year-rule/assets/cover-3year.webp"
     },
     {
       "id": "chill-filtration",
@@ -90,8 +186,18 @@
       "title": "냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까",
       "subtitle": "46% ABV라는 경계와 플록 현상",
       "path": "chill-filtration/",
-      "tags": ["제조", "색", "여과", "병입"],
-      "related": ["peat", "whisky-color", "three-year-rule"]
+      "tags": [
+        "제조",
+        "색",
+        "여과",
+        "병입"
+      ],
+      "related": [
+        "peat",
+        "whisky-color",
+        "three-year-rule"
+      ],
+      "cover": "chill-filtration/assets/cover-cloud.webp"
     }
   ]
 }
