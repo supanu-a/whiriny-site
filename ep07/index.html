@@ -62,8 +62,6 @@ a:hover{color:var(--red)}
 .kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
 .kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
 .hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
-.hero h1 .u{position:relative; white-space:nowrap}
-.hero h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.05em; height:.1em; background:var(--red)}
 .deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
 .byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
 .byline b{color:var(--ink); font-weight:700}
@@ -158,7 +156,7 @@ strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
 
 /* 핵심 용어 */
 .terms{margin-top:44px}
-.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; padding-bottom:8px}
 .terms-head .kicker{margin:0}
 .terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
 .gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
@@ -178,7 +176,7 @@ strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
 
 /* 다음에 읽을 이야기 */
 .next{margin-top:42px}
-.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:8px}
 .next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
 .topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
 .topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
@@ -402,7 +400,7 @@ footer .red{color:var(--red)}
       <header class="hero">
         <div class="hero-copy">
           <p class="kicker">CRAFT · 숙성</p>
-          <h1>'천사의 몫'은<br>정말 <span class="u">오래된</span> 전통일까</h1>
+          <h1>'천사의 몫'은<br>정말 오래된 전통일까</h1>
           <p class="deck">오크통에서 사라지는 술, 그 이름의 정체</p>
           <p class="byline">글 <b>위린이</b> · 읽는 시간 약 5분</p>
         </div>
@@ -494,7 +492,7 @@ footer .red{color:var(--red)}
 
       <section class="closing" aria-label="오늘의 한 잔">
         <p class="kicker">TODAY'S SIP</p>
-        <h2>이름은 최근에 붙었지만,<br>손실은 <span class="hl-r">오래됐다.</span></h2>
+        <h2>이름은 최근에 붙었지만,<br>손실은 오래됐다.</h2>
         <p>'천사의 몫'이라는 이름은 1970년 코냑 이야기에서 영어권에 퍼졌습니다. 반면 통 속 술이 사라지는 일 자체는 위스키가 숙성되는 내내, 해마다 일어나죠. 스코틀랜드에서 해마다 약 2%, 20년이면 약 33%. <span class="hl-b">낭만적인 이름과 달리 증발은 아주 현실적인 비용입니다.</span></p>
         <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
         <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
@@ -532,7 +530,7 @@ footer .red{color:var(--red)}
     <section class="next" aria-label="다음에 읽을 이야기">
       <div class="next-head">
         <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
-        <h2>이어서 <span class="red">궁금하다면</span></h2>
+        <h2>이어서 궁금하다면</h2>
       </div>
       <div class="topics" data-related-list>
         <a class="topic" href="../devils-cut/" data-story-id="devils-cut" data-topic="'악마의 몫'은 정말 사라진 것일까">'악마의 몫'은 정말 사라진 것일까<small>통 나무에 스며들어 끝내 못 꺼내는 위스키</small></a>
