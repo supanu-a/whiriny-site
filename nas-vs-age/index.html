@@ -238,9 +238,9 @@ footer .red{color:var(--red)}
 
 /* 그림 1 · 연수 블렌딩 도식 */
 .age-blend{display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); align-items:stretch; gap:6px}
-.cask-card{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; padding:10px 3px 8px; border:1px solid rgba(20,18,16,.45); background:var(--white); text-align:center}
+.cask-card{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; padding:10px 3px 8px; border:1px solid rgba(20,18,16,.45); background:var(--paper); text-align:center}
 .cask-card.young{border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red)}
-.cask-card svg{display:block; width:52px; height:auto; margin-bottom:3px}
+.cask-card .cask-art{display:block; width:67px; height:67px; margin-bottom:3px}
 .cask-age{font-family:"Noto Serif KR",serif; font-weight:800; font-size:19px; line-height:1.2}
 .cask-card.young .cask-age{color:var(--red)}
 .cask-sub{font-size:10.5px; font-weight:700; letter-spacing:.01em; color:var(--soft); line-height:1.35}
@@ -248,8 +248,8 @@ footer .red{color:var(--red)}
 .blend-plus{align-self:center; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:24px; color:var(--soft); line-height:1}
 .blend-arrow{display:flex; align-items:center; justify-content:center; gap:8px; margin:7px 0 5px; color:var(--soft); font-size:11px; font-weight:700; letter-spacing:.14em}
 .blend-arrow svg{display:block; height:26px; width:auto}
-.bottle-result{display:flex; align-items:center; justify-content:center; gap:16px; padding:10px 12px; border:1px solid rgba(20,18,16,.45); background:var(--white)}
-.bottle-ico{display:block; width:84px; height:auto; flex:none}
+.bottle-result{display:flex; align-items:center; justify-content:center; gap:14px; padding:10px 12px; border:1px solid rgba(20,18,16,.45); background:var(--paper)}
+.bottle-art{display:block; width:98px; height:98px; flex:none}
 .bottle-copy{display:flex; flex-direction:column; gap:2px; min-width:0}
 .bottle-k{font-size:10.5px; font-weight:800; letter-spacing:.14em; color:var(--soft)}
 .bottle-age{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; letter-spacing:-.01em; color:var(--red)}
@@ -291,11 +291,15 @@ footer .red{color:var(--red)}
 }
 @media (max-width:400px){
   .age-blend{gap:4px}
-  .cask-card svg{width:46px}
+  .cask-card .cask-art{width:58px; height:58px}
   .cask-age{font-size:17px}
-  .bottle-ico{width:74px}
+  .bottle-art{width:86px; height:86px}
   .bottle-age{font-size:28px}
   .bottle-result{gap:12px}
+}
+@media (min-width:640px){
+  .cask-card .cask-art{width:90px; height:90px}
+  .bottle-art{width:116px; height:116px}
 }
 </style>
 </head>
@@ -344,15 +348,15 @@ footer .red{color:var(--red)}
             <p class="diag-title">18년 + 15년 + 12년을 섞으면, 라벨은?</p>
           </div>
           <div class="age-blend">
-            <div class="cask-card"><svg viewBox="0 0 64 58" aria-hidden="true"><path d="M16 5 C9 17 9 41 16 53 L48 53 C55 41 55 17 48 5 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.5 17 Q32 21 52.5 17 M11.5 41 Q32 45 52.5 41" fill="none" stroke="#141210" stroke-width="2.4"/><path d="M25 5 C23 17 23 41 25 53 M39 5 C41 17 41 41 39 53" fill="none" stroke="rgba(20,18,16,.35)" stroke-width="1.4"/><circle cx="32" cy="29" r="2.8" fill="#141210"/></svg><b class="cask-age">18년</b><span class="cask-sub">원액 A</span></div>
+            <div class="cask-card"><img class="cask-art" src="assets/barrel-18.webp" width="512" height="512" alt="안경을 쓰고 지팡이를 짚은 다정한 노신사 오크통 캐릭터" loading="lazy" decoding="async"><b class="cask-age">18년</b><span class="cask-sub">원액 A</span></div>
             <span class="blend-plus" aria-hidden="true">+</span>
-            <div class="cask-card"><svg viewBox="0 0 64 58" aria-hidden="true"><path d="M16 5 C9 17 9 41 16 53 L48 53 C55 41 55 17 48 5 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.5 17 Q32 21 52.5 17 M11.5 41 Q32 45 52.5 41" fill="none" stroke="#141210" stroke-width="2.4"/><path d="M25 5 C23 17 23 41 25 53 M39 5 C41 17 41 41 39 53" fill="none" stroke="rgba(20,18,16,.35)" stroke-width="1.4"/><circle cx="32" cy="29" r="2.8" fill="#141210"/></svg><b class="cask-age">15년</b><span class="cask-sub">원액 B</span></div>
+            <div class="cask-card"><img class="cask-art" src="assets/barrel-15.webp" width="512" height="512" alt="한 손을 흔들며 환하게 웃는 명랑한 오크통 캐릭터" loading="lazy" decoding="async"><b class="cask-age">15년</b><span class="cask-sub">원액 B</span></div>
             <span class="blend-plus" aria-hidden="true">+</span>
-            <div class="cask-card young"><svg viewBox="0 0 64 58" aria-hidden="true"><path d="M16 5 C9 17 9 41 16 53 L48 53 C55 41 55 17 48 5 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.5 17 Q32 21 52.5 17 M11.5 41 Q32 45 52.5 41" fill="none" stroke="#141210" stroke-width="2.4"/><path d="M25 5 C23 17 23 41 25 53 M39 5 C41 17 41 41 39 53" fill="none" stroke="rgba(20,18,16,.35)" stroke-width="1.4"/><circle cx="32" cy="29" r="2.8" fill="#141210"/></svg><b class="cask-age">12년</b><span class="cask-sub">가장 어린 원액</span></div>
+            <div class="cask-card young"><img class="cask-art" src="assets/barrel-12.webp" width="512" height="512" alt="빨간 목도리를 두르고 두 팔을 번쩍 든 가장 어린 오크통 캐릭터" loading="lazy" decoding="async"><b class="cask-age">12년</b><span class="cask-sub">가장 어린 원액</span></div>
           </div>
           <div class="blend-arrow"><span>블렌딩</span><svg viewBox="0 0 14 30" aria-hidden="true"><path d="M7 1 V26 M2 21 L7 27 L12 21" fill="none" stroke="#141210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
           <div class="bottle-result">
-            <svg class="bottle-ico" viewBox="0 0 120 170" role="img" aria-label="라벨에 12년이라고 적힌 병"><defs><clipPath id="btl-ep11"><path d="M50 12 h20 v22 c0 10 18 14 18 34 v74 c0 9 -7 16 -16 16 H48 c-9 0 -16 -7 -16 -16 v-74 c0 -20 18 -24 18 -34 Z"/></clipPath></defs><rect x="46" y="3" width="28" height="14" rx="2" fill="#141210"/><path d="M50 12 h20 v22 c0 10 18 14 18 34 v74 c0 9 -7 16 -16 16 H48 c-9 0 -16 -7 -16 -16 v-74 c0 -20 18 -24 18 -34 Z" fill="#f8f2e4" stroke="#141210" stroke-width="3" stroke-linejoin="round"/><g clip-path="url(#btl-ep11)"><rect x="28" y="74" width="64" height="90" fill="#d68a2e"/><rect x="28" y="74" width="64" height="5" fill="#b96f1e"/></g><rect x="33" y="85" width="54" height="46" fill="#f8f2e4" stroke="#141210" stroke-width="2.4"/><text x="60" y="112" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="29" fill="#d42a1f">12</text><text x="60" y="124" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-weight="700" font-size="6.4" letter-spacing="1" fill="#141210">YEARS OLD</text></svg>
+            <img class="bottle-art" src="assets/bottle-cute.webp" width="512" height="512" alt="호박빛 위스키가 담긴 귀여운 병 캐릭터(빈 라벨)" loading="lazy" decoding="async">
             <div class="bottle-copy"><span class="bottle-k">병 라벨</span><b class="bottle-age">12 Years Old</b><span class="bottle-sub">가장 어린 원액의 나이가 기준</span></div>
           </div>
           <figcaption>18·15·12년을 섞으면 평균은 15년이지만, 라벨에 적을 수 있는 숫자는 가장 어린 12년뿐입니다. (스카치 규정 2009 제12조)</figcaption>
