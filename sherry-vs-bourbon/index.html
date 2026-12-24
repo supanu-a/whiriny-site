@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까 · 위스키 인문학</title>
-<meta name="description" content="같은 오크통이라도 나무 종, 굽는 법, 전에 담았던 술에 따라 맛과 색이 달라집니다. 아메리칸 화이트 오크의 버번 캐스크와 셰리로 시즈닝한 셰리 캐스크를 비교합니다.">
+<meta name="description" content="미국 버번은 불에 그을린 새 오크통, 셰리 캐스크는 셰리 와인으로 시즈닝한 유러피언 오크 통. 나무 종과 굽기, 전에 담았던 술이 향·맛·색을 어떻게 바꾸는지.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까 · 위스키 인문학">
 <meta property="og:description" content="오크통 하나가 바꾸는 향·맛·색">
@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://supanu-a.github.io/whiriny-site/sherry-vs-bourbon/">
 <link rel="canonical" href="https://supanu-a.github.io/whiriny-site/sherry-vs-bourbon/">
 <meta name="theme-color" content="#f3ecdd">
-<!-- GA4: 측정 ID를 받으면 아래 따옴표 안에만 넣으면 돼요. 비어 있으면 gtag.js를 불러오지 않아요. -->
+<!-- GA4 -->
 <script>
   const GA4_ID = "G-TL0P00GGMT";
   window.dataLayer = window.dataLayer || [];
@@ -29,409 +29,523 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
+
+
 :root{
   --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
-  --ink:#141210; --soft:#4a443d; --red:#d42a1f;
-  --line:3.5px solid var(--ink);
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%; overflow-x:hidden}
 body{
   margin:0; color:var(--ink); background-color:var(--paper);
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  font:16px/1.75 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
   word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
 }
-a{color:var(--ink); text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:3px}
-.display{font-family:"Black Han Sans", "Noto Sans KR", sans-serif; font-weight:400; letter-spacing:-.01em}
-.hand{font-family:"Gaegu", "Noto Sans KR", cursive}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
 .red{color:var(--red)}
-b,strong{font-weight:900}
-strong.mark{background:linear-gradient(transparent 58%, rgba(212,42,31,.28) 58%)}
-
-.page{max-width:1040px; margin:0 auto; padding:0 18px 20px}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
 
 /* 상단 띠 */
-.masthead{display:flex; align-items:center; justify-content:space-between; margin:16px 0 18px; padding:9px 14px; background:var(--ink); color:var(--paper); box-shadow:5px 5px 0 var(--red)}
-.masthead .display{font-size:19px; letter-spacing:.02em}
-.masthead .hand{font-size:18px; font-weight:700; line-height:1.2}
-
-/* 만화 페이지 그리드 */
-.comic{display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); gap:20px; align-items:stretch}
-.panel{
-  position:relative; display:flex; flex-direction:column;
-  background:var(--paper2); border:var(--line); box-shadow:8px 8px 0 var(--ink);
-  padding:24px 20px 20px;
-}
-.cover{grid-column:span 12}
-.p2{grid-column:span 4}
-.p3{grid-column:span 8}
-.p4{grid-column:span 4}
-.p5{grid-column:span 8}
-.p6{grid-column:span 4}
-.p7{grid-column:span 8}
-.compare{grid-column:span 12}
-
-/* 컷 번호 칩 */
-.cut-no{position:absolute; top:-4px; right:-4px; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; line-height:1; letter-spacing:.08em; padding:7px 10px 6px; z-index:3}
-.chip{display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; letter-spacing:.08em; padding:4px 10px 3px; line-height:1.5}
-
-/* 내레이션 캡션 박스 */
-.caption{display:inline-block; align-self:flex-start; background:var(--cream); border:2.5px solid var(--ink); padding:4px 11px 3px; font-size:13.5px; font-weight:700; line-height:1.5; margin:0 0 12px; box-shadow:3px 3px 0 rgba(20,18,16,.22); transform:rotate(-1deg)}
-.note{border:3px solid var(--red); background:#fff6f2; color:var(--red); font-weight:700; padding:10px 12px; font-size:14.5px; line-height:1.6; margin-top:12px}
-
-/* 말풍선 */
-.bubble{position:relative; background:var(--white); border:3px solid var(--ink); border-radius:24px; padding:14px 16px; margin:12px 0 24px; font-size:21px; line-height:1.45; box-shadow:4px 4px 0 rgba(20,18,16,.2)}
-.bubble::after{content:""; position:absolute; left:30px; bottom:-17px; width:22px; height:18px; background:var(--white); border-right:3px solid var(--ink); border-bottom:3px solid var(--ink); transform:skewX(-35deg); border-bottom-right-radius:4px}
-.bubble.small{font-size:17px; line-height:1.55; margin:12px 0 20px; padding:12px 15px}
-.bubble b{color:var(--red)}
-
-/* 도장 */
-.stamp{display:inline-block; align-self:flex-start; color:var(--red); border:3px solid var(--red); padding:2px 12px 0; transform:rotate(-4deg); font-family:"Black Han Sans", sans-serif; font-size:18px; letter-spacing:.05em; line-height:1.5; margin:2px 0 10px}
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
 
 /* 표지 */
-.cover{padding:26px 22px 22px; overflow:hidden}
-.cover::before{content:""; position:absolute; left:-24px; bottom:-24px; width:230px; height:150px; background:radial-gradient(rgba(212,42,31,.38) 1.5px, transparent 1.7px) 0 0/9px 9px; transform:rotate(-7deg); pointer-events:none}
-.cover-inner{position:relative; z-index:1; display:grid; grid-template-columns:1.06fr .94fr; gap:24px; align-items:center}
-.cover h1{font-size:clamp(38px, 6.3vw, 66px); line-height:1.12; margin:14px 0 16px; letter-spacing:-.01em}
-.cover h1 .u{color:var(--red); position:relative; white-space:nowrap}
-.cover h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.02em; height:.12em; background:var(--red)}
-.cover .sub{display:inline-block; font-size:19px; font-weight:700; line-height:1.45; background:var(--cream); border:2.5px solid var(--ink); padding:7px 14px 5px; box-shadow:4px 4px 0 var(--ink); transform:rotate(-1.2deg); margin:0}
-.cover-art{position:relative}
-.cover-art img{display:block; width:100%; height:auto; border:3px solid var(--ink); box-shadow:6px 6px 0 rgba(20,18,16,.3); background:#efe5cf}
-.mini-bubble{position:absolute; top:7%; left:5%; z-index:2; background:var(--white); border:3px solid var(--ink); border-radius:16px; padding:4px 10px 2px; font-family:"Gaegu", cursive; font-weight:700; font-size:17px; line-height:1.3; transform:rotate(-5deg); box-shadow:3px 3px 0 rgba(20,18,16,.25)}
-.mini-bubble::after{content:""; position:absolute; right:-11px; top:42%; width:12px; height:12px; background:var(--white); border-top:3px solid var(--ink); border-right:3px solid var(--ink); transform:rotate(45deg)}
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.hero h1 .u{position:relative; white-space:nowrap}
+.hero h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.05em; height:.1em; background:var(--red)}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
 
-/* 패널 공통 타이포 */
-.panel h2{font-size:clamp(24px, 3vw, 34px); line-height:1.25; margin:4px 0 12px; letter-spacing:-.01em}
-.panel p{margin:0 0 12px}
-.panel .art{margin:4px 0 14px}
-.art{position:relative; margin:0}
-.art img{display:block; width:100%; height:auto; border:3px solid var(--ink); background:#efe5cf; box-shadow:5px 5px 0 rgba(20,18,16,.28)}
-.art figcaption{font-family:"Gaegu", cursive; font-weight:700; font-size:16px; line-height:1.35; color:var(--soft); margin-top:7px}
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
 
-/* 2장 */
-.p2{background:var(--paper2) radial-gradient(rgba(212,42,31,.16) 1.3px, transparent 1.5px) 0 0/11px 11px}
-.p2 .caption{margin-top:4px}
-.slam{font-size:clamp(28px, 3.3vw, 38px); line-height:1.22; margin:2px 0 6px}
-.p2 .stamp{margin-top:auto}
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
 
-/* 3장 · 7장 나란한 컷 */
-.split{display:grid; gap:20px; align-items:start}
-.p3 .split{grid-template-columns:1.2fr .8fr}
-.p7 .split{grid-template-columns:1.28fr .72fr}
-.p3 h2{font-size:clamp(24px, 3vw, 32px)}
-.p3 .art{margin-top:0}
-.p7 h2{font-size:clamp(24px, 2.75vw, 29px)}
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
 
-/* 5장 */
-.p5 h2{margin-bottom:14px}
-.p5 .art{margin-bottom:14px}
-.p5 .art figcaption{display:flex; flex-wrap:wrap; gap:6px 14px; font-family:"Noto Sans KR", sans-serif; font-size:13px; font-weight:700; color:var(--soft); margin-top:8px}
-.p5 .art figcaption span::before{content:"■ "; color:var(--red)}
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
 
-/* 4장 · 숫자 컷 */
-.p6{background:var(--paper2) radial-gradient(rgba(212,42,31,.22) 1.4px, transparent 1.6px) 0 0/10px 10px}
-.big{font-family:"Black Han Sans", sans-serif; font-size:clamp(96px, 12vw, 132px); line-height:.95; color:var(--red); -webkit-text-stroke:2px var(--ink); text-shadow:5px 5px 0 var(--ink); margin:4px 0 6px; letter-spacing:-.02em}
-.big-label{margin:0 0 10px !important}
-.row{display:flex; gap:10px; align-items:stretch; margin:10px 0 14px}
-.mini{flex:1; border:3px solid var(--ink); background:var(--white); padding:8px 9px 7px; box-shadow:3px 3px 0 var(--ink)}
-.mini .display{font-size:clamp(20px, 2.5vw, 32px); line-height:1.05; display:block; margin-top:2px; white-space:nowrap}
-.mini small{display:block; font-size:12px; color:var(--soft); font-weight:700; line-height:1.4}
-.p4 h2{font-size:clamp(25px, 3vw, 34px)}
-.p4 .bubble{margin-top:0; margin-bottom:22px}
-.sfx{position:absolute; right:14px; top:44px; font-family:"Gaegu", cursive; font-weight:700; font-size:21px; color:var(--red); transform:rotate(9deg); pointer-events:none; line-height:1}
-.steam{display:block; width:min(100%,210px); height:auto; margin:10px auto 12px; margin-top:auto}
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
 
-/* 7장 */
-.btnlike{display:inline-block; align-self:flex-start; border:3px solid var(--ink); border-radius:999px; padding:5px 18px; font:inherit; font-weight:700; font-size:15px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
-.btnlike:hover,.btnlike:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
-.btnlike:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
-.copy-status{display:inline-block; margin-left:10px; font-size:14px; font-weight:700; color:var(--red); vertical-align:middle}
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
 .copy-status:empty{display:none}
-.sign{text-align:right; font-weight:900; margin-top:16px}
-
-/* 한눈에 비교 */
-.compare h2{margin-bottom:14px}
-.bars{display:grid; gap:13px; margin:2px 0 12px}
-.bar-head{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:4px}
-.bar-name{font-weight:900; font-size:15px}
-.bar-name small{font-weight:700; font-size:11.5px; color:var(--soft); margin-left:5px}
-.bar-val{font-size:27px; line-height:1}
-.bar-track{position:relative; height:26px; border:3px solid var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink)}
-.bar-fill{display:block; height:100%; background-color:var(--red); background-image:radial-gradient(rgba(20,18,16,.5) 1.3px, transparent 1.5px); background-size:6px 6px; border-right:3px solid var(--ink)}
-.compare-note{font-size:13.5px; color:var(--soft); font-weight:700; margin:10px 0 0; border-top:2px dashed rgba(20,18,16,.35); padding-top:9px}
-
-/* 아래 섹션 공통 */
-.below{margin-top:34px}
-.below-head{display:flex; align-items:center; gap:10px; margin:0 0 14px; flex-wrap:wrap}
-.below-head .caption{margin:0; transform:none}
-.below-head h2{margin:0; font-size:clamp(22px, 2.4vw, 28px)}
 
 /* 핵심 용어 */
-.gloss{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px}
-.gloss-card{position:relative; border:var(--line); background:var(--paper2); box-shadow:6px 6px 0 var(--ink); padding:20px 16px 16px}
-.gloss-card b{display:block; font-family:"Black Han Sans", sans-serif; font-weight:400; font-size:21px; line-height:1.35; color:var(--red); margin-bottom:4px; letter-spacing:0}
-.gloss-card b i{font-family:"Noto Sans KR", sans-serif; font-style:normal; font-size:13px; font-weight:700; color:var(--soft)}
-.gloss-card p{margin:0; font-size:15px; line-height:1.65}
-.g-no{position:absolute; top:-4px; right:-4px; background:var(--ink); color:var(--paper); font-size:11px; font-weight:700; letter-spacing:.08em; padding:5px 8px 4px; line-height:1}
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
 
 /* 참고 자료 */
-.sources ol{margin:2px 0 10px; padding-left:20px; font-size:14px; line-height:1.6; columns:2; column-gap:34px}
-.sources li{margin:0 0 7px; break-inside:avoid}
-.sources .extra{color:var(--soft); font-size:13px; line-height:1.65; margin:6px 0 0; border-top:2px dashed rgba(20,18,16,.35); padding-top:9px}
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
 
-/* 다음 주제 */
-.next{margin-top:36px}
-.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px}
-.next-head h2{margin:0; font-size:clamp(24px, 2.8vw, 30px)}
-.topics{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; counter-reset:next}
-.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:var(--line); box-shadow:6px 6px 0 var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:900; font-size:17px; line-height:1.45; cursor:pointer; transition:transform .08s, box-shadow .08s}
-.topic::before{content:"NEXT 0" counter(next); counter-increment:next; display:block; font-family:"Black Han Sans", sans-serif; font-weight:400; font-size:13px; letter-spacing:.14em; color:var(--red); margin-bottom:7px}
-.topic small{display:block; font-weight:400; font-size:14px; color:var(--soft); margin-top:6px; line-height:1.5}
-.topic:hover,.topic:focus-visible{box-shadow:6px 6px 0 var(--red); outline:none}
-.topic:active{transform:translate(3px,3px); box-shadow:2px 2px 0 var(--ink)}
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
 a.topic{text-decoration:none; color:var(--ink)}
 a.topic:visited{color:var(--ink)}
 .notice{display:none}
 .notice.show{display:block}
-.notice strong{color:var(--red)}
 
-footer{display:flex; justify-content:space-between; border-top:var(--line); margin-top:34px; padding:14px 2px 34px; font-weight:700; font-size:14px}
+/* 생성 이미지 안내 */
+.ai-disclosure{margin:26px 2px 0; padding-top:12px; border-top:1px dashed rgba(20,18,16,.3); font-size:12px; line-height:1.7; color:var(--soft); letter-spacing:.01em}
 
-/* 모바일: 1열 리듬 */
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
 @media (max-width:880px){
-  .page{padding:0 13px 18px}
-  .comic{grid-template-columns:1fr; gap:17px}
-  .comic > .panel{grid-column:auto}
-  .panel{padding:20px 16px 18px; box-shadow:5px 5px 0 var(--ink)}
-  .cover{padding:22px 16px 18px}
-  .cover-inner{grid-template-columns:1fr; gap:16px}
-  .cover::before{width:150px; height:100px}
-  .cover h1{font-size:clamp(36px, 11.4vw, 52px); margin:12px 0 14px}
-  .cover .sub{font-size:17px}
-  .mini .display{font-size:30px}
-  .split{grid-template-columns:1fr; gap:14px}
-  .p7 .split{grid-template-columns:1fr}
-  .steam{display:none}
-  .p3 .art figcaption{margin-bottom:2px}
-  .gloss{grid-template-columns:1fr}
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
   .topics{grid-template-columns:1fr}
   .sources ol{columns:1}
-  .below{margin-top:30px}
-  .big{font-size:clamp(100px, 32vw, 128px)}
-  .sfx{top:42px}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
 }
-/* 좁은 휴대폰: 세로 일러스트가 너무 커지지 않게 */
-@media (max-width:639px){
-  .cover-art, .p3 .art, .p7 .art{max-width:460px; width:100%; margin-left:auto; margin-right:auto}
-}
-/* 태블릿 세로(640~880px): 바깥은 1열, 안쪽 2칸은 유지 */
-@media (min-width:640px) and (max-width:880px){
-  .cover-inner{grid-template-columns:1.06fr .94fr; gap:20px}
-  .cover h1{font-size:clamp(34px, 5.4vw, 46px)}
-  .p3 .split{grid-template-columns:1.2fr .8fr}
-  .p7 .split{grid-template-columns:1.28fr .72fr}
-  .cover-art, .p3 .art, .p7 .art{max-width:none}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
 }
 
-/* 공용 연관 추천: 링크 카드 */
-a.topic{text-decoration:none; color:var(--ink)}
-a.topic:visited{color:var(--ink)}
-/* 긴 영문 숫자·단어용 */
-.big.word{font-size:clamp(42px, 6vw, 74px); letter-spacing:-.01em}
-.big.year{font-size:clamp(56px, 7.2vw, 88px); letter-spacing:-.02em; white-space:nowrap}
-/* 이미지 없는 TODAY'S SIP */
-.p7.solo .p7-copy{max-width:700px}
-/* 한눈에 비교: 2장 카드 */
-.vs-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:6px 0 12px}
-.vs-card{border:3px solid var(--ink); background:var(--white); box-shadow:5px 5px 0 var(--ink); padding:14px 16px 12px}
-.vs-card.hot{background:#fff6f2}
-.vs-card h3{margin:0 0 0; font-family:"Black Han Sans", sans-serif; font-weight:400; font-size:clamp(22px, 2.6vw, 30px); line-height:1.2}
-.vs-card .hand{font-size:19px; color:var(--soft); font-weight:700; margin:0 0 10px; line-height:1.3}
-.vs-card dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:6px 12px; font-size:14.5px; line-height:1.55}
-.vs-card dt{font-weight:900; color:var(--red); white-space:nowrap}
-.vs-card dd{margin:0}
-@media (max-width:639px){.vs-grid{grid-template-columns:1fr}}
 
-/* p4 는 그림 없이 문단만 */
-.p4 p{font-size:15px}
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+
+
+/* 그림 공용: 도식 리드 */
+.diag-lead{margin:0 0 12px; font-size:13.5px; line-height:1.65; color:var(--soft); font-weight:500}
+.diag-lead b{color:var(--ink); font-weight:800}
+
+/* 그림 공용: 2단 비교 카드 (.anc-*) */
+.anc-cols{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.anc-col{padding:11px 12px 10px; background:var(--white); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink)}
+.anc-col-b{border-top-color:var(--red)}
+.anc-chip{display:inline-block; font-size:10.5px; font-weight:800; letter-spacing:.12em; color:var(--red); margin-bottom:5px}
+.anc-col b{display:block; font-family:"Noto Serif KR",serif; font-size:19px; font-weight:800; line-height:1.3}
+.anc-col em{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:14px; color:var(--soft); line-height:1.35}
+.anc-ex{display:block; margin-top:5px; font-size:11.5px; line-height:1.5; color:var(--soft)}
+.anc-same{display:flex; gap:12px; align-items:center; margin:10px 0; padding:12px 14px; background:var(--ink); color:var(--paper)}
+.anc-mark{flex:none; display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; background:var(--red); color:#fff; font-family:"Cormorant Garamond",Georgia,serif; font-weight:700; font-size:22px; line-height:1; border-radius:50%}
+.anc-same b{display:block; font-family:"Noto Serif KR",serif; font-size:16.5px; font-weight:800; line-height:1.35}
+.anc-same small{display:block; font-size:12px; line-height:1.55; color:rgba(243,236,221,.78); margin-top:2px}
+.anc-rows{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.anc-row{display:grid; grid-template-columns:116px minmax(0,1fr) minmax(0,1fr); gap:0 14px; padding:11px 0; border-top:1px solid var(--faint)}
+.anc-row:first-child{border-top:0}
+.anc-k{font-size:12px; font-weight:800; letter-spacing:.04em; color:var(--soft); padding-top:1px}
+.anc-v{font-size:13.5px; line-height:1.6; min-width:0}
+.anc-v small{display:block; font-size:12px; line-height:1.55; color:var(--soft); margin-top:2px}
+.anc-v b{font-weight:800}
+.anc-lab{display:none}
+@media (max-width:640px){
+  .anc-cols{gap:8px}
+  .anc-col{padding:9px 10px 8px}
+  .anc-col b{font-size:17px}
+  .anc-same{padding:11px 12px; gap:10px}
+  .anc-same b{font-size:15px}
+  .anc-mark{width:28px; height:28px; font-size:19px}
+  .anc-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2px 12px; padding:10px 0}
+  .anc-k{grid-column:1 / -1; margin-bottom:5px; color:var(--ink)}
+  .anc-v{font-size:13px}
+  .anc-lab{display:block; font-size:10px; font-weight:800; letter-spacing:.1em; color:var(--red); margin-bottom:2px}
+}
+.compare .diag-head{margin:0 0 14px}
+.compare h2.diag-title{font-size:clamp(22px,2.5vw,27px); margin:0}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 그림 공용: 단계 흐름 (.flow) */
+.flow{display:grid; gap:6px}
+.flow-card{display:flex; flex-direction:column; gap:2px; padding:11px 12px 10px; border:1px solid rgba(20,18,16,.42); background:var(--paper); min-width:0}
+.flow-card.hot{border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red)}
+.flow-n{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:14px; color:var(--red); line-height:1}
+.flow-b{font-family:"Noto Serif KR",serif; font-weight:800; font-size:16px; line-height:1.32; letter-spacing:-.01em}
+.flow-card.hot .flow-b{color:var(--red)}
+.flow-d{font-size:12.5px; line-height:1.58; color:var(--soft)}
+.flow-d b{font-weight:800; color:var(--ink)}
+.flow-arrow{display:flex; align-items:center; justify-content:center; color:var(--soft); font-family:Georgia,serif; font-size:18px; line-height:1}
+.flow-sw{display:block; height:12px; margin-top:6px; border:1px solid rgba(20,18,16,.35); border-radius:2px}
+@media (max-width:699px){ .flow-arrow{height:14px; transform:rotate(90deg)} }
+@media (min-width:700px){
+  .flow.c3{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) 16px minmax(0,1fr)}
+  .flow.c4{grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr) 14px minmax(0,1fr) 14px minmax(0,1fr)}
+}
+
+/* 그림 공용: 타임라인 (.tl) */
+.tl{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.tl-row{display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px; padding:11px 2px; border-top:1px solid var(--faint); align-items:baseline}
+.tl-row:first-child{border-top:0}
+.tl-y{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:19px; line-height:1.25; color:var(--red); letter-spacing:.01em}
+.tl-b{font-family:"Noto Serif KR",serif; font-weight:800; font-size:16px; line-height:1.35; letter-spacing:-.01em}
+.tl-b em{font-family:"Noto Sans KR",sans-serif; font-style:normal; font-weight:700; font-size:11.5px; color:var(--red); letter-spacing:.06em; margin-left:6px}
+.tl-d{margin:3px 0 0; font-size:12.5px; line-height:1.6; color:var(--soft)}
+.tl-d b{font-weight:800; color:var(--ink)}
+@media (max-width:640px){
+  .tl-row{grid-template-columns:64px minmax(0,1fr); gap:10px; padding:10px 0}
+  .tl-y{font-size:17px}
+}
+
+/* 그림 공용: 가로 막대 (.g-list) */
+.g-list{display:grid; gap:12px}
+.g-head{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:5px; flex-wrap:wrap}
+.g-name{font-family:"Noto Serif KR",serif; font-weight:800; font-size:15px; line-height:1.3}
+.g-name small{display:block; font-family:"Noto Sans KR",sans-serif; font-weight:500; font-size:11px; color:var(--soft); line-height:1.45; margin-top:1px}
+.g-val{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:24px; line-height:1; color:var(--ink); white-space:nowrap}
+.g-val.red{color:var(--red)}
+.g-val.na{font-family:"Noto Sans KR",sans-serif; font-weight:700; font-size:13px; color:var(--soft)}
+.g-track{position:relative; height:14px; background:var(--white); box-shadow:inset 0 0 0 1px rgba(20,18,16,.35); border-radius:999px; overflow:hidden}
+.g-fill{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,#d9a24c,#b56a1f)}
+.g-fill.zero{width:0 !important}
+.g-fill.hatch{background:repeating-linear-gradient(135deg, rgba(20,18,16,.28) 0 4px, rgba(20,18,16,.06) 4px 8px)}
+
+/* 그림 공용: 색 견본 (.sw-list) */
+.sw-list{display:grid; gap:9px}
+.sw-row{display:grid; grid-template-columns:156px minmax(0,1fr); gap:12px; align-items:center}
+.sw-name{font-weight:800; font-size:13px; line-height:1.35}
+.sw-name small{display:block; font-weight:500; color:var(--soft); font-size:11px; line-height:1.4}
+.sw-chip{height:26px; border:1px solid rgba(20,18,16,.4); border-radius:2px}
+@media (max-width:480px){ .sw-row{grid-template-columns:118px minmax(0,1fr); gap:8px} .sw-name{font-size:12px} }
+
+/* 그림 공용: 5분류 표 (.cat5) */
+.cmp-grid.five .cmp-head, .cmp-grid.five .cmp-row{grid-template-columns:118px minmax(0,1.1fr) minmax(0,1fr) 86px}
+.cmp-grid.five .cmp-row .v b{font-weight:800}
+.cmp-grid.five .cmp-row .yn{font-weight:800; font-size:12.5px; letter-spacing:.02em; color:var(--soft)}
+.cmp-grid.five .cmp-row .yn.yes{color:var(--red)}
+@media (max-width:640px){
+  .cmp-grid.five .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-grid.five .cmp-row .yn::before{content:attr(data-label) " · "; color:var(--soft); font-weight:800; font-size:11px}
+}
+
+/* 그림 공용: 핵심 문장 */
+.diag-key{margin:12px 0 0; padding:10px 12px; background:var(--ink); color:var(--paper); font-size:13px; line-height:1.6}
+.diag-key b{color:#fff; font-weight:800}
+
+/* 그림 공용: 캐릭터 마스코트 스트립 (.mgrid) */
+.mgrid{display:grid; gap:6px; align-items:stretch}
+.mcard{display:flex; flex-direction:column; align-items:center; gap:3px; padding:8px 8px 10px; border:1px solid rgba(20,18,16,.42); background:var(--paper); text-align:center; min-width:0}
+.mcard.hot{border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red)}
+.mart{display:flex; align-items:center; justify-content:center; width:100%}
+.mart img{display:block; width:100%; max-width:132px; height:auto}
+.mname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:17px; line-height:1.25; letter-spacing:-.01em}
+.mcard.hot .mname{color:var(--red)}
+.men{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:13px; color:var(--soft); line-height:1.25}
+.mdesc{font-size:11.5px; line-height:1.5; color:var(--soft); font-weight:500}
+.mdesc b{color:var(--ink); font-weight:800}
+.mstep{display:inline-block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:13px; line-height:1; color:var(--red); letter-spacing:.04em}
+.m-mid{display:flex; align-items:center; justify-content:center; gap:3px; color:var(--soft); font-size:10.5px; font-weight:800; line-height:1.3; text-align:center}
+.m-mid .arr{font-family:Georgia,serif; font-size:20px; line-height:1}
+@media (max-width:599px){
+  .m-mid{height:18px}
+  .m-mid .arr{transform:rotate(90deg)}
+}
+@media (min-width:600px){
+  .mgrid.c2{grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr)}
+  .mgrid.c2 .mart img{max-width:150px}
+}
+@media (min-width:700px){
+  .mgrid.c3{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) 16px minmax(0,1fr)}
+  .mgrid.c3 .mart img{max-width:118px}
+}
+/* 단독 캐릭터 + 3줄 설명 (.d1a) */
+.d1a{display:grid; grid-template-columns:120px minmax(0,1fr); gap:14px; align-items:center}
+.d1a-art{background:var(--paper); border:1px solid rgba(20,18,16,.45)}
+.d1a-art img{display:block; width:100%; height:auto}
+.d1a-list{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.d1a-list li{position:relative; padding-left:16px; font-size:13px; line-height:1.5}
+.d1a-list li::before{content:""; position:absolute; left:2px; top:.62em; width:6px; height:6px; background:var(--red); border-radius:50%}
+.d1a-list b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:15.5px; line-height:1.3}
+.d1a-list b .n{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; color:var(--red); margin-right:5px}
+.d1a-list span{color:var(--soft); font-size:12px}
+@media (min-width:560px){
+  .d1a{grid-template-columns:156px minmax(0,1fr); gap:18px}
+  .d1a-list b{font-size:17px}
+  .d1a-list span{font-size:12.5px}
+}
 
 </style>
 </head>
 <body data-story-id="sherry-vs-bourbon">
 <div class="page">
 
-  <div class="masthead">
-    <span class="display">위스키 인문학</span>
-    <span class="hand">@whi_riny</span>
-  </div>
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
 
-  <main class="comic">
+  <main>
+    <article class="story">
 
-    <!-- 1장 · 표지 -->
-    <header class="panel cover" aria-label="표지">
-      <div class="cover-inner">
-        <div class="cover-copy">
-          <span class="chip">CRAFT · 오크통</span>
-          <h1 class="display">같은 술인데<br>왜 맛과 색이<br><span class="u">다를까</span></h1>
-          <p class="sub hand">셰리 캐스크 vs 버번 캐스크</p>
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CRAFT · 오크통</p>
+          <h1>같은 술인데 왜<br>맛과 색이 <span class="u">다를까</span></h1>
+          <p class="deck">셰리 캐스크 vs 버번 캐스크</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 5분</p>
         </div>
-        <figure class="cover-art art">
-          <span class="mini-bubble" aria-hidden="true">같은 술인데 색이…?</span>
-          <img src="assets/cover-casks.webp" width="864" height="1152" alt="던니지 창고에 나란히 놓인 밝은 버번 오크통과 짙은 셰리를 머금은 셰리 통, 앞의 두 잔에는 옅은 금빛과 짙은 호박빛 위스키" loading="eager" decoding="async">
+        <figure class="hero-figure">
+          <img src="assets/cover-casks.webp" width="864" height="1152" alt="어둑한 창고에 나란히 놓인 밝은 버번 오크통과 짙은 셰리 통, 앞에 옅은 금빛과 짙은 호박빛 위스키가 담긴 두 잔이 놓여 있다" loading="eager" decoding="async">
+          <figcaption>같은 오크통처럼 보여도 나무 종도, 굽는 법도, 전에 담았던 술도 다르다.</figcaption>
         </figure>
-      </div>
-    </header>
+      </header>
 
-    <!-- 2장 · 둘 다 오크통인데? -->
-    <section class="panel p2" aria-label="2장 · 둘 다 오크통인데?">
-      <span class="cut-no" aria-hidden="true">2 / 7</span>
-      <p class="caption">둘 다 오크통인데?</p>
-      <div class="bubble hand"><b>“</b> 같은 오크통에서 익었는데 색이 이렇게 다르다고?</div>
-      <p style="font-size:17px; font-weight:700; margin-bottom:2px">그 답은,</p>
-      <p class="display slam">통이 <span class="red">다릅니다</span></p>
-      <p style="font-size:14px; color:var(--soft); font-weight:700; margin:0 0 12px">둘 다 오크지만 — 나무 종, 통을 굽는 법, 전에 담았던 술이 전부 달라요.</p>
-      <span class="stamp">오크 vs 오크</span>
-    </section>
+      <section class="intro">
+        <p class="lead">둘 다 오크통에서 익었는데, 왜 색과 향이 이렇게 다를까요? <span class="hl-b">나무의 종, 통을 굽는 법, 전에 담았던 술</span>이 전부 다르기 때문입니다. <span class="hl-u">같은 '오크통'이라는 말 아래 숨은 차이</span>를 들여다보면, 라벨이 훨씬 재미있어집니다.</p>
+        <aside class="keybox">
+          <h2>이 글에서 읽을 것</h2>
+          <ul><li>버번은 법으로 '불에 그을린 새 오크통'에 숙성한다(27 CFR 5.143)</li><li>셰리 캐스크는 유러피언 오크 통을 셰리 와인으로 시즈닝(최소 1년)한 것</li><li>버번은 바닐라·코코넛 향, 셰리는 건과일·견과·스파이스</li></ul>
+        </aside>
+      </section>
 
-    <!-- 3장 · 버번 캐스크는 새 통을 불로 그을려요 -->
-    <section class="panel p3" aria-label="3장 · 버번 캐스크는 새 통을 불로 그을려요">
-      <span class="cut-no" aria-hidden="true">3 / 7</span>
-      <div class="split">
-        <div class="p3-copy">
-          <h2 class="display">버번 캐스크는<br><span class="red">새 통</span>을 불로 그을려요</h2>
-          <p>미국 버번 위스키는 법으로 '불에 그을린 새 오크통(charred new oak barrels)'에 숙성해야 해요. 주로 아메리칸 화이트 오크(Quercus alba)로 통을 만들고, 안쪽을 강하게 차링해 숯층을 만듭니다.</p>
-          <p>강한 숯층은 나무결을 열어 숙성을 빠르게 하고, 열로 바뀐 나무 성분이 바닐린·캐러멜 같은 단맛과 오크 락톤의 코코넛 향을 더해요. 색은 옅은 금빛에서 꿀빛으로 익습니다.</p>
-          <div class="note">미국 연방 규정 27 CFR 5.143 — 버번은 '불에 그을린 새 오크통'에서 숙성해야 해요.</div>
-        </div>
-        <figure class="art p3-art">
-          <img src="assets/charred-barrel.webp" width="864" height="1152" alt="협공 작업장에서 안쪽이 숯으로 까맣게 그을린 오크통에 물을 붓는 통 장인" loading="lazy" decoding="async">
-          <figcaption>안쪽이 '악어 가죽' 모양으로 그을린 새 버번 통</figcaption>
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 버번 캐스크</p>
+        <h2>버번 캐스크는 새 통을 불로 그을려요</h2>
+        <p>미국 버번 위스키는 법으로 <span class="hl-r"><strong>'불에 그을린 새 오크통(charred new oak barrels)'</strong></span>에 숙성해야 해요. 주로 아메리칸 화이트 오크(Quercus alba)로 통을 만들고, 안쪽을 강하게 차링해 숯층을 만듭니다.</p>
+        <p>강한 숯층은 나무결을 열어 숙성을 빠르게 하고, 열로 바뀐 나무 성분이 <span class="hl-b">바닐린·캐러멜 같은 단맛</span>과 <span class="hl-b">오크 락톤의 코코넛 향</span>을 더해요. 색은 옅은 금빛에서 꿀빛으로 익습니다.</p>
+        <p>미국 연방 규정 27 CFR 5.143 — 버번은 '불에 그을린 새 오크통'에서 숙성해야 해요.</p>
+
+        <figure class="diag" aria-label="두 오크통 캐릭터 도식: 왼쪽은 바닐라 꽃을 얹은 버번 통, 오른쪽은 셰리 잔과 무화과를 든 셰리 통">
+          <div class="diag-head">
+            <p class="kicker">그림 1 · 이해 도식</p>
+            <p class="diag-title">같은 '오크통'인데 잔에 남기는 것이 다르다</p>
+          </div>
+          <div class="mgrid c2">
+            <div class="mcard"><div class="mart"><img src="assets/mascot-bourbon.webp" width="512" height="512" alt="머리에 하얀 바닐라 꽃을 얹고 수줍게 웃는 밝은 오크통 캐릭터" loading="lazy" decoding="async"></div><b class="mname">버번 캐스크</b><span class="men">Bourbon cask</span><span class="mdesc"><b>바닐라 · 캐러멜 · 코코넛</b><br>아메리칸 화이트 오크 · 새 통을 강하게 차링</span></div>
+            <span class="m-mid" aria-hidden="true"><span class="arr">⇄</span><span>나무 종<br>굽기<br>전에 담은 술</span></span>
+            <div class="mcard hot"><div class="mart"><img src="assets/mascot-sherry.webp" width="512" height="512" alt="한 손에 루비빛 셰리 잔, 다른 손에 무화과를 들고 웃는 짙은 오크통 캐릭터" loading="lazy" decoding="async"></div><b class="mname">셰리 캐스크</b><span class="men">Sherry cask</span><span class="mdesc"><b>건과일 · 견과 · 스파이스</b><br>유러피언 오크 · 셰리 와인으로 시즈닝 후 토스트</span></div>
+          </div>
+          <figcaption>같은 '오크통'이라도 나무 종·굽기·전에 담았던 술에 따라 향미 성분이 달라집니다.</figcaption>
         </figure>
-      </div>
-    </section>
+      </section>
 
-    <!-- 4장 · 셰리 캐스크는 와인을 입힌 통 -->
-    <section class="panel p4" aria-label="4장 · 셰리 캐스크는 와인을 입힌 통">
-      <span class="cut-no" aria-hidden="true">4 / 7</span>
-      <h2 class="display">셰리 캐스크는<br>와인을 <span class="red">입힌</span> 통</h2>
-      <p>셰리 캐스크는 주로 유러피언 오크(Quercus robur) 통에 스페인 헤레스 지방의 셰리 와인을 채워 '시즈닝(seasoning)'한 것이에요. 올로로소는 견과·건과일, PX(페드로 히메네스)는 건포도 같은 단맛을 냅니다.</p>
-      <p>인증 규정상 새 통은 최소 1년을 셰리 와인에 적셔야 하고, 통 하나에는 셰리 최대 10리터가 배어들 수 있어요. 차링 대신 40~60분가량 토스트(약 240~250도)해 셰리와 나무의 향을 살립니다.</p>
-      <div class="bubble small hand">셰리 캐스크는 버번 배럴보다 비싸서, 최대 3배까지 한다고 해요.</div>
-    </section>
-
-    <!-- 5장 · 무엇이 맛을 만들까 -->
-    <section class="panel p5" aria-label="5장 · 무엇이 맛을 만들까">
-      <span class="cut-no" aria-hidden="true">5 / 7</span>
-      <h2 class="display">무엇이 <span class="red">맛</span>을 만들까</h2>
-      <figure class="art p5-art">
-        <img src="assets/two-aromas.webp" width="1344" height="756" alt="왼쪽은 옅은 금빛 위스키 잔에서 바닐라와 코코넛 향이, 오른쪽은 짙은 호박빛 잔에서 건과일과 견과 향이 피어오르는 그림" loading="lazy" decoding="async">
-        <figcaption><span>왼쪽 · 버번 캐스크 — 바닐린·오크 락톤</span><span>오른쪽 · 셰리 캐스크 — 건과일·스파이스·견과</span></figcaption>
+      <figure class="feature wide">
+        <img src="assets/sherry-vs-bourbon-char.webp" width="864" height="1152" alt="열린 새 오크통 안쪽이 '악어 가죽' 모양으로 까맣게 그을려 있고, 장갑 낀 손이 횃불을 대고 있다" loading="lazy" decoding="async">
+        <figcaption>안쪽이 '악어 가죽' 모양으로 그을린 새 버번 통.</figcaption>
       </figure>
-      <p>아메리칸 오크는 바닐린과 오크 락톤이 많아 바닐라·캐러멜·코코넛 같은 달콤한 향을 냅니다. 유러피언 오크는 탄닌이 아메리칸 화이트 오크의 최대 3배로 많아 건과일·정향 같은 스파이스와 타닌감을 더해요. 여기에 셰리 와인이 배어든 정도가 겹쳐, 셰리 캐스크는 더 짙고 진득한 향과 색을 냅니다.</p>
-      <p class="caption" style="transform:none; white-space:normal; margin-bottom:0">같은 '오크통'이라도 나무 종·굽기·전에 담았던 술에 따라 향미 성분이 달라져요.</p>
-    </section>
 
-    <!-- 6장 · 퍼스트필 vs 리필 -->
-    <section class="panel p6" aria-label="6장 · 퍼스트필 vs 리필">
-      <span class="cut-no" aria-hidden="true">6 / 7</span>
-      <p class="caption">퍼스트필 vs 리필</p>
-      <div class="big word display">1st</div>
-      <p class="big-label"><strong>처음 쓰는 통과, 다시 쓰는 통</strong></p>
-      <div class="row">
-        <div class="mini"><small>퍼스트필 · 처음 쓰는 통</small><span class="display red">1st</span></div>
-        <div class="mini"><small>리필 · 다시 쓰는 통</small><span class="display">refill</span></div>
-      </div>
-      <p>처음 위스키를 담는 퍼스트필 셰리 통은 색과 향이 가장 진해요. 다시 쓰는 리필 통은 그 영향이 훨씬 옅어집니다. 색이 진하다고 꼭 더 오래 숙성한 건 아니라는 것도 여기서 나와요.</p>
-    </section>
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 셰리 캐스크</p>
+        <h2>셰리 캐스크는 와인을 입힌 통</h2>
+        <p>셰리 캐스크는 주로 유러피언 오크(Quercus robur) 통에 스페인 헤레스 지방의 셰리 와인을 채워 <span class="hl-b">'시즈닝(seasoning)'</span>한 것이에요. 올로로소는 견과·건과일, PX(페드로 히메네스)는 건포도 같은 단맛을 냅니다.</p>
+        <p>인증 규정상 새 통은 <span class="hl-r">최소 1년</span>을 셰리 와인에 적셔야 하고, 통 하나에는 셰리 <span class="hl-r">최대 10리터</span>가 배어들 수 있어요. 차링 대신 40~60분가량 토스트(약 240~250도)해 셰리와 나무의 향을 살립니다.</p>
+        <p>셰리 캐스크는 버번 배럴보다 비싸서, <span class="hl-b">최대 3배까지</span> 한다고 해요.</p>
 
-    <!-- 7장 · TODAY'S SIP -->
-    <section class="panel p7 solo" aria-label="7장 · 오늘의 한 잔">
-      <span class="cut-no" aria-hidden="true">7 / 7</span>
-      <div class="p7-copy">
-        <p class="caption">TODAY'S SIP</p>
-        <h2 class="display">통이 바뀌면,<br>맛도 <span class="red">바뀝니다</span>.</h2>
-        <p>같은 증류소의 같은 술이라도 어떤 통을 지나왔는지에 따라 향·맛·색이 달라집니다. 셰리 캐스크가 항상 더 좋은 것도 아니에요 — 취향의 문제죠.</p>
-        <p>그런데 '싱글 몰트'와 '블렌디드'는 또 어떤 차이일까요? 이름만 봐서는 헷갈리는 스카치 용어, 다음에 이어서 짚어볼게요.</p>
+        <h3 class="subhead">시즈닝의 순서 — 셰리 캐스크는 이렇게 '와인을 입힌다'</h3>
+        <div class="tl">
+          <div class="tl-row"><div class="tl-y">01</div><div><div class="tl-b">유러피언 오크</div><p class="tl-d">주로 Quercus robur. 탄닌이 아메리칸 화이트 오크의 <b>최대 3배</b></p></div></div>
+          <div class="tl-row"><div class="tl-y">02</div><div><div class="tl-b">셰리로 시즈닝</div><p class="tl-d">올로로소·PX 등 셰리 와인을 채워 <b>최소 1년</b> 적신다</p></div></div>
+          <div class="tl-row"><div class="tl-y">03</div><div><div class="tl-b">배어든 셰리</div><p class="tl-d">통 하나에 셰리 <b>최대 10리터</b>가 스며든다</p></div></div>
+          <div class="tl-row"><div class="tl-y">04</div><div><div class="tl-b">토스트 후 숙성</div><p class="tl-d">차링 대신 <b>40~60분, 약 240~250도</b> 토스트. 그 통에 위스키를 담는다</p></div></div>
+        </div>
+        <p class="diag-lead" style="margin-top:10px">셰리 와인 시즈닝(엔비나도) 규정과 토스트 공정을 단순화한 순서입니다. 실제 토스트 온도·시간은 통과 제조사에 따라 다릅니다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/sherry-vs-bourbon-bodega.webp" width="864" height="1152" alt="스페인 헤레스의 셰리 보데가, 아치형 창으로 오후 햇살이 들어오는 긴 홀에 어두운 오크통들이 줄지어 놓여 있다" loading="lazy" decoding="async">
+        <figcaption>헤레스의 셰리 보데가. 셰리 통은 이런 저장고에서 와인을 머금은 뒤 위스키용으로 팔린다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 향</p>
+        <h2>무엇이 맛을 만들까</h2>
+        <p>아메리칸 오크는 바닐린과 오크 락톤이 많아 <span class="hl-b">바닐라·캐러멜·코코넛</span> 같은 달콤한 향을 냅니다. 유러피언 오크는 탄닌이 아메리칸 화이트 오크의 <span class="hl-r">최대 3배</span>로 많아 <span class="hl-b">건과일·정향 같은 스파이스</span>와 타닌감을 더해요.</p>
+        <p>여기에 셰리 와인이 배어든 정도가 겹쳐, 셰리 캐스크는 더 짙고 진득한 향과 색을 냅니다. 같은 '오크통'이라도 나무 종·굽기·전에 담았던 술에 따라 향미 성분이 달라져요.</p>
+        <p>처음 위스키를 담는 <span class="hl-b">퍼스트필 셰리 통</span>은 색과 향이 가장 진하고, 다시 쓰는 리필 통은 그 영향이 훨씬 옅어집니다. 색이 진하다고 꼭 더 오래 숙성한 건 아니라는 것도 여기서 나와요.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">최소 1년</span><span class="lbl">셰리 시즈닝</span><span class="desc">새 셰리 통을 셰리 와인에 적시는 기간(인증 규정)</span></div><div class="fact"><span class="num">최대 10리터</span><span class="lbl">통 하나에 배어드는 셰리</span><span class="desc">셰리 시즈닝 규격 기준</span></div><div class="fact"><span class="num">최대 3배</span><span class="lbl">유러피언 오크 탄닌</span><span class="desc">아메리칸 화이트 오크와 비교</span></div></div>
+
+      <section class="compare" aria-label="그림 2 · 버번 캐스크 vs 셰리 캐스크">
+        <div class="diag-head">
+          <p class="kicker">그림 2 · 비교 카드</p>
+          <h2 class="diag-title">버번 캐스크 vs 셰리 캐스크</h2>
+        </div>
+        <div class="anc-cols">
+          <div class="anc-col"><span class="anc-chip">새 통 · 차링</span><b>버번 캐스크</b><em>Bourbon cask</em><span class="anc-ex">바닐라 · 캐러멜 · 코코넛</span></div>
+          <div class="anc-col anc-col-b"><span class="anc-chip">시즈닝 · 토스트</span><b>셰리 캐스크</b><em>Sherry cask</em><span class="anc-ex">건과일 · 견과 · 스파이스</span></div>
+        </div>
+        <div class="anc-rows">
+          <div class="anc-row"><div class="anc-k">나무</div><div class="anc-v"><span class="anc-lab">버번 캐스크</span>아메리칸 화이트 오크 (Quercus alba)</div><div class="anc-v"><span class="anc-lab">셰리 캐스크</span>주로 유러피언 오크 (Quercus robur), 아메리칸 오크도</div></div>
+          <div class="anc-row"><div class="anc-k">준비</div><div class="anc-v"><span class="anc-lab">버번 캐스크</span>새 통을 강하게 차링(그을림)</div><div class="anc-v"><span class="anc-lab">셰리 캐스크</span>셰리 와인으로 시즈닝(최소 1년) 후 토스트</div></div>
+          <div class="anc-row"><div class="anc-k">향</div><div class="anc-v"><span class="anc-lab">버번 캐스크</span>바닐라·캐러멜·코코넛</div><div class="anc-v"><span class="anc-lab">셰리 캐스크</span>건과일·견과·스파이스</div></div>
+          <div class="anc-row"><div class="anc-k">색</div><div class="anc-v"><span class="anc-lab">버번 캐스크</span>옅은 금빛~꿀빛</div><div class="anc-v"><span class="anc-lab">셰리 캐스크</span>짙은 호박빛~마호가니</div></div>
+          <div class="anc-row"><div class="anc-k">비용</div><div class="anc-v"><span class="anc-lab">버번 캐스크</span>상대적으로 저렴</div><div class="anc-v"><span class="anc-lab">셰리 캐스크</span>최대 3배까지 비싸다</div></div>
+        </div>
+        <p class="note">퍼스트필이 리필보다 색과 향이 진하다. 색이 진하다고 꼭 오래된 건 아니다.</p>
+      </section>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>통이 바뀌면,<br>맛도 <span class="hl-r">바뀝니다</span>.</h2>
+        <p>같은 증류소의 같은 술이라도 어떤 통을 지나왔는지에 따라 향·맛·색이 달라집니다. 셰리 캐스크가 항상 더 좋은 것도 아니에요 — <span class="hl-b">취향의 문제</span>죠.</p>
+        <p>그런데 '싱글 몰트'와 '블렌디드'는 또 어떤 차이일까요? 이름만 봐서는 헷갈리는 스카치 용어, 더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
         <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
-        <div class="sign">@whi_riny · <span class="red">위린이</span></div>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+    </article>
+
+    <section class="terms" aria-label="핵심 용어 3개">
+      <div class="terms-head">
+        <p class="kicker">핵심 용어 3개</p>
+        <h2>이 글의 열쇠말</h2>
+      </div>
+      <div class="gloss">
+        <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>차링<i>(charring)</i></b><p>통 안쪽을 불로 그을려 숯층을 만드는 것. 버번은 새 통을 차링해야 한다</p></div>        <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>시즈닝<i>(seasoning)</i></b><p>새 셰리 통에 셰리 와인을 채워 향과 색을 입히는 과정. 인증 기준 최소 1년</p></div>        <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>퍼스트필<i>(first-fill)</i></b><p>그 통에 위스키를 처음 담는 것. 색과 향이 가장 진하다</p></div>
       </div>
     </section>
 
-    <!-- 한눈에 비교 -->
-    <section class="panel compare" aria-label="한눈에 비교 · 버번 캐스크 vs 셰리 캐스크">
-      <span class="cut-no" aria-hidden="true">DATA</span>
-      <p class="caption">한눈에 비교</p>
-      <h2 class="display">버번 캐스크 vs 셰리 캐스크</h2>
-      <div class="vs-grid">
-        <div class="vs-card">
-          <h3>버번 캐스크</h3>
-          <p class="hand">Bourbon cask</p>
-          <dl>
-            <dt>나무</dt><dd>아메리칸 화이트 오크 (Quercus alba)</dd>
-            <dt>준비</dt><dd>새 통을 강하게 차링(그을림)</dd>
-            <dt>향</dt><dd>바닐라·캐러멜·코코넛</dd>
-            <dt>색</dt><dd>옅은 금빛~꿀빛</dd>
-          </dl>
-        </div>
-        <div class="vs-card hot">
-          <h3>셰리 캐스크</h3>
-          <p class="hand">Sherry cask</p>
-          <dl>
-            <dt>나무</dt><dd>주로 유러피언 오크 (Quercus robur), 아메리칸 오크도</dd>
-            <dt>준비</dt><dd>셰리 와인으로 시즈닝(최소 1년) 후 토스트</dd>
-            <dt>향</dt><dd>건과일·견과·스파이스</dd>
-            <dt>색</dt><dd>짙은 호박빛~마호가니</dd>
-          </dl>
-        </div>
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
       </div>
-      <p class="compare-note">퍼스트필이 리필보다 색과 향이 진해요. 색이 진하다고 꼭 오래된 건 아닙니다.</p>
+      <ol>
+        <li><a href="https://www.gordonandmacphail.com/corporate/our-philosophy/the-wood" target="_blank" rel="noopener">Gordon &amp; MacPhail, “The Wood”</a></li>
+        <li><a href="https://scotchwhisky.com/magazine/ask-the-professor/11481/how-do-sherry-casks-flavour-whisky/" target="_blank" rel="noopener">Scotch Whisky.com, “How do sherry casks flavour whisky?” (2016)</a></li>
+        <li><a href="https://www.sherry.wine/sherry-cask" target="_blank" rel="noopener">Sherry Wines (Consejo Regulador), “Sherry Casks”</a></li>
+        <li><a href="https://www.sherry.wine/documents/183/especificacion_tecnica_de_envinado_ingles_rev_03_2.pdf" target="_blank" rel="noopener">Sherry Wines, “Envinado (Wine-Seasoning) Technical Specifications” (2021)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I/section-5.143" target="_blank" rel="noopener">eCFR 27 CFR 5.143 — Whisky (버번의 새 오크통 요건)</a></li>
+      </ol>
+      <p class="extra">함께 본 자료: <a href="https://smws.com/unfiltered/sherry-wood" target="_blank" rel="noopener">Scotch Malt Whisky Society, “The world of sherry wood”</a> · <a href="https://www.theglenlivet.com/en/our-community/articles/cask-selection/" target="_blank" rel="noopener">The Glenlivet, “Ageing Whisky — The Cask Selection Process”</a> · <a href="https://vinepair.com/articles/the-actual-business-behind-sherry-barrel-aging/" target="_blank" rel="noopener">VinePair, “The Actual Business Behind Sherry Barrel-Aging” (2022)</a> · <a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/3" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, regulation 3</a>(오크통 700L 이하)</p>
     </section>
 
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 <span class="red">궁금하다면</span></h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></a>
+        <a class="topic" href="../devils-cut/" data-story-id="devils-cut" data-topic="'악마의 몫'은 정말 사라진 것일까">'악마의 몫'은 정말 사라진 것일까<small>통 나무에 스며들어 끝내 못 꺼내는 위스키</small></a>
+        <a class="topic" href="../ep07/" data-story-id="ep07" data-topic="'천사의 몫'은 정말 오래된 전통일까">'천사의 몫'은 정말 오래된 전통일까<small>오크통에서 사라지는 술, 그 이름의 정체</small></a>
+      </div>
+    </section>
   </main>
 
-  <!-- 핵심 용어 -->
-  <section class="below" aria-label="핵심 용어 3개">
-    <div class="below-head">
-      <p class="caption">핵심 용어 3개</p>
-    </div>
-    <div class="gloss">
-      <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>차링 <i>(charring)</i></b><p>통 안쪽을 불로 그을려 숯층을 만드는 것. 버번은 새 통을 차링해야 한다</p></div>
-      <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>시즈닝 <i>(seasoning)</i></b><p>새 셰리 통에 셰리 와인을 채워 향과 색을 입히는 과정. 인증 기준 최소 1년</p></div>
-      <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>퍼스트필 <i>(first-fill)</i></b><p>그 통에 위스키를 처음 담는 것. 색과 향이 가장 진하다</p></div>
-    </div>
-  </section>
-
-  <!-- 참고 자료 -->
-  <section class="panel sources below" aria-label="참고 자료">
-    <span class="cut-no" aria-hidden="true">REF</span>
-    <p class="caption">참고 자료</p>
-    <ol>
-      <li><a href="https://www.gordonandmacphail.com/corporate/our-philosophy/the-wood" target="_blank" rel="noopener">Gordon &amp; MacPhail, “The Wood”</a></li>
-      <li><a href="https://scotchwhisky.com/magazine/ask-the-professor/11481/how-do-sherry-casks-flavour-whisky/" target="_blank" rel="noopener">Scotch Whisky.com, “How do sherry casks flavour whisky?” (2016)</a></li>
-      <li><a href="https://www.sherry.wine/sherry-cask" target="_blank" rel="noopener">Sherry Wines (Consejo Regulador), “Sherry Casks”</a></li>
-      <li><a href="https://www.sherry.wine/documents/183/especificacion_tecnica_de_envinado_ingles_rev_03_2.pdf" target="_blank" rel="noopener">Sherry Wines, “Envinado (Wine-Seasoning) Technical Specifications” (2021)</a></li>
-      <li><a href="https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-I/section-5.143" target="_blank" rel="noopener">eCFR 27 CFR 5.143 — Whisky (버번의 새 오크통 요건)</a></li>
-    </ol>
-    <p class="extra">함께 본 자료: <a href="https://smws.com/unfiltered/sherry-wood" target="_blank" rel="noopener">Scotch Malt Whisky Society, “The world of sherry wood”</a> · <a href="https://www.theglenlivet.com/en/our-community/articles/cask-selection/" target="_blank" rel="noopener">The Glenlivet, “Ageing Whisky — The Cask Selection Process”</a> · <a href="https://vinepair.com/articles/the-actual-business-behind-sherry-barrel-aging/" target="_blank" rel="noopener">VinePair, “The Actual Business Behind Sherry Barrel-Aging” (2022)</a> · <a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/3" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, regulation 3</a>(오크통 700L 이하)</p>
-  </section>
-
-  <!-- 다음에 읽을 이야기: stories.json + assets/related.js 가 연관 글만 골라 무작위로 최대 3개를 다시 그립니다.
-       (스크립트를 못 불러오면 아래 기본 링크가 그대로 남습니다) -->
-  <section class="next" aria-label="다음에 읽을 이야기">
-    <div class="next-head">
-      <p class="caption" style="margin:0; transform:none">다음에 읽을 이야기</p>
-      <h2 class="display">이어서 <span class="red">궁금하다면</span></h2>
-    </div>
-    <div class="topics" data-related-list>
-      <a class="topic" href="../whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까">위스키는 왜 투명하게 태어나 갈색이 될까<small>위스키 색의 비밀</small></a>
-      <a class="topic" href="../devils-cut/" data-story-id="devils-cut" data-topic="'악마의 몫'은 정말 사라진 것일까">'악마의 몫'은 정말 사라진 것일까<small>통 나무에 스며들어 끝내 못 꺼내는 위스키</small></a>
-      <a class="topic" href="../ep07/" data-story-id="ep07" data-topic="'천사의 몫'은 정말 오래된 전통일까">'천사의 몫'은 정말 오래된 전통일까<small>오크통에서 사라지는 술, 그 이름의 정체</small></a>
-    </div>
-  </section>
+  <p class="ai-disclosure">본문의 사진과 일러스트는 이해와 분위기를 돕기 위해 AI로 생성한 이미지입니다.</p>
 
   <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
 </div>
