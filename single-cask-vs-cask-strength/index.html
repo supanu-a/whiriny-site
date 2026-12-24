@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서 · 위스키 인문학</title>
+<meta name="description" content="싱글 캐스크, 스몰 배치, 캐스크 스트렝스는 각각 무엇을 뜻할까. 스카치 규정에 정의가 있는 말과 관례인 말을 구분하고, 미국 27 CFR 5.87의 barrel proof 기준까지 정리했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서 · 위스키 인문학">
+<meta property="og:description" content="한 통에서 나왔는지, 몇 통을 섞었는지, 물을 탔는지">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.hero h1 .u{position:relative; white-space:nowrap}
+.hero h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.05em; height:.1em; background:var(--red)}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+</style>
+</head>
+<body data-story-id="single-cask-vs-cask-strength">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CRAFT · 병입</p>
+          <h1>라벨에 적힌<br>세 가지 <span class="u">단서</span></h1>
+          <p class="deck">싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 6분</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cover-single-cask-vs-cask-strength.webp" width="864" height="1152" alt="증류소 안의 거대한 구리 단식 증류기들. 따뜻한 전구 빛과 왼쪽 창의 푸른 자연광이 젖은 바닥에 반사된다" loading="eager" decoding="async">
+          <figcaption>스코틀랜드의 한 증류소. 병입 전 위스키의 도수와 통의 선택은 라벨 문구로 이어진다.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">어느 병에는 Single Cask, 어느 병에는 Small Batch, 또 어떤 병에는 Cask Strength라고 적혀 있습니다. 세 문구는 모두 희소한 한 통을 말하는 것처럼 들리지만, 실제로 가리키는 것은 서로 다릅니다. 그리고 셋 가운데 법으로 엄격하게 정해진 말은 생각보다 적습니다.</p>
+        <aside class="keybox">
+          <h2>이 글에서 읽을 것</h2>
+          <ul><li>싱글 캐스크는 '한 통에서 숙성부터 병입까지'라는 뜻이지만 스카치 규정에 정의된 용어는 아니다</li><li>스몰 배치는 스카치·미국 모두 통일된 법적 정의가 없는 생산·마케팅 용어다</li><li>캐스크 스트렝스는 물을 타지 않은 도수이며, 고정된 수치가 아니다</li></ul>
+        </aside>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 한 통</p>
+        <h2>싱글 캐스크 — 한 통에서 나온 병</h2>
+        <p>싱글 캐스크(Single Cask)는 말 그대로 <strong>한 개의 캐스크</strong>에서 숙성과 병입이 끝난 위스키입니다. 다른 통의 술을 섞지 않았기 때문에, 같은 증류소·같은 해에 담은 술이라도 통마다 향과 도수가 달라질 수 있습니다. 스카치 규정 2009에 'single cask'의 법적 정의는 없습니다. 대신 소비자 보호법(Consumer Rights Act 2015)의 '정확하고 오해 없는 설명' 원칙 안에서, 스카치위스키협회(SWA)는 술이 숙성 기간 내내 단 하나의 통에만 있었을 때만 싱글 캐스크라고 쓰도록 권고합니다. 여러 통을 섞은 뒤 다시 한 통에 채워 피니시했다고 해서 싱글 캐스크라고 부를 수는 없습니다.</p>
+        <p>통 하나에서 나오는 병 수는 정해져 있습니다. 통의 크기(버번 배럴 약 200리터, 호그스헤드 약 250리터, 셰리 버트 약 500리터 — 스카치 숙성용 통은 700리터 이하), 숙성 중 증발하는 '천사의 몫'(스카치 기술서 기준 평균 연 약 2%), 병입 도수에 따라 달라집니다. 대략 150~600병 안팎이 보통이고, 라벨에 캐스크 번호와 총 병입 수(outturn), 병 번호를 적어 두기도 합니다. 통이 비면 같은 술은 다시 나오지 않습니다.</p>
+<blockquote class="pull">한 통의 술은 그 통에서만 나온다. 통이 비면, 그 병은 다시 나오지 않는다.</blockquote>      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 한 통</p>
+        <h2>싱글 몰트와는 다른 축</h2>
+        <p>이름이 비슷한 '싱글 몰트'와는 다른 축입니다. 싱글 몰트는 한 증류소에서 만든 몰트 위스키라는 뜻이고, 보통 여러 통을 배합합니다. 싱글 몰트 가운데 한 통만 병입한 것이 싱글 캐스크입니다. 또 싱글 캐스크라고 해서 도수가 높거나 물을 타지 않았다는 뜻은 아닙니다. 희석할 수도, 40%대로 병입할 수도 있습니다. 미국에서는 같은 뜻으로 'single barrel'이라는 말을 씁니다. 미국 연방 규정(27 CFR Part 5)에도 'single barrel'의 정의는 따로 없습니다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/single-cask.webp" width="864" height="1152" alt="숙성고 안, 앞면이 비어 있는 커다란 오크통 하나가 놓여 있고 통 위에는 호박빛 위스키가 담긴 작은 유리병과 구리 재롱(valinch)이 기대어 있다. 뒤로 다른 오크통들이 어둠 속에 쌓여 있다" loading="lazy" decoding="async">
+        <figcaption>한 통에서 병입하는 싱글 캐스크. 통의 크기와 증발량에 따라 병 수가 정해진다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 몇 통</p>
+        <h2>스몰 배치 — 법이 아니라 관례인 말</h2>
+        <p><strong>스몰 배치(Small Batch)</strong>는 소량의 통을 골라 배합했다는 뜻으로 쓰이는 말이지만, 스카치 규정에도 미국 연방 규정(TTB)에도 <strong>통일된 법적 정의가 없습니다</strong>. 어떤 증류소는 2~5통을 스몰 배치라고 하고, 어떤 곳은 15~20통, 또 어떤 곳은 40통이나 300통을 씁니다. 옥스퍼드 증류주 백과는 20~50통이 가장 흔한 범위라고 적고 있습니다.</p>
+        <p>이 말은 1988년 짐 빔(Jim Beam)의 북커스(Booker's)가 '스몰 배치'로 마케팅되며 미국 위스키 시장에 퍼졌습니다. 이후 크래프트 증류 붐과 맞물려 수많은 브랜드가 같은 문구를 쓰게 됐고, 지금은 '작다'는 말이 정확히 얼마인지는 제조사만 압니다. 스코틀랜드에서도 스몰 배치는 법적 범주가 아니라 '몇 통을 골라 배합했다'는 설명에 가깝습니다.</p>
+        <p>그래도 쓸모가 전혀 없는 말은 아닙니다. 스몰 배치는 싱글 캐스크처럼 한 통에서 나온 술이 아니면서, 보통 판매량이 큰 제품보다 적은 수의 통을 골라 배합했다는 뜻입니다. 다만 품질을 보증하지는 않습니다. 의미 있는 정보는 '몇 통을 썼는지', 그리고 그 통들을 왜 그렇게 골랐는지입니다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/cask-strength.webp" width="864" height="1152" alt="숙성고 안의 오크통 위에 진한 호박빛 위스키가 담긴 글렌캐런 잔이 놓여 있고, 옆에는 물을 담지 않은 빈 유리 주전자와 구리 재롱이 기대어 있다. 위쪽 전구와 작은 창에서 빛이 들어온다" loading="lazy" decoding="async">
+        <figcaption>물을 더하지 않은 캐스크 스트렝스. 도수는 통의 크기와 숙성 환경, 연수에 따라 달라진다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 물의 여부</p>
+        <h2>캐스크 스트렝스 — 물을 타지 않은 도수</h2>
+        <p><strong>캐스크 스트렝스(Cask Strength)</strong>는 숙성이 끝난 뒤 <strong>물을 더하지 않고</strong> 병입한 위스키입니다. 대부분의 위스키는 병입 전에 물을 섞어 40~46% 안팎으로 도수를 맞추지만, 캐스크 스트렝스는 통에서 나온 도수 그대로(또는 거의 그대로) 담습니다. 미국에서는 같은 뜻으로 <strong>배럴 프루프(Barrel Proof)</strong>라고 하며, 미 연방규정 27 CFR 5.87은 통에서 빼낼 때의 도수보다 병입 도수가 2 proof(1% ABV) 이상 낮지 않을 때만 이 표현을 쓸 수 있다고 정합니다.</p>
+        <p>도수는 고정되어 있지 않습니다. 흔히 50~65% 안팎이라고 말하지만, 통에 넣을 때의 도수(스카치는 보통 약 63.5%, 버번은 62.5% 이하), 기후, 숙성 연수, 창고 위치에 따라 달라집니다. 서늘하고 습한 스코틀랜드에서는 물보다 알코올이 더 많이 빠져나가 도수가 내려가는 경우가 흔하고, 더운 켄터키에서는 물이 더 증발해 도수가 오르기도 합니다. 그래서 같은 브랜드라도 병마다 도수가 다를 수 있습니다.</p>
+        <p>캐스크 스트렝스는 싱글 캐스크와 다른 축입니다. 여러 통을 섞어 캐스크 스트렝스로 병입할 수도 있습니다. 반대로 한 통에서 나온 술을 물로 희석해 46%로 낼 수도 있습니다. 또 캐스크 스트렝스라고 해서 무여과나 자연색이라는 뜻은 아닙니다. 세 문구는 서로 다른 질문에 답합니다. <strong>어느 통인가, 몇 통을 섞었는가, 물을 탔는가.</strong></p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">150–600병</span><span class="lbl">싱글 캐스크 한 통의 병 수</span><span class="desc">통 크기·증발량·병입 도수에 따라 달라짐</span></div><div class="fact"><span class="num">50–65%</span><span class="lbl">캐스크 스트렝스 흔한 도수</span><span class="desc">고정값 아님 · 기후·숙성·통에 따라 변동</span></div><div class="fact"><span class="num">2 proof · 1% ABV</span><span class="lbl">미국 barrel proof 허용 오차</span><span class="desc">27 CFR 5.87 · 통에서 뺄 때보다 낮은 도수 한도</span></div></div>
+
+      <section class="compare" aria-label="세 가지 단서, 한눈에 비교">
+        <p class="kicker">한눈에 비교</p>
+        <h2>세 가지 단서, 한눈에 비교</h2>
+        <div class="card-grid">
+          <div class="card"><span class="tag">01 · 통의 수</span><h3>싱글 캐스크</h3><p class="en">Single Cask / Single Barrel</p><dl><dt>뜻</dt><dd>한 통에서 숙성부터 병입까지</dd><dt>법적 정의</dt><dd>스카치 규정에 없음 · SWA 가이드라인 기준</dd><dt>확인할 점</dt><dd>캐스크 번호, 총 병입 수(outturn), 도수</dd></dl></div><div class="card"><span class="tag">02 · 배합</span><h3>스몰 배치</h3><p class="en">Small Batch</p><dl><dt>뜻</dt><dd>소량의 통을 골라 배합</dd><dt>법적 정의</dt><dd>스카치·미국 모두 통일된 정의 없음</dd><dt>확인할 점</dt><dd>실제 통 수 공개 여부</dd></dl></div><div class="card"><span class="tag">03 · 도수</span><h3>캐스크 스트렝스</h3><p class="en">Cask Strength / Barrel Proof</p><dl><dt>뜻</dt><dd>숙성 후 물을 더하지 않고 병입</dd><dt>법적 정의</dt><dd>스카치 규정에 없음(관례) · 미국은 27 CFR 5.87</dd><dt>확인할 점</dt><dd>실제 도수(% ABV), 물 추가 여부</dd></dl></div>
+        </div>
+        <p class="note">※ 싱글 캐스크라도 물을 탈 수 있고, 캐스크 스트렝스라도 여러 통을 섞을 수 있다. 세 단서는 서로 배타적이지 않다.</p>
+      </section>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>세 문구는<br>서로 다른 질문에 답한다.</h2>
+        <p>무엇을 넣었고, 무엇을 하지 않았는지를 알려 주는 단서입니다. 한 병이 싱글 캐스크이면서 캐스크 스트렝스일 수도 있고, 셋 다 해당하지 않을 수도 있습니다. 라벨의 문구를 '어느 쪽이 더 좋다'는 순위로 읽기보다, 어떤 통에서 왔고 어떤 손질을 거쳤는지 읽는 열쇠로 쓰면 훨씬 많은 것이 보입니다.</p>
+        <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+    </article>
+
+    <section class="terms" aria-label="핵심 용어 3개">
+      <div class="terms-head">
+        <p class="kicker">핵심 용어 3개</p>
+        <h2>이 글의 열쇠말</h2>
+      </div>
+      <div class="gloss">
+        <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>싱글 캐스크<i>Single Cask / Single Barrel</i></b><p>한 통에서 숙성부터 병입까지 마친 위스키. 스카치 규정에 정의는 없고 SWA 가이드라인이 기준. 한 통에서 나오는 병 수는 유한하다.</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>스몰 배치<i>Small Batch</i></b><p>소량의 통을 골라 배합했다는 생산·마케팅 용어. 스카치와 미국 모두 통일된 법적 정의가 없다.</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>캐스크 스트렝스<i>Cask Strength / Barrel Proof</i></b><p>숙성 후 물을 더하지 않고 병입한 위스키. 도수는 고정값이 아니며 보통 50~65% 안팎. 미국 27 CFR 5.87은 통에서 뺄 때보다 2 proof(1% ABV) 이하로 낮을 때만 허용한다.</p></div>
+      </div>
+    </section>
+
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
+      </div>
+      <ol>
+        <li><a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/3" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, reg. 3 — Definition of “Scotch Whisky”</a></li>
+        <li><a href="https://www.edinburghwhiskyacademy.com/blogs/explainer/explainer-single-cask-scotch-whisky" target="_blank" rel="noopener">Edinburgh Whisky Academy, “Explainer: Single cask Scotch whisky” (2023)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5/subpart-F/section-5.87" target="_blank" rel="noopener">eCFR 27 CFR 5.87 — “Barrel Proof” and similar terms</a></li>
+        <li><a href="https://www.ttb.gov/laws-regulations-and-public-guidance/rulings/79-9" target="_blank" rel="noopener">TTB, “Ruling 79-9” — Original Proof, Barrel Proof, Entry Proof</a></li>
+        <li><a href="https://vinepair.com/articles/small-batch-whiskey-debate/" target="_blank" rel="noopener">VinePair, “How ‘Small Batch’ Became the Most Confusing Term in American Whiskey” (2023)</a></li>
+        <li><a href="https://www.spiritsanddistilling.com/dictionary/acref-9780199311132-e-664" target="_blank" rel="noopener">The Oxford Companion to Spirits & Cocktails, “small batch” (Spirits & Distilling)</a></li>
+        <li><a href="https://www.masterofmalt.com/blog/post/cask-strength-explained-what-it-means-and-why-fans-love-it/" target="_blank" rel="noopener">Master of Malt, “Cask Strength Explained: What It Means and Why Fans Love It” (2025)</a></li>
+      </ol>
+      <p class="extra">함께 본 자료: <a href="https://www.scotch-whisky.org.uk/media/2387/guidance-for-bottlers-and-producers_2025.pdf" target="_blank" rel="noopener">Scotch Whisky Association, “Guidance for Bottlers and Producers” (2025)</a> · <a href="https://scotch-whisky.org.uk/discover-scotch/faqs/" target="_blank" rel="noopener">Scotch Whisky Association, “FAQs”</a> · <a href="https://www.gearpatrol.com/drinks/small-batch-bourbon-whiskey/" target="_blank" rel="noopener">Gear Patrol, “This Bourbon Term is Everywhere. But Does It Mean Anything?” (2024)</a> · <a href="https://uisgebeatha.co.uk/guides/single-cask-whisky-explained/" target="_blank" rel="noopener">Uisge Beatha, “Single cask vs single barrel whisky explained”</a> · <a href="https://www.theglenlivet.com/en/our-community/articles/what-is-cask-strength/" target="_blank" rel="noopener">The Glenlivet, “What is Cask Strength Whisky?”</a></p>
+    </section>
+
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 <span class="red">궁금하다면</span></h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../single-malt-vs-blended/" data-story-id="single-malt-vs-blended" data-topic="싱글 몰트 vs 블렌디드 — &#x27;싱글&#x27;은 통 하나라는 뜻이 아니다?">싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다?<small>초보가 가장 많이 헷갈리는 스카치 용어</small></a>
+        <a class="topic" href="../chill-filtration/" data-story-id="chill-filtration" data-topic="냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까">냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까<small>46% ABV라는 경계와 플록 현상</small></a>
+        <a class="topic" href="../nas-vs-age/" data-story-id="nas-vs-age" data-topic="숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법">숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법<small>라벨의 '12년'은 가장 어린 술의 나이</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'single-cask-vs-cask-strength';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+</body>
+</html>

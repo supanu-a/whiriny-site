@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법 · 위스키 인문학</title>
+<meta name="description" content="스카치 규정 2009가 보호하는 다섯 지역·로컬리티(하이랜드·로우랜드·스페이사이드·아일라·캠벨타운)와 경계, 그리고 법적 지역이 아닌 &#x27;아일랜드&#x27; 이야기를 정리했습니다. 지역은 맛의 보증이 아니라 출발점입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법 · 위스키 인문학">
+<meta property="og:description" content="하이랜드·로우랜드·스페이사이드·아일라·캠벨타운, 그리고 &#x27;아일랜드&#x27;라는 이름">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/scotch-regions/assets/cover-scotch-regions.webp">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.hero h1 .u{position:relative; white-space:nowrap}
+.hero h1 .u::after{content:""; position:absolute; left:0; right:0; bottom:.05em; height:.1em; background:var(--red)}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; border-bottom:2px solid var(--ink); padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+</style>
+</head>
+<body data-story-id="scotch-regions">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CULTURE · 지역</p>
+          <h1>한 병에서<br><span class="u">지도</span>를 읽는 법</h1>
+          <p class="deck">스코틀랜드 5대 위스키 지역</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 6분</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cover-scotch-regions.webp" width="864" height="1152" alt="햇살이 드는 창가 나무 탁자 위에 글렌캐런 잔에 담긴 호박빛 위스키와 물을 담은 유리병, 얼음이 담긴 작은 접시, 유리 스포이드가 놓여 있다" loading="eager" decoding="async">
+          <figcaption>스코틀랜드 위스키의 지역 이름은 맛의 설명이 아니라, 증류소가 있던 자리를 가리킨다.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">병 라벨에 적힌 'Islay'나 'Speyside'는 맛의 설명이 아니라, 어디에서 증류했는지를 알려 주는 지명입니다. 스카치 법이 보호하는 공식 지역은 다섯 곳. 하지만 이름이 같다고 맛이 같다는 보장은 없습니다. 지도를 읽듯 라벨을 읽는 법을 정리해 봅니다.</p>
+        <aside class="keybox">
+          <h2>이 글에서 읽을 것</h2>
+          <ul><li>스카치 규정 2009가 보호하는 이름은 5개: 하이랜드·로우랜드·스페이사이드·아일라·캠벨타운</li><li>'아일랜드(Islands)'는 편의상 쓰는 묶음일 뿐, 법이 정한 지역 이름이 아니다</li><li>지역 이름은 '어디서 증류했는가'를 말할 뿐, 맛을 보증하지 않는다</li></ul>
+        </aside>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 법이 정한 이름</p>
+        <h2>법이 정한 다섯 이름, 그리고 경계선</h2>
+        <p>스카치 규정 2009(Scotch Whisky Regulations 2009) 제10조는 <strong>지역(region) 3개</strong> — 하이랜드(Highland), 로우랜드(Lowland), 스페이사이드(Speyside) — 와 <strong>로컬리티(locality) 2개</strong> — 아일라(Islay), 캠벨타운(Campbeltown) — 를 보호 지명으로 정하고 있습니다. 이 이름은 술 전체가 그 지역에서 증류된 경우에만 쓸 수 있고, 비슷한 이름을 붙여 소비자를 헷갈리게 하는 것도 금지됩니다. 2009년 9월 1일 전에 등록된 상표·회사명이나 증류소 주소는 예외입니다.</p>
+        <p>경계는 법 문서에 꽤 구체적으로 적혀 있습니다. 하이랜드와 로우랜드의 경계는 클라이드만 남쪽 기슭에서 그리노크를 지나 캠프지 산지의 얼스 시트, 월리스 기념비, B998·A91 도로, M90 고속도로의 밀나도스, 브리지 오브 언, 언 강과 테이 강을 따라 북해까지 이어지는 선입니다. 스페이사이드는 모레이 지역의 특정 선거구들과 하일랜드 지역의 배드녹·스트래스페이 선거구, 캠벨타운은 사우스 킨타이어 선거구, 아일라는 아일 섬 전체입니다.</p>
+        <p>여기서 흥미로운 점이 하나 있습니다. 스페이사이드는 지리적으로 하이랜드 안에 들어가고, 아일라와 캠벨타운도 하이랜드 지역 안에 있습니다. 그래서 스페이사이드나 아일라에서 증류한 술은 라벨에 'Highland'를 쓸 수도, 더 구체적인 지명을 쓸 수도 있습니다. 반면 흔히 '여섯 번째 지역'처럼 묶여 이야기되는 <strong>'아일랜드(Islands)'는 법이 정한 지역 이름이 아닙니다</strong>. 스카치위스키협회는 아일랜드가 스코틀랜드의 장소나 지역 이름이 아니어서 카테고리 설명에 붙일 수 없다고 못 박고 있습니다. 오크니(Orkney), 스카이(Skye), 아란(Arran) 같은 섬의 위스키는 법적으로 하이랜드에 속합니다. 물론 '오크니 싱글 몰트'처럼 실제 지명을 붙이는 것은 그곳에서 전부 증류했다면 여전히 허용됩니다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/coast-distillery.webp" width="864" height="1152" alt="서해안의 작은 반도 위에 흰 벽의 증류소 건물들이 늘어서 있고, 그 가운데 탑 모양의 킬른 지붕이 솟아 있다. 흙길과 보랏빛 히더 황무지, 회색 바다와 흐린 하늘이 이어진다" loading="lazy" decoding="async">
+        <figcaption>스코틀랜드 어느 해안 증류소. 지역 이름은 증류소의 위치를 가리킬 뿐, 맛을 보증하지 않는다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 다섯 지역</p>
+        <h2>다섯 지역의 경향성, 절대 규칙이 아니라</h2>
+        <p>협회와 증류소들이 소개하는 지역별 특징은 대체로 '경향성'입니다. 같은 지역 안에서도 피트 사용량, 증류기 모양, 통의 종류가 제각각이라, 지역 설명을 절대 규칙으로 받아들이면 곤란합니다.</p>
+      </section>
+
+      <section class="compare" aria-label="다섯 지역 비교">
+        <p class="kicker">한눈에 비교</p>
+        <h2>법이 정한 다섯 지역</h2>
+        <div class="region-list">
+          <div class="region"><div><p class="rname">스페이사이드<small>Speyside</small></p><p class="rmeta">REGION · 스페이강 유역, 하이랜드 안</p></div><div><p>스코틀랜드에서 가장 증류소가 밀집한 지역입니다. 협회는 '세계에서 가장 밀도 높은 위스키 지역'이라고 소개하며, 스코틀랜드의 어느 지역보다 많은 증류소가 있습니다. 피트를 아끼고 과일·꿀·바닐라·스파이스 향이 두드러진다는 설명이 많고, 셰리 캐스크 숙성도 흔합니다.</p><p>다만 스페이사이드의 모든 몰트가 피트를 쓰지 않는 것은 아닙니다. 피트를 강하게 쓴 스페이사이드 몰트도 꾸준히 나옵니다.</p></div></div><div class="region"><div><p class="rname">하이랜드<small>Highland</small></p><p class="rmeta">REGION · 스코틀랜드 북부 + 섬들</p></div><div><p>면적이 가장 넓고 섬들을 포함하는 지역입니다. 협회 지도는 해안에 가까운 몰트는 짠맛을 띠고, 극북은 히더와 스파이스, 동쪽과 중부의 보호된 계곡은 과일 향이 나는 등 편차가 크다고 설명합니다. 한 마디로 요약하기 어려운 지역입니다.</p></div></div><div class="region"><div><p class="rname">로우랜드<small>Lowland</small></p><p class="rmeta">REGION · 하이랜드 경계선 남쪽</p></div><div><p>흔히 가볍고 꽃 향이 난다고 소개됩니다. 최근 10여 년간 새 증류소가 많이 늘어난 곳이기도 하고, 스타일도 점점 다양해지고 있습니다. 피트를 쓴 로우랜드 몰트도 있습니다.</p></div></div><div class="region"><div><p class="rname">아일라<small>Islay</small></p><p class="rmeta">LOCALITY · 서해안 아일 섬</p></div><div><p>길이 약 40킬로미터, 폭 약 13킬로미터의 작은 섬으로, 2025년 협회 지도 기준 10곳의 증류소가 있습니다. 거센 피트 향과 바다 바람이 스며든 스모키한 위스키로 유명합니다. 섬의 이탄과 해풍이 창고의 통에도 영향을 준다고 설명됩니다.</p><p>하지만 아일라의 모든 위스키가 거세게 스모키한 것은 아닙니다. 더 보호된 자리에 있고 피트를 적게 쓰는 증류소의 제품은 더 온화하면서도 특유의 개성을 지킵니다.</p></div></div><div class="region"><div><p class="rname">캠벨타운<small>Campbeltown</small></p><p class="rmeta">LOCALITY · 킨타이어 반도 남단</p></div><div><p>한때 30곳 넘는 증류소가 모여 '세계의 위스키 수도'처럼 불리던 곳입니다. 지금은 스프링뱅크(Springbank), 글렌스코시아(Glen Scotia), 글렌가일(Glengyle·킬케란) 3곳이 남아 있지만, 짭짤한 바다 향과 스모크, 과일·바닐라·토피가 어우러진 개성 있는 술로 다시 주목받고 있습니다.</p></div></div>
+        </div>
+        <p class="note">※ 위 경향은 협회·업계가 흔히 소개하는 일반적인 설명이다. 같은 지역 안에서도 캐스크·피트·증류기·숙성 환경에 따라 스타일이 크게 달라진다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/five-drams.webp" width="864" height="1152" alt="창가의 어두운 나무 탁자 위에 글렌캐런 잔 다섯 개가 나란히 놓여 있고, 연한 금빛부터 진한 호박빛까지 각기 다른 색의 위스키가 담겨 있다. 창밖으로 초록 언덕과 흐린 하늘이 보인다" loading="lazy" decoding="async">
+        <figcaption>다섯 잔의 색과 향은 다르다. 하지만 그 차이가 지역만의 것이라고 말할 수는 없다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 지역보다 먼저</p>
+        <h2>지역보다 먼저 봐야 할 것들</h2>
+        <p>지역 이름은 훌륭한 출발점이지만, 맛을 정하는 변수는 그 밖에도 많습니다. <strong>캐스크</strong>가 셰리였는지 버번이었는지, <strong>피트</strong>를 얼마나 썼는지, <strong>증류기</strong>의 모양과 크기, 증류의 컷, <strong>숙성 환경</strong>과 연수, 병입 도수와 여과 여부가 모두 향과 맛을 바꿉니다. 업계에서도 지역성의 비중이 예전보다 줄고 있다고 말합니다.</p>
+        <p>실제로 아일라에는 피트를 거의 쓰지 않는 위스키가 있고, 스페이사이드에는 피트를 강하게 쓴 위스키가 있습니다. 하이랜드는 지역 하나로 묶기 어려울 만큼 스타일이 넓고, 로우랜드도 가벼운 술만 있는 곳이 아닙니다. 그러니 지역 이름은 '어디서 왔는가'를 확인하는 표지로 읽고, 맛은 라벨의 다른 단서들과 함께 짐작하는 편이 정확합니다.</p>
+        <p>2026년 10월 기준 스카치위스키협회는 스코틀랜드에서 가동 중인 증류소를 158곳으로 집계합니다. 다섯 지역은 이 많은 증류소를 크게 묶어 주는 지도이지, 맛의 등급표가 아닙니다.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">5개</span><span class="lbl">법이 보호하는 이름</span><span class="desc">region 3곳 + locality 2곳 (SCR 2009 reg.10)</span></div><div class="fact"><span class="num">158곳</span><span class="lbl">스코틀랜드 운영 증류소</span><span class="desc">스카치위스키협회, 2026년 10월 기준</span></div><div class="fact"><span class="num">3곳</span><span class="lbl">캠벨타운 현존 증류소</span><span class="desc">스프링뱅크 · 글렌스코시아 · 글렌가일</span></div></div>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>지역은 출발점이지,<br>정답은 아니다.</h2>
+        <p>병 라벨의 지명은 이 술이 어디에서 증류됐는지 알려 주는 지도입니다. 그 지명이 기대하게 하는 맛이 있다면 출발점으로 삼되, 캐스크와 도수, 피트, 여과 같은 다른 단서를 함께 읽어 보세요. 같은 지역에서도, 때로는 같은 증류소에서도 전혀 다른 한 잔이 나옵니다.</p>
+        <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+    </article>
+
+    <section class="terms" aria-label="핵심 용어 3개">
+      <div class="terms-head">
+        <p class="kicker">핵심 용어 3개</p>
+        <h2>이 글의 열쇠말</h2>
+      </div>
+      <div class="gloss">
+        <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>보호 지역·로컬리티<i>Protected region / locality</i></b><p>스카치 규정 2009 제10조가 보호하는 지명. 지역 3곳(하이랜드·로우랜드·스페이사이드)과 로컬리티 2곳(아일라·캠벨타운)이 있으며, 전부 그곳에서 증류한 위스키에만 쓸 수 있다.</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>아일랜드<i>Islands</i></b><p>상업적으로 자주 쓰이는 묶음이지만 법이 정한 지역 이름이 아니다. 법적으로 섬의 위스키는 하이랜드에 속한다(오크니 등 실제 지명 표기는 허용).</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>피트<i>Peat</i></b><p>이끼와 풀이 반쯤 썩은 흙. 맥아를 말릴 때 태우면 페놀이 묻어 스모키 향이 난다. 피트 사용량은 지역보다 증류소와 제품마다 크게 다르다.</p></div>
+      </div>
+    </section>
+
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
+      </div>
+      <ol>
+        <li><a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/10" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, reg. 10 — Locality and region geographical indications</a></li>
+        <li><a href="https://scotch-whisky.org.uk/discover-scotch/faqs/" target="_blank" rel="noopener">Scotch Whisky Association, “Scotch Whisky FAQs”</a></li>
+        <li><a href="https://scotch-whisky.org.uk/discover-scotch/enjoying-scotch/scotch-whisky-regions/" target="_blank" rel="noopener">Scotch Whisky Association, “Scotch Whisky Regions”</a></li>
+        <li><a href="https://www.scotch-whisky.org.uk/media/2492/big-map-of-scotch-whisky-scotch-whisky-association-2025.pdf" target="_blank" rel="noopener">Scotch Whisky Association, “Map of Scotch Whisky 2025” (PDF)</a></li>
+        <li><a href="https://www.scotch-whisky.org.uk/media/2387/guidance-for-bottlers-and-producers_2025.pdf" target="_blank" rel="noopener">Scotch Whisky Association, “Guidance for Bottlers and Producers” (2025 PDF)</a></li>
+        <li><a href="https://www.scotch-whisky.org.uk/industry-insights/facts-figures/" target="_blank" rel="noopener">Scotch Whisky Association, “Facts & Figures”</a></li>
+      </ol>
+      <p class="extra">함께 본 자료: <a href="https://www.edinburghwhiskyacademy.com/blogs/explainer/explainer-the-scotch-whisky-regions" target="_blank" rel="noopener">Edinburgh Whisky Academy, “Explainer: the Scotch whisky regions”</a> · <a href="https://info.scot/library/history/events/whisky-regions" target="_blank" rel="noopener">InfoScot, “The whisky regions”</a> · <a href="https://www.malts.com/en-gb/articles/a-comprehensive-guide-to-scotch-whisky" target="_blank" rel="noopener">Malts.com, “A guide to Scotch whisky” (2025)</a> · <a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/3" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, reg. 3</a></p>
+    </section>
+
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 <span class="red">궁금하다면</span></h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../peat/" data-story-id="peat" data-topic="피트(Peat) — 왜 병원 소독약 냄새가 매력적일까">피트(Peat) — 왜 병원 소독약 냄새가 매력적일까<small>아일라 스모키 향의 정체, PPM이라는 숫자</small></a>
+        <a class="topic" href="../single-malt-vs-blended/" data-story-id="single-malt-vs-blended" data-topic="싱글 몰트 vs 블렌디드 — &#x27;싱글&#x27;은 통 하나라는 뜻이 아니다?">싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다?<small>초보가 가장 많이 헷갈리는 스카치 용어</small></a>
+        <a class="topic" href="../water-of-life/" data-story-id="water-of-life" data-topic="&#x27;생명의 물&#x27; 위스키 이름의 어원">'생명의 물' 위스키 이름의 어원<small>위스키라는 이름은 어디서 왔을까</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'scotch-regions';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+</body>
+</html>

@@ -18,7 +18,8 @@
         "devils-cut",
         "whisky-color",
         "water-of-life",
-        "three-year-rule"
+        "three-year-rule",
+        "nas-vs-age"
       ],
       "cover": "ep07/assets/cover-angel.webp"
     },
@@ -136,7 +137,9 @@
         "sherry-vs-bourbon",
         "whisky-color",
         "peat",
-        "three-year-rule"
+        "three-year-rule",
+        "single-cask-vs-cask-strength",
+        "scotch-regions"
       ],
       "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
@@ -154,7 +157,8 @@
       "related": [
         "single-malt-vs-blended",
         "chill-filtration",
-        "whisky-color"
+        "whisky-color",
+        "scotch-regions"
       ],
       "cover": "peat/assets/cover-peat.webp"
     },
@@ -176,7 +180,8 @@
         "devils-cut",
         "sherry-vs-bourbon",
         "single-malt-vs-blended",
-        "whisky-vs-whiskey"
+        "whisky-vs-whiskey",
+        "nas-vs-age"
       ],
       "cover": "three-year-rule/assets/cover-3year.webp"
     },
@@ -195,9 +200,69 @@
       "related": [
         "peat",
         "whisky-color",
-        "three-year-rule"
+        "three-year-rule",
+        "single-cask-vs-cask-strength"
       ],
       "cover": "chill-filtration/assets/cover-cloud.webp"
+    },
+    {
+      "id": "nas-vs-age",
+      "eyebrow": "CRAFT · 라벨",
+      "title": "숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법",
+      "subtitle": "라벨의 '12년'은 가장 어린 술의 나이",
+      "path": "nas-vs-age/",
+      "tags": [
+        "숙성",
+        "라벨",
+        "숙성 연수"
+      ],
+      "related": [
+        "three-year-rule",
+        "ep07",
+        "single-cask-vs-cask-strength"
+      ],
+      "cover": "nas-vs-age/assets/cover-nas-vs-age.webp"
+    },
+    {
+      "id": "single-cask-vs-cask-strength",
+      "eyebrow": "CRAFT · 병입",
+      "title": "싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서",
+      "subtitle": "한 통에서 나왔는지, 몇 통을 섞었는지, 물을 탔는지",
+      "path": "single-cask-vs-cask-strength/",
+      "tags": [
+        "라벨",
+        "병입",
+        "캐스크"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "chill-filtration",
+        "nas-vs-age",
+        "scotch-regions"
+      ],
+      "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
+    },
+    {
+      "id": "scotch-regions",
+      "eyebrow": "CULTURE · 지역",
+      "title": "스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법",
+      "subtitle": "하이랜드·로우랜드·스페이사이드·아일라·캠벨타운",
+      "path": "scotch-regions/",
+      "tags": [
+        "지역",
+        "피트",
+        "아일라",
+        "스페이사이드",
+        "하이랜드",
+        "캠벨타운"
+      ],
+      "related": [
+        "peat",
+        "single-malt-vs-blended",
+        "water-of-life",
+        "single-cask-vs-cask-strength"
+      ],
+      "cover": "scotch-regions/assets/cover-scotch-regions.webp"
     }
   ]
 }
