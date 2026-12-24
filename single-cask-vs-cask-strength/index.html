@@ -222,6 +222,60 @@ footer .red{color:var(--red)}
   .region{grid-template-columns:1fr; gap:6px}
 }
 
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+
+/* 그림 1 · 병입 단위 3단계 */
+.units{display:grid; grid-template-columns:1fr; gap:10px}
+.unit{display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px; align-items:center; padding:10px 12px; border:1px solid rgba(20,18,16,.32); background:var(--white)}
+.unit-art svg{display:block; width:100%; height:auto}
+.unit-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:13px; letter-spacing:.06em; color:var(--red); line-height:1}
+.unit-name{display:inline-block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:19px; line-height:1.3; margin:2px 0 0; letter-spacing:-.01em}
+.unit-en{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:14px; color:var(--soft); line-height:1.35; margin-bottom:4px}
+.unit-desc{margin:0; font-size:13px; line-height:1.6}
+.unit-desc b{font-weight:800}
+@media (min-width:700px){
+  .units{grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px}
+  .unit{grid-template-columns:1fr; gap:8px; align-items:start; padding:12px 14px}
+  .unit-art svg{max-width:168px; margin:0 auto}
+}
+
+/* 그림 2 · 도수 게이지 (눈금 0~80%) */
+.abv-row{display:grid; grid-template-columns:140px minmax(0,1fr); gap:14px; align-items:center; padding:8px 0}
+.abv-info b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:15.5px; line-height:1.3}
+.abv-num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:24px; line-height:1.12; color:var(--ink); letter-spacing:.01em}
+.abv-info small{display:block; font-size:11px; font-weight:600; color:var(--soft); line-height:1.45; margin-top:1px}
+.abv-track{position:relative; height:24px; border:1px solid rgba(20,18,16,.45); background:var(--white); border-radius:999px}
+.abv-tick{position:absolute; top:0; bottom:0; width:1px; background:rgba(20,18,16,.14)}
+.abv-band{position:absolute; top:3px; bottom:3px; border-radius:999px}
+.abv-band.cs{background:linear-gradient(90deg,#8d4a12,#d68a2e); box-shadow:0 0 0 1px rgba(20,18,16,.55)}
+.abv-band.gen{background:#e2bd78; box-shadow:inset 0 0 0 1px rgba(20,18,16,.35)}
+.abv-axis-row{display:grid; grid-template-columns:140px minmax(0,1fr); gap:14px}
+.abv-axis{position:relative; height:18px; border-top:1px solid rgba(20,18,16,.4); margin-top:-2px}
+.abv-axis span{position:absolute; top:5px; transform:translateX(-50%); font-size:10.5px; font-weight:700; color:var(--soft); line-height:1; white-space:nowrap}
+.abv-axis span:first-child{transform:none}
+.abv-axis span:last-child{transform:translateX(-100%)}
+@media (max-width:640px){
+  .abv-row{grid-template-columns:1fr; gap:6px; padding:10px 0}
+  .abv-info{display:flex; flex-wrap:wrap; align-items:baseline; gap:0 10px}
+  .abv-info b{font-size:15px}
+  .abv-num{font-size:22px}
+  .abv-info small{flex-basis:100%; margin-top:0; font-size:11.5px}
+  .abv-axis-row{grid-template-columns:1fr}
+  .abv-axis-row > span:first-child{display:none}
+  .abv-axis{margin-top:2px}
+}
 </style>
 </head>
 <body data-story-id="single-cask-vs-cask-strength">
@@ -249,7 +303,7 @@ footer .red{color:var(--red)}
       </header>
 
       <section class="intro">
-        <p class="lead">어느 병에는 Single Cask, 어느 병에는 Small Batch, 또 어떤 병에는 Cask Strength라고 적혀 있습니다. 세 문구는 모두 희소한 한 통을 말하는 것처럼 들리지만, 실제로 가리키는 것은 서로 다릅니다. 그리고 셋 가운데 법으로 엄격하게 정해진 말은 생각보다 적습니다.</p>
+        <p class="lead">어느 병에는 Single Cask, 어느 병에는 Small Batch, 또 어떤 병에는 Cask Strength라고 적혀 있습니다. 세 문구는 모두 희소한 한 통을 말하는 것처럼 들리지만, <span class="hl-b">실제로 가리키는 것은 서로 다릅니다</span>. 그리고 셋 가운데 <span class="hl-u">법으로 엄격하게 정해진 말은 생각보다 적습니다</span>.</p>
         <aside class="keybox">
           <h2>이 글에서 읽을 것</h2>
           <ul><li>싱글 캐스크는 '한 통에서 숙성부터 병입까지'라는 뜻이지만 스카치 규정에 정의된 용어는 아니다</li><li>스몰 배치는 스카치·미국 모두 통일된 법적 정의가 없는 생산·마케팅 용어다</li><li>캐스크 스트렝스는 물을 타지 않은 도수이며, 고정된 수치가 아니다</li></ul>
@@ -259,14 +313,14 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>01</span> 한 통</p>
         <h2>싱글 캐스크 — 한 통에서 나온 병</h2>
-        <p>싱글 캐스크(Single Cask)는 말 그대로 <strong>한 개의 캐스크</strong>에서 숙성과 병입이 끝난 위스키입니다. 다른 통의 술을 섞지 않았기 때문에, 같은 증류소·같은 해에 담은 술이라도 통마다 향과 도수가 달라질 수 있습니다. 스카치 규정 2009에 'single cask'의 법적 정의는 없습니다. 대신 소비자 보호법(Consumer Rights Act 2015)의 '정확하고 오해 없는 설명' 원칙 안에서, 스카치위스키협회(SWA)는 술이 숙성 기간 내내 단 하나의 통에만 있었을 때만 싱글 캐스크라고 쓰도록 권고합니다. 여러 통을 섞은 뒤 다시 한 통에 채워 피니시했다고 해서 싱글 캐스크라고 부를 수는 없습니다.</p>
-        <p>통 하나에서 나오는 병 수는 정해져 있습니다. 통의 크기(버번 배럴 약 200리터, 호그스헤드 약 250리터, 셰리 버트 약 500리터 — 스카치 숙성용 통은 700리터 이하), 숙성 중 증발하는 '천사의 몫'(스카치 기술서 기준 평균 연 약 2%), 병입 도수에 따라 달라집니다. 대략 150~600병 안팎이 보통이고, 라벨에 캐스크 번호와 총 병입 수(outturn), 병 번호를 적어 두기도 합니다. 통이 비면 같은 술은 다시 나오지 않습니다.</p>
-<blockquote class="pull">한 통의 술은 그 통에서만 나온다. 통이 비면, 그 병은 다시 나오지 않는다.</blockquote>      </section>
+        <p>싱글 캐스크(Single Cask)는 말 그대로 <span class="hl-r"><strong>한 개의 캐스크</strong></span>에서 숙성과 병입이 끝난 위스키입니다. 다른 통의 술을 섞지 않았기 때문에, 같은 증류소·같은 해에 담은 술이라도 통마다 향과 도수가 달라질 수 있습니다. 스카치 규정 2009에 'single cask'의 법적 정의는 없습니다. 대신 소비자 보호법(Consumer Rights Act 2015)의 '정확하고 오해 없는 설명' 원칙 안에서, 스카치위스키협회(SWA)는 <span class="hl-b">술이 숙성 기간 내내 단 하나의 통에만 있었을 때만</span> 싱글 캐스크라고 쓰도록 권고합니다. 여러 통을 섞은 뒤 다시 한 통에 채워 피니시했다고 해서 싱글 캐스크라고 부를 수는 없습니다.</p>
+        <p>통 하나에서 나오는 병 수는 정해져 있습니다. 통의 크기(버번 배럴 약 200리터, 호그스헤드 약 250리터, 셰리 버트 약 500리터 — 스카치 숙성용 통은 700리터 이하), 숙성 중 증발하는 '천사의 몫'(스카치 기술서 기준 평균 연 약 2%), 병입 도수에 따라 달라집니다. 대략 <span class="hl-b">150~600병 안팎</span>이 보통이고, 라벨에 캐스크 번호와 총 병입 수(outturn), 병 번호를 적어 두기도 합니다. <span class="hl-u">통이 비면 같은 술은 다시 나오지 않습니다</span>.</p>
+<blockquote class="pull">한 통의 술은 <span class="hl-r">그 통에서만 나온다</span>. 통이 비면, 그 병은 다시 나오지 않는다.</blockquote>      </section>
 
       <section class="chapter">
         <p class="section-label"><span>01</span> 한 통</p>
         <h2>싱글 몰트와는 다른 축</h2>
-        <p>이름이 비슷한 '싱글 몰트'와는 다른 축입니다. 싱글 몰트는 한 증류소에서 만든 몰트 위스키라는 뜻이고, 보통 여러 통을 배합합니다. 싱글 몰트 가운데 한 통만 병입한 것이 싱글 캐스크입니다. 또 싱글 캐스크라고 해서 도수가 높거나 물을 타지 않았다는 뜻은 아닙니다. 희석할 수도, 40%대로 병입할 수도 있습니다. 미국에서는 같은 뜻으로 'single barrel'이라는 말을 씁니다. 미국 연방 규정(27 CFR Part 5)에도 'single barrel'의 정의는 따로 없습니다.</p>
+        <p>이름이 비슷한 '싱글 몰트'와는 다른 축입니다. 싱글 몰트는 한 증류소에서 만든 몰트 위스키라는 뜻이고, 보통 여러 통을 배합합니다. <span class="hl-b">싱글 몰트 가운데 한 통만 병입한 것이 싱글 캐스크입니다</span>. 또 싱글 캐스크라고 해서 <span class="hl-u">도수가 높거나 물을 타지 않았다는 뜻은 아닙니다</span>. 희석할 수도, 40%대로 병입할 수도 있습니다. 미국에서는 같은 뜻으로 'single barrel'이라는 말을 씁니다. 미국 연방 규정(27 CFR Part 5)에도 'single barrel'의 정의는 따로 없습니다.</p>
       </section>
 
       <figure class="feature wide">
@@ -277,10 +331,39 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>02</span> 몇 통</p>
         <h2>스몰 배치 — 법이 아니라 관례인 말</h2>
-        <p><strong>스몰 배치(Small Batch)</strong>는 소량의 통을 골라 배합했다는 뜻으로 쓰이는 말이지만, 스카치 규정에도 미국 연방 규정(TTB)에도 <strong>통일된 법적 정의가 없습니다</strong>. 어떤 증류소는 2~5통을 스몰 배치라고 하고, 어떤 곳은 15~20통, 또 어떤 곳은 40통이나 300통을 씁니다. 옥스퍼드 증류주 백과는 20~50통이 가장 흔한 범위라고 적고 있습니다.</p>
-        <p>이 말은 1988년 짐 빔(Jim Beam)의 북커스(Booker's)가 '스몰 배치'로 마케팅되며 미국 위스키 시장에 퍼졌습니다. 이후 크래프트 증류 붐과 맞물려 수많은 브랜드가 같은 문구를 쓰게 됐고, 지금은 '작다'는 말이 정확히 얼마인지는 제조사만 압니다. 스코틀랜드에서도 스몰 배치는 법적 범주가 아니라 '몇 통을 골라 배합했다'는 설명에 가깝습니다.</p>
-        <p>그래도 쓸모가 전혀 없는 말은 아닙니다. 스몰 배치는 싱글 캐스크처럼 한 통에서 나온 술이 아니면서, 보통 판매량이 큰 제품보다 적은 수의 통을 골라 배합했다는 뜻입니다. 다만 품질을 보증하지는 않습니다. 의미 있는 정보는 '몇 통을 썼는지', 그리고 그 통들을 왜 그렇게 골랐는지입니다.</p>
+        <p><strong>스몰 배치(Small Batch)</strong>는 소량의 통을 골라 배합했다는 뜻으로 쓰이는 말이지만, 스카치 규정에도 미국 연방 규정(TTB)에도 <span class="hl-r"><strong>통일된 법적 정의가 없습니다</strong></span>. 어떤 증류소는 2~5통을 스몰 배치라고 하고, 어떤 곳은 15~20통, 또 어떤 곳은 40통이나 300통을 씁니다. 옥스퍼드 증류주 백과는 <span class="hl-u">20~50통이 가장 흔한 범위라고 적고 있습니다</span>.</p>
+        <p>이 말은 1988년 짐 빔(Jim Beam)의 북커스(Booker's)가 '스몰 배치'로 마케팅되며 미국 위스키 시장에 퍼졌습니다. 이후 크래프트 증류 붐과 맞물려 수많은 브랜드가 같은 문구를 쓰게 됐고, 지금은 <span class="hl-u">'작다'는 말이 정확히 얼마인지는 제조사만 압니다</span>. 스코틀랜드에서도 스몰 배치는 법적 범주가 아니라 '몇 통을 골라 배합했다'는 설명에 가깝습니다.</p>
+        <p>그래도 쓸모가 전혀 없는 말은 아닙니다. 스몰 배치는 싱글 캐스크처럼 한 통에서 나온 술이 아니면서, 보통 판매량이 큰 제품보다 적은 수의 통을 골라 배합했다는 뜻입니다. 다만 <span class="hl-r">품질을 보증하지는 않습니다</span>. <span class="hl-b">의미 있는 정보는 '몇 통을 썼는지'</span>, 그리고 그 통들을 왜 그렇게 골랐는지입니다.</p>
       </section>
+
+            <figure class="diag diag-units" aria-label="병입 단위 3단계 도식: 싱글 캐스크 1통, 스몰 배치 소수 통, 일반 코어 다수 통">
+        <div class="diag-head">
+          <p class="kicker">그림 1 · 이해 도식</p>
+          <p class="diag-title">병입 단위 3단계 — 통의 수로 읽기</p>
+        </div>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+          <defs>
+            <g id="du-cask"><path d="M10 4 C4 14 4 30 10 40 L30 40 C36 30 36 14 30 4 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.4" stroke-linejoin="round"/><path d="M6.8 12.5 Q20 15.5 33.2 12.5 M6.8 31.5 Q20 34.5 33.2 31.5" fill="none" stroke="#141210" stroke-width="2.2"/><path d="M16.5 4 C15 14 15 30 16.5 40 M23.5 4 C25 14 25 30 23.5 40" fill="none" stroke="rgba(20,18,16,.32)" stroke-width="1.2"/><circle cx="20" cy="22" r="2.4" fill="#141210"/></g>
+            <g id="du-bottle"><path d="M7 2 h6 v7 c0 3 5 4 5 9 v15 c0 2 -2 4 -4 4 H6 c-2 0 -4 -2 -4 -4 V18 c0 -5 5 -6 5 -9 Z" fill="#f8f2e4" stroke="#141210" stroke-width="2.2" stroke-linejoin="round"/><rect x="6.5" y="0.5" width="7" height="3" rx="0.8" fill="#141210"/><path d="M2.6 23 h14.8 v9.5 c0 2 -2 4 -4 4 H6.6 c-2 0 -4 -2 -4 -4 Z" fill="#d68a2e"/><rect x="4" y="24" width="12" height="9" fill="#f8f2e4" stroke="#141210" stroke-width="1.2"/><rect x="6.5" y="27" width="7" height="2.2" fill="#d42a1f"/></g>
+            <g id="du-arrow"><path d="M0 11 h13 m-5 -5 l5 5 l-5 5" fill="none" stroke="#141210" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+          </defs>
+        </svg>
+        <div class="units">
+          <div class="unit">
+            <div class="unit-art"><svg viewBox="0 0 116 66" role="img" aria-label="오크통 한 통에서 병으로 바로 병입"><use href="#du-cask" transform="translate(10 9) scale(1.05)"/><use href="#du-arrow" transform="translate(56 23)"/><use href="#du-bottle" transform="translate(84 15) scale(1.02)"/></svg></div>
+            <div class="unit-copy"><span class="unit-no">01 · 1통</span><b class="unit-name">싱글 캐스크</b><em class="unit-en">Single Cask</em><p class="unit-desc">한 통에서 숙성부터 병입까지. <b>1통 직병입</b></p></div>
+          </div>
+          <div class="unit">
+            <div class="unit-art"><svg viewBox="0 0 116 66" role="img" aria-label="소수의 오크통을 골라 배합한 뒤 병입"><use href="#du-cask" transform="translate(2 3) scale(0.68)"/><use href="#du-cask" transform="translate(23 14) scale(0.68)"/><use href="#du-cask" transform="translate(44 3) scale(0.68)"/><use href="#du-arrow" transform="translate(73 23)"/><use href="#du-bottle" transform="translate(96 15) scale(0.95)"/></svg></div>
+            <div class="unit-copy"><span class="unit-no">02 · 소수 통</span><b class="unit-name">스몰 배치</b><em class="unit-en">Small Batch</em><p class="unit-desc">소수의 통을 골라 배합. <b>'소수'의 기준은 제조사마다 다름</b> (법정 기준 없음)</p></div>
+          </div>
+          <div class="unit">
+            <div class="unit-art"><svg viewBox="0 0 116 66" role="img" aria-label="다수의 오크통을 배합한 뒤 병입"><use href="#du-cask" transform="translate(1 2) scale(0.56)"/><use href="#du-cask" transform="translate(22 2) scale(0.56)"/><use href="#du-cask" transform="translate(43 2) scale(0.56)"/><use href="#du-cask" transform="translate(1 27) scale(0.56)"/><use href="#du-cask" transform="translate(22 27) scale(0.56)"/><use href="#du-cask" transform="translate(43 27) scale(0.56)"/><use href="#du-arrow" transform="translate(70 23)"/><use href="#du-bottle" transform="translate(94 15) scale(0.95)"/></svg></div>
+            <div class="unit-copy"><span class="unit-no">03 · 다수 통</span><b class="unit-name">일반 코어</b><em class="unit-en">Core Range</em><p class="unit-desc">다수의 통을 배합. 흔히 <b>마리아주</b>라고 부르는 방식</p></div>
+          </div>
+        </div>
+        <figcaption>※ 통의 수는 이해를 돕기 위한 예시입니다. 스몰 배치의 '소수'에는 법적 기준이 없고, 한 병이 싱글 캐스크이면서 캐스크 스트렝스일 수도 있습니다.</figcaption>
+      </figure>
 
       <figure class="feature wide">
         <img src="assets/cask-strength.webp" width="864" height="1152" alt="숙성고 안의 오크통 위에 진한 호박빛 위스키가 담긴 글렌캐런 잔이 놓여 있고, 옆에는 물을 담지 않은 빈 유리 주전자와 구리 재롱이 기대어 있다. 위쪽 전구와 작은 창에서 빛이 들어온다" loading="lazy" decoding="async">
@@ -290,10 +373,31 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>03</span> 물의 여부</p>
         <h2>캐스크 스트렝스 — 물을 타지 않은 도수</h2>
-        <p><strong>캐스크 스트렝스(Cask Strength)</strong>는 숙성이 끝난 뒤 <strong>물을 더하지 않고</strong> 병입한 위스키입니다. 대부분의 위스키는 병입 전에 물을 섞어 40~46% 안팎으로 도수를 맞추지만, 캐스크 스트렝스는 통에서 나온 도수 그대로(또는 거의 그대로) 담습니다. 미국에서는 같은 뜻으로 <strong>배럴 프루프(Barrel Proof)</strong>라고 하며, 미 연방규정 27 CFR 5.87은 통에서 빼낼 때의 도수보다 병입 도수가 2 proof(1% ABV) 이상 낮지 않을 때만 이 표현을 쓸 수 있다고 정합니다.</p>
-        <p>도수는 고정되어 있지 않습니다. 흔히 50~65% 안팎이라고 말하지만, 통에 넣을 때의 도수(스카치는 보통 약 63.5%, 버번은 62.5% 이하), 기후, 숙성 연수, 창고 위치에 따라 달라집니다. 서늘하고 습한 스코틀랜드에서는 물보다 알코올이 더 많이 빠져나가 도수가 내려가는 경우가 흔하고, 더운 켄터키에서는 물이 더 증발해 도수가 오르기도 합니다. 그래서 같은 브랜드라도 병마다 도수가 다를 수 있습니다.</p>
-        <p>캐스크 스트렝스는 싱글 캐스크와 다른 축입니다. 여러 통을 섞어 캐스크 스트렝스로 병입할 수도 있습니다. 반대로 한 통에서 나온 술을 물로 희석해 46%로 낼 수도 있습니다. 또 캐스크 스트렝스라고 해서 무여과나 자연색이라는 뜻은 아닙니다. 세 문구는 서로 다른 질문에 답합니다. <strong>어느 통인가, 몇 통을 섞었는가, 물을 탔는가.</strong></p>
+        <p><strong>캐스크 스트렝스(Cask Strength)</strong>는 숙성이 끝난 뒤 <span class="hl-r"><strong>물을 더하지 않고</strong></span> 병입한 위스키입니다. 대부분의 위스키는 병입 전에 물을 섞어 <span class="hl-b">40~46% 안팎으로 도수를 맞추지만</span>, 캐스크 스트렝스는 통에서 나온 도수 그대로(또는 거의 그대로) 담습니다. 미국에서는 같은 뜻으로 <strong>배럴 프루프(Barrel Proof)</strong>라고 하며, 미 연방규정 27 CFR 5.87은 통에서 빼낼 때의 도수보다 병입 도수가 2 proof(1% ABV) 이상 낮지 않을 때만 이 표현을 쓸 수 있다고 정합니다.</p>
+        <p><span class="hl-b">도수는 고정되어 있지 않습니다</span>. 흔히 50~65% 안팎이라고 말하지만, 통에 넣을 때의 도수(스카치는 보통 약 63.5%, 버번은 62.5% 이하), 기후, 숙성 연수, 창고 위치에 따라 달라집니다. 서늘하고 습한 스코틀랜드에서는 물보다 알코올이 더 많이 빠져나가 도수가 내려가는 경우가 흔하고, 더운 켄터키에서는 물이 더 증발해 도수가 오르기도 합니다. 그래서 <span class="hl-u">같은 브랜드라도 병마다 도수가 다를 수 있습니다</span>.</p>
+        <p>캐스크 스트렝스는 <span class="hl-u">싱글 캐스크와 다른 축입니다</span>. 여러 통을 섞어 캐스크 스트렝스로 병입할 수도 있습니다. 반대로 한 통에서 나온 술을 물로 희석해 46%로 낼 수도 있습니다. 또 캐스크 스트렝스라고 해서 무여과나 자연색이라는 뜻은 아닙니다. 세 문구는 서로 다른 질문에 답합니다. <span class="hl-r"><strong>어느 통인가, 몇 통을 섞었는가, 물을 탔는가.</strong></span></p>
       </section>
+
+      <figure class="diag diag-abv" aria-label="도수 게이지 도식: 캐스크 스트렝스 약 55~65%와 일반 병입 40~46% 비교">
+        <div class="diag-head">
+          <p class="kicker">그림 2 · 도수 게이지 (예시)</p>
+          <p class="diag-title">통에서 나온 도수 vs 물을 더한 도수</p>
+        </div>
+        <div class="abv-chart">
+          <div class="abv-row">
+            <div class="abv-info"><b>캐스크 스트렝스</b><span class="abv-num">≈ 55–65%</span><small>통에서 나온 도수 그대로 · 물을 더하지 않음</small></div>
+            <div class="abv-track" role="img" aria-label="0~80% 눈금 중 55%에서 65% 구간"><span class="abv-tick" style="left:25%"></span><span class="abv-tick" style="left:50%"></span><span class="abv-tick" style="left:75%"></span><span class="abv-band cs" style="left:68.75%; width:12.5%"></span></div>
+          </div>
+          <div class="abv-row">
+            <div class="abv-info"><b>일반 병입</b><span class="abv-num">40–46%</span><small>병입 전 물을 더해 희석</small></div>
+            <div class="abv-track" role="img" aria-label="0~80% 눈금 중 40%에서 46% 구간"><span class="abv-tick" style="left:25%"></span><span class="abv-tick" style="left:50%"></span><span class="abv-tick" style="left:75%"></span><span class="abv-band gen" style="left:50%; width:7.5%"></span></div>
+          </div>
+          <div class="abv-axis-row" aria-hidden="true"><span></span>
+            <div class="abv-axis"><span style="left:0%">0%</span><span style="left:25%">20</span><span style="left:50%">40</span><span style="left:75%">60</span><span style="left:100%">80%</span></div>
+          </div>
+        </div>
+        <figcaption>수치는 일반적인 예시 범위이며 고정값이 아닙니다(통의 크기·기후·숙성 연수에 따라 달라짐). 같은 원액도 물을 더하느냐에 따라 도수는 물론 향·맛 느낌이 달라집니다.</figcaption>
+      </figure>
 
       <div class="facts"><div class="fact"><span class="num">150–600병</span><span class="lbl">싱글 캐스크 한 통의 병 수</span><span class="desc">통 크기·증발량·병입 도수에 따라 달라짐</span></div><div class="fact"><span class="num">50–65%</span><span class="lbl">캐스크 스트렝스 흔한 도수</span><span class="desc">고정값 아님 · 기후·숙성·통에 따라 변동</span></div><div class="fact"><span class="num">2 proof · 1% ABV</span><span class="lbl">미국 barrel proof 허용 오차</span><span class="desc">27 CFR 5.87 · 통에서 뺄 때보다 낮은 도수 한도</span></div></div>
 
@@ -309,7 +413,7 @@ footer .red{color:var(--red)}
       <section class="closing" aria-label="오늘의 한 잔">
         <p class="kicker">TODAY'S SIP</p>
         <h2>세 문구는<br>서로 다른 질문에 답한다.</h2>
-        <p>무엇을 넣었고, 무엇을 하지 않았는지를 알려 주는 단서입니다. 한 병이 싱글 캐스크이면서 캐스크 스트렝스일 수도 있고, 셋 다 해당하지 않을 수도 있습니다. 라벨의 문구를 '어느 쪽이 더 좋다'는 순위로 읽기보다, 어떤 통에서 왔고 어떤 손질을 거쳤는지 읽는 열쇠로 쓰면 훨씬 많은 것이 보입니다.</p>
+        <p>무엇을 넣었고, 무엇을 하지 않았는지를 알려 주는 단서입니다. <span class="hl-b">한 병이 싱글 캐스크이면서 캐스크 스트렝스일 수도 있고</span>, 셋 다 해당하지 않을 수도 있습니다. 라벨의 문구를 '어느 쪽이 더 좋다'는 순위로 읽기보다, 어떤 통에서 왔고 어떤 손질을 거쳤는지 읽는 열쇠로 쓰면 훨씬 많은 것이 보입니다.</p>
         <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
         <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
         <p class="sign">@whi_riny · <span>위린이</span></p>

@@ -222,6 +222,81 @@ footer .red{color:var(--red)}
   .region{grid-template-columns:1fr; gap:6px}
 }
 
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+
+/* 그림 1 · 연수 블렌딩 도식 */
+.age-blend{display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); align-items:stretch; gap:6px}
+.cask-card{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; padding:10px 3px 8px; border:1px solid rgba(20,18,16,.45); background:var(--white); text-align:center}
+.cask-card.young{border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red)}
+.cask-card svg{display:block; width:52px; height:auto; margin-bottom:3px}
+.cask-age{font-family:"Noto Serif KR",serif; font-weight:800; font-size:19px; line-height:1.2}
+.cask-card.young .cask-age{color:var(--red)}
+.cask-sub{font-size:10.5px; font-weight:700; letter-spacing:.01em; color:var(--soft); line-height:1.35}
+.cask-card.young .cask-sub{color:var(--red)}
+.blend-plus{align-self:center; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:24px; color:var(--soft); line-height:1}
+.blend-arrow{display:flex; align-items:center; justify-content:center; gap:8px; margin:7px 0 5px; color:var(--soft); font-size:11px; font-weight:700; letter-spacing:.14em}
+.blend-arrow svg{display:block; height:26px; width:auto}
+.bottle-result{display:flex; align-items:center; justify-content:center; gap:16px; padding:10px 12px; border:1px solid rgba(20,18,16,.45); background:var(--white)}
+.bottle-ico{display:block; width:84px; height:auto; flex:none}
+.bottle-copy{display:flex; flex-direction:column; gap:2px; min-width:0}
+.bottle-k{font-size:10.5px; font-weight:800; letter-spacing:.14em; color:var(--soft)}
+.bottle-age{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; letter-spacing:-.01em; color:var(--red)}
+.bottle-sub{font-size:12.5px; font-weight:700; color:var(--ink); line-height:1.45}
+
+/* 그림 2 · Age vs NAS 비교 카드 */
+.compare .diag-head{margin:0 0 14px}
+.compare h2.diag-title{font-size:clamp(22px,2.5vw,27px); margin:0}
+.anc-cols{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-left:116px}
+.anc-col{padding:11px 12px 10px; background:var(--white); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink)}
+.anc-col-b{border-top-color:var(--red)}
+.anc-chip{display:inline-block; font-size:10.5px; font-weight:800; letter-spacing:.12em; color:var(--red); margin-bottom:5px}
+.anc-col b{display:block; font-family:"Noto Serif KR",serif; font-size:19px; font-weight:800; line-height:1.3}
+.anc-col em{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:14px; color:var(--soft); line-height:1.35}
+.anc-ex{display:block; margin-top:5px; font-size:11.5px; line-height:1.5; color:var(--soft)}
+.anc-same{display:flex; gap:12px; align-items:center; margin:10px 0; padding:12px 14px; background:var(--ink); color:var(--paper)}
+.anc-mark{flex:none; display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; background:var(--red); color:#fff; font-family:"Cormorant Garamond",Georgia,serif; font-weight:700; font-size:22px; line-height:1; border-radius:50%}
+.anc-same b{display:block; font-family:"Noto Serif KR",serif; font-size:16.5px; font-weight:800; line-height:1.35}
+.anc-same small{display:block; font-size:12px; line-height:1.55; color:rgba(243,236,221,.78); margin-top:2px}
+.anc-rows{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.anc-row{display:grid; grid-template-columns:116px minmax(0,1fr) minmax(0,1fr); gap:0 14px; padding:11px 0; border-top:1px solid var(--faint)}
+.anc-row:first-child{border-top:0}
+.anc-k{font-size:12px; font-weight:800; letter-spacing:.04em; color:var(--soft); padding-top:1px}
+.anc-v{font-size:13.5px; line-height:1.6; min-width:0}
+.anc-v small{display:block; font-size:12px; line-height:1.55; color:var(--soft); margin-top:2px}
+.anc-v b{font-weight:800}
+.anc-lab{display:none}
+@media (max-width:640px){
+  .anc-cols{margin-left:0; gap:8px}
+  .anc-col{padding:9px 10px 8px}
+  .anc-col b{font-size:17px}
+  .anc-same{padding:11px 12px; gap:10px}
+  .anc-same b{font-size:15px}
+  .anc-mark{width:28px; height:28px; font-size:19px}
+  .anc-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2px 12px; padding:10px 0}
+  .anc-k{grid-column:1 / -1; margin-bottom:5px; color:var(--ink)}
+  .anc-v{font-size:13px}
+  .anc-lab{display:block; font-size:10px; font-weight:800; letter-spacing:.1em; color:var(--red); margin-bottom:2px}
+}
+@media (max-width:400px){
+  .age-blend{gap:4px}
+  .cask-card svg{width:46px}
+  .cask-age{font-size:17px}
+  .bottle-ico{width:74px}
+  .bottle-age{font-size:28px}
+  .bottle-result{gap:12px}
+}
 </style>
 </head>
 <body data-story-id="nas-vs-age">
@@ -249,7 +324,7 @@ footer .red{color:var(--red)}
       </header>
 
       <section class="intro">
-        <p class="lead">매장 진열대에는 '12년'처럼 연수가 또렷한 병이 있는가 하면, 어디에도 나이를 적지 않은 병이 있습니다. 숫자가 없는 쪽이 어리거나 값싸다고 단정하기는 어렵습니다. 라벨의 숫자가 정확히 무엇을 가리키는지 알면, 비어 있는 자리에서 다른 단서를 읽을 수 있습니다.</p>
+        <p class="lead">매장 진열대에는 '12년'처럼 연수가 또렷한 병이 있는가 하면, 어디에도 나이를 적지 않은 병이 있습니다. <span class="hl-u">숫자가 없는 쪽이 어리거나 값싸다고 단정하기는 어렵습니다.</span> 라벨의 숫자가 정확히 무엇을 가리키는지 알면, <span class="hl-b">비어 있는 자리에서 다른 단서를 읽을 수 있습니다.</span></p>
         <aside class="keybox">
           <h2>이 글에서 읽을 것</h2>
           <ul><li>라벨의 '12년'이 가리키는 것은 평균이 아니라 가장 어린 위스키의 나이</li><li>NAS(No Age Statement)도 스카치 최소 숙성 3년은 그대로 지켜야 한다</li><li>숫자가 없을 때 대신 읽을 라벨의 단서들</li></ul>
@@ -259,9 +334,30 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>01</span> 라벨의 법</p>
         <h2>'12년'은 가장 어린 술의 나이</h2>
-        <p>스카치 라벨에 적힌 나이는 <strong>병 안에 들어 있는 위스키 가운데 가장 어린 술</strong>의 나이를 뜻합니다. 스카치 규정 2009(Scotch Whisky Regulations 2009) 제12조는 EU 증류주 규정(Regulation (EC) No 110/2008) 제12조 3항을 받아들여, 숙성 기간이나 나이를 표시하려면 그 숫자가 가장 어린 술에 대한 것이어야 한다고 정하고 있습니다. 스카치위스키협회(SWA)의 안내서도 8년·12년·15년 위스키를 섞었다면 표기할 수 있는 나이는 '8년'뿐이라고 예를 듭니다.</p>
-        <p>그래서 '12년'이라고 적힌 병에는 겉으로 드러나지 않은 더 오래된 위스키가 함께 들어 있을 수 있습니다. 다만 나이는 평균이 아니고, 숫자를 적는 것도 의무는 아닙니다. 표기할 때는 연수 단위의 하나의 숫자로만 적어야 합니다.</p>
-<blockquote class="pull">12년이라고 적힌 병은 '가장 어린 술이 12년'이라는 뜻이지, '평균 12년'이라는 뜻이 아닙니다.</blockquote> <h3 class="subhead">증류 연도와 미국의 기준</h3><p>증류 연도(빈티지)를 적을 때도 규칙이 있습니다. 스카치에서는 병 안의 모든 위스키가 그 해에 증류된 것이어야 하고, 병입 연도나 숙성 연수·나이를 같은 시야에 함께 적어야 합니다. 나이로 오해될 수 있는 다른 숫자도 함부로 쓸 수 없습니다.</p><p>미국 법(27 CFR 5.74)도 같은 원칙입니다. 나이를 적는다면 그 숫자는 가장 어린 위스키의 나이여야 하고, 4년 미만인 위스키는 원칙적으로 나이와 위스키 종류별 비율을 표시해야 합니다. 4년 이상이면 나이 표기는 선택입니다. 나라마다 기준은 조금씩 달라도 '가장 어린 술'이 기준이 되는 점은 같습니다.</p>      </section>
+        <p>스카치 라벨에 적힌 나이는 <span class="hl-r"><strong>병 안에 들어 있는 위스키 가운데 가장 어린 술</strong></span>의 나이를 뜻합니다. 스카치 규정 2009(Scotch Whisky Regulations 2009) 제12조는 EU 증류주 규정(Regulation (EC) No 110/2008) 제12조 3항을 받아들여, 숙성 기간이나 나이를 표시하려면 그 숫자가 가장 어린 술에 대한 것이어야 한다고 정하고 있습니다. 스카치위스키협회(SWA)의 안내서도 8년·12년·15년 위스키를 섞었다면 표기할 수 있는 나이는 '8년'뿐이라고 예를 듭니다.</p>
+        <p>그래서 '12년'이라고 적힌 병에는 겉으로 드러나지 않은 더 오래된 위스키가 함께 들어 있을 수 있습니다. 다만 <span class="hl-b">나이는 평균이 아니고</span>, <span class="hl-u">숫자를 적는 것도 의무는 아닙니다</span>. 표기할 때는 연수 단위의 하나의 숫자로만 적어야 합니다.</p>
+<blockquote class="pull">12년이라고 적힌 병은 <span class="hl-r">'가장 어린 술이 12년'</span>이라는 뜻이지, '평균 12년'이라는 뜻이 아닙니다.</blockquote>
+
+        <figure class="diag diag-age" aria-label="연수 표기 도식: 18년, 15년, 12년 원액을 섞으면 라벨은 가장 어린 12년">
+          <div class="diag-head">
+            <p class="kicker">그림 1 · 이해 도식</p>
+            <p class="diag-title">18년 + 15년 + 12년을 섞으면, 라벨은?</p>
+          </div>
+          <div class="age-blend">
+            <div class="cask-card"><svg viewBox="0 0 64 58" aria-hidden="true"><path d="M16 5 C9 17 9 41 16 53 L48 53 C55 41 55 17 48 5 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.5 17 Q32 21 52.5 17 M11.5 41 Q32 45 52.5 41" fill="none" stroke="#141210" stroke-width="2.4"/><path d="M25 5 C23 17 23 41 25 53 M39 5 C41 17 41 41 39 53" fill="none" stroke="rgba(20,18,16,.35)" stroke-width="1.4"/><circle cx="32" cy="29" r="2.8" fill="#141210"/></svg><b class="cask-age">18년</b><span class="cask-sub">원액 A</span></div>
+            <span class="blend-plus" aria-hidden="true">+</span>
+            <div class="cask-card"><svg viewBox="0 0 64 58" aria-hidden="true"><path d="M16 5 C9 17 9 41 16 53 L48 53 C55 41 55 17 48 5 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.5 17 Q32 21 52.5 17 M11.5 41 Q32 45 52.5 41" fill="none" stroke="#141210" stroke-width="2.4"/><path d="M25 5 C23 17 23 41 25 53 M39 5 C41 17 41 41 39 53" fill="none" stroke="rgba(20,18,16,.35)" stroke-width="1.4"/><circle cx="32" cy="29" r="2.8" fill="#141210"/></svg><b class="cask-age">15년</b><span class="cask-sub">원액 B</span></div>
+            <span class="blend-plus" aria-hidden="true">+</span>
+            <div class="cask-card young"><svg viewBox="0 0 64 58" aria-hidden="true"><path d="M16 5 C9 17 9 41 16 53 L48 53 C55 41 55 17 48 5 Z" fill="#d9a45b" stroke="#141210" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.5 17 Q32 21 52.5 17 M11.5 41 Q32 45 52.5 41" fill="none" stroke="#141210" stroke-width="2.4"/><path d="M25 5 C23 17 23 41 25 53 M39 5 C41 17 41 41 39 53" fill="none" stroke="rgba(20,18,16,.35)" stroke-width="1.4"/><circle cx="32" cy="29" r="2.8" fill="#141210"/></svg><b class="cask-age">12년</b><span class="cask-sub">가장 어린 원액</span></div>
+          </div>
+          <div class="blend-arrow"><span>블렌딩</span><svg viewBox="0 0 14 30" aria-hidden="true"><path d="M7 1 V26 M2 21 L7 27 L12 21" fill="none" stroke="#141210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="bottle-result">
+            <svg class="bottle-ico" viewBox="0 0 120 170" role="img" aria-label="라벨에 12년이라고 적힌 병"><defs><clipPath id="btl-ep11"><path d="M50 12 h20 v22 c0 10 18 14 18 34 v74 c0 9 -7 16 -16 16 H48 c-9 0 -16 -7 -16 -16 v-74 c0 -20 18 -24 18 -34 Z"/></clipPath></defs><rect x="46" y="3" width="28" height="14" rx="2" fill="#141210"/><path d="M50 12 h20 v22 c0 10 18 14 18 34 v74 c0 9 -7 16 -16 16 H48 c-9 0 -16 -7 -16 -16 v-74 c0 -20 18 -24 18 -34 Z" fill="#f8f2e4" stroke="#141210" stroke-width="3" stroke-linejoin="round"/><g clip-path="url(#btl-ep11)"><rect x="28" y="74" width="64" height="90" fill="#d68a2e"/><rect x="28" y="74" width="64" height="5" fill="#b96f1e"/></g><rect x="33" y="85" width="54" height="46" fill="#f8f2e4" stroke="#141210" stroke-width="2.4"/><text x="60" y="112" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="29" fill="#d42a1f">12</text><text x="60" y="124" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-weight="700" font-size="6.4" letter-spacing="1" fill="#141210">YEARS OLD</text></svg>
+            <div class="bottle-copy"><span class="bottle-k">병 라벨</span><b class="bottle-age">12 Years Old</b><span class="bottle-sub">가장 어린 원액의 나이가 기준</span></div>
+          </div>
+          <figcaption>18·15·12년을 섞으면 평균은 15년이지만, 라벨에 적을 수 있는 숫자는 가장 어린 12년뿐입니다. (스카치 규정 2009 제12조)</figcaption>
+        </figure>
+        <h3 class="subhead">증류 연도와 미국의 기준</h3><p>증류 연도(빈티지)를 적을 때도 규칙이 있습니다. 스카치에서는 <span class="hl-b">병 안의 모든 위스키가 그 해에 증류된 것이어야 하고</span>, 병입 연도나 숙성 연수·나이를 같은 시야에 함께 적어야 합니다. 나이로 오해될 수 있는 다른 숫자도 함부로 쓸 수 없습니다.</p><p>미국 법(27 CFR 5.74)도 같은 원칙입니다. 나이를 적는다면 <span class="hl-b">그 숫자는 가장 어린 위스키의 나이여야 하고</span>, 4년 미만인 위스키는 원칙적으로 나이와 위스키 종류별 비율을 표시해야 합니다. <span class="hl-u">4년 이상이면 나이 표기는 선택입니다</span>. 나라마다 기준은 조금씩 달라도 '가장 어린 술'이 기준이 되는 점은 같습니다.</p>      </section>
 
       <figure class="feature wide">
         <img src="assets/valinch.webp" width="864" height="1152" alt="숙성고에서 구리 재롱(valinch)으로 오크통의 마개를 열어 유리병에 호박빛 위스키를 받고 있는 손, 위쪽 창에서 빛줄기가 들어온다" loading="lazy" decoding="async">
@@ -271,10 +367,10 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>02</span> NAS</p>
         <h2>NAS는 '나이 없음'이지 '법 밖'이 아니다</h2>
-        <p>숫자가 없는 병은 흔히 <strong>NAS(No Age Statement)</strong>라고 부릅니다. 나이 표기를 하지 않았다는 뜻일 뿐, 스카치의 규칙을 벗어났다는 뜻이 아닙니다. 스카치로 불리려면 오크통(700리터 이하)에서 스코틀랜드 안에서 <strong>최소 3년 이상</strong> 숙성해야 하고 병입 도수는 40% 이상이어야 합니다(스카치 규정 2009 제3조). NAS 위스키도 이 조건을 똑같이 지킵니다.</p>
-        <p>반대로 '숫자가 없으니 3년짜리'라고 읽는 것도 곤란합니다. NAS 병에는 아주 오래된 위스키가 상당량 섞여 있을 수도 있고, 제품마다 구성이 다릅니다. 제조사가 공개하지 않았다면 정확한 연수는 알 수 없다고 보는 편이 안전합니다.</p>
-        <p>제조사가 굳이 나이를 빼는 데에도 이유가 있습니다. 첫째, 나이를 적는 순간 병 전체가 그 연수 이상이어야 하기 때문입니다. 숫자를 빼면 통마다 다른 숙성 속도를 살려 '가장 좋은 시점'의 통들을 자유롭게 고를 수 있습니다. 둘째, 선택의 폭이 넓어집니다. 오크의 활성이 남은 통과 여러 번 재사용한 리필 통은 익는 속도가 달라 같은 해에 담아도 피크가 다르게 옵니다. 셋째, 수급 때문입니다. 특정 연수의 재고가 빠듯할 때 NAS는 제품을 끊지 않고 계속 낼 수 있는 방법이 됩니다. 수요가 크게 늘던 시기 많은 증류소가 NAS를 늘린 것도 이 때문입니다.</p>
-        <p>물론 NAS가 자동으로 좋은 뜻도, 나쁜 뜻도 아닙니다. 나이가 품질을 보장하지도 않습니다. 너무 오래 숙성하면 목재 향이 과해지고 떫어질 수 있고, 어린 위스키가 생생하고 균형 잡혀 있을 수도 있습니다. 원액의 개성, 통의 품질, 오크 종류, 숙성 창고의 환경, 병입 도수와 블렌딩이 함께 맛을 만듭니다.</p>
+        <p>숫자가 없는 병은 흔히 <strong>NAS(No Age Statement)</strong>라고 부릅니다. 나이 표기를 하지 않았다는 뜻일 뿐, 스카치의 규칙을 벗어났다는 뜻이 아닙니다. 스카치로 불리려면 오크통(700리터 이하)에서 스코틀랜드 안에서 <span class="hl-r"><strong>최소 3년 이상</strong></span> 숙성해야 하고 병입 도수는 40% 이상이어야 합니다(스카치 규정 2009 제3조). <span class="hl-u">NAS 위스키도 이 조건을 똑같이 지킵니다</span>.</p>
+        <p>반대로 '숫자가 없으니 3년짜리'라고 읽는 것도 곤란합니다. NAS 병에는 <span class="hl-b">아주 오래된 위스키가 상당량 섞여 있을 수도 있고</span>, 제품마다 구성이 다릅니다. 제조사가 공개하지 않았다면 정확한 연수는 알 수 없다고 보는 편이 안전합니다.</p>
+        <p>제조사가 굳이 나이를 빼는 데에도 이유가 있습니다. 첫째, <span class="hl-b">나이를 적는 순간 병 전체가 그 연수 이상</span>이어야 하기 때문입니다. 숫자를 빼면 통마다 다른 숙성 속도를 살려 '가장 좋은 시점'의 통들을 자유롭게 고를 수 있습니다. 둘째, 선택의 폭이 넓어집니다. 오크의 활성이 남은 통과 여러 번 재사용한 리필 통은 익는 속도가 달라 같은 해에 담아도 <span class="hl-u">피크가 다르게 옵니다</span>. 셋째, 수급 때문입니다. 특정 연수의 재고가 빠듯할 때 NAS는 제품을 끊지 않고 계속 낼 수 있는 방법이 됩니다. 수요가 크게 늘던 시기 많은 증류소가 NAS를 늘린 것도 이 때문입니다.</p>
+        <p>물론 <span class="hl-r">NAS가 자동으로 좋은 뜻도, 나쁜 뜻도 아닙니다</span>. <span class="hl-u">나이가 품질을 보장하지도 않습니다</span>. 너무 오래 숙성하면 목재 향이 과해지고 떫어질 수 있고, 어린 위스키가 생생하고 균형 잡혀 있을 수도 있습니다. 원액의 개성, 통의 품질, 오크 종류, 숙성 창고의 환경, 병입 도수와 블렌딩이 함께 맛을 만듭니다.</p>
       </section>
 
       <figure class="feature wide">
@@ -285,19 +381,31 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>03</span> 다른 단서</p>
         <h2>숫자가 없을 때, 라벨에서 읽는 것</h2>
-        <p>나이 대신 라벨에서 확인할 수 있는 단서는 많습니다. <strong>캐스크 종류</strong>(엑스 버번, 셰리, 리필, 버진 오크)는 향과 색에 큰 영향을 줍니다. <strong>병입 도수</strong>는 40~43%인지 46% 이상인지, 물을 타지 않은 캐스크 스트렝스인지를 알려 줍니다. <strong>비냉각 여과(Non-chill filtered)</strong>나 <strong>자연색(Natural colour)</strong> 표기도 공정을 짐작하게 합니다.</p>
-        <p>증류 연도나 병입 연도가 적혀 있다면 그 자체로 정보가 됩니다. 스카치에서 증류 연도를 표기하려면 병 안의 모든 위스키가 그 해에 증류된 것이어야 하므로, 나이만큼은 아니어도 상당히 구체적인 이력이 됩니다.</p>
-        <p>나이 표기가 있는 병과 NAS가 한 브랜드 안에 나란히 있는 것도 흔합니다. 이때 두 병의 위치나 가격은 나이 하나만으로 설명되지 않습니다. 라벨 앞면의 숫자보다, 그 숫자가 무엇을 말하는지와 뒤에 있는 다른 단서들을 같이 보는 편이 훨씬 정확합니다.</p>
+        <p>나이 대신 라벨에서 확인할 수 있는 단서는 많습니다. <span class="hl-r"><strong>캐스크 종류</strong></span>(엑스 버번, 셰리, 리필, 버진 오크)는 향과 색에 큰 영향을 줍니다. <strong>병입 도수</strong>는 40~43%인지 46% 이상인지, 물을 타지 않은 캐스크 스트렝스인지를 알려 줍니다. <strong>비냉각 여과(Non-chill filtered)</strong>나 <strong>자연색(Natural colour)</strong> 표기도 공정을 짐작하게 합니다.</p>
+        <p>증류 연도나 병입 연도가 적혀 있다면 그 자체로 정보가 됩니다. 스카치에서 증류 연도를 표기하려면 병 안의 모든 위스키가 그 해에 증류된 것이어야 하므로, 나이만큼은 아니어도 <span class="hl-b">상당히 구체적인 이력이 됩니다</span>.</p>
+        <p>나이 표기가 있는 병과 NAS가 한 브랜드 안에 나란히 있는 것도 흔합니다. 이때 두 병의 위치나 가격은 <span class="hl-r">나이 하나만으로 설명되지 않습니다</span>. 라벨 앞면의 숫자보다, 그 숫자가 무엇을 말하는지와 뒤에 있는 <span class="hl-b">다른 단서들을 같이 보는 편이 훨씬 정확합니다</span>.</p>
       </section>
 
       <div class="facts"><div class="fact"><span class="num">3년</span><span class="lbl">스카치 법정 최소 숙성</span><span class="desc">오크통 700L 이하 · 스코틀랜드 숙성 · 40% 이상</span></div><div class="fact"><span class="num">가장 어린 술</span><span class="lbl">표시된 나이의 기준</span><span class="desc">평균 연수가 아니다</span></div><div class="fact"><span class="num">4년</span><span class="lbl">미국 나이 표기 의무 기준</span><span class="desc">4년 미만은 나이·비율 표시가 원칙</span></div></div>
 
-      <section class="compare" aria-label="숙성 연수 표기 vs NAS">
-        <p class="kicker">한눈에 비교</p>
-        <h2>숙성 연수 표기 vs NAS</h2>
-        <div class="cmp-grid">
-          <div class="cmp-head"><div>항목</div><div>숙성 연수 표기 (Age Statement)</div><div>NAS (No Age Statement)</div></div>
-          <div class="cmp-row"><div class="k">라벨 예</div><div class="v" data-label="숙성 연수 표기 (Age Statement)">Aged 12 Years · 12 Years Old</div><div class="v" data-label="NAS (No Age Statement)">나이 숫자 없음</div></div><div class="cmp-row"><div class="k">법적 의미</div><div class="v" data-label="숙성 연수 표기 (Age Statement)">병 안에서 <strong>가장 어린</strong> 위스키의 나이</div><div class="v" data-label="NAS (No Age Statement)">나이 표기를 하지 않음</div></div><div class="cmp-row"><div class="k">스카치 최소 숙성</div><div class="v" data-label="숙성 연수 표기 (Age Statement)">3년 이상</div><div class="v" data-label="NAS (No Age Statement)">3년 이상 (동일)</div></div><div class="cmp-row"><div class="k">블렌딩 자유도</div><div class="v" data-label="숙성 연수 표기 (Age Statement)">병 전체가 명시 연수 이상이어야 함</div><div class="v" data-label="NAS (No Age Statement)">연수 제약 없이 통을 고를 수 있음</div></div><div class="cmp-row"><div class="k">품질</div><div class="v" data-label="숙성 연수 표기 (Age Statement)">나이가 품질을 보장하지는 않음</div><div class="v" data-label="NAS (No Age Statement)">NAS라고 품질이 낮은 것도 아님</div></div>
+            <section class="compare" aria-label="숙성 연수 표기 vs NAS 비교 카드">
+        <div class="diag-head">
+          <p class="kicker">그림 2 · 비교 카드</p>
+          <h2 class="diag-title">숙성 연수 표기 vs NAS</h2>
+        </div>
+        <div class="anc-cols">
+          <div class="anc-col anc-col-a"><span class="anc-chip">나이 표기 있음</span><b>숙성 연수 표기</b><em>Age Statement</em><span class="anc-ex">라벨 예 · Aged 12 Years · 12 Years Old</span></div>
+          <div class="anc-col anc-col-b"><span class="anc-chip">나이 표기 없음</span><b>NAS</b><em>No Age Statement</em><span class="anc-ex">라벨 예 · 나이 숫자 없음</span></div>
+        </div>
+        <div class="anc-same">
+          <span class="anc-mark" aria-hidden="true">=</span>
+          <div><b>스카치 법정 최소 숙성 3년 — 둘 다 동일</b><small>오크통 700L 이하 · 스코틀랜드에서 숙성 · 병입 도수 40% 이상. 나이를 적지 않아도 이 조건은 그대로 지켜야 합니다.</small></div>
+        </div>
+        <div class="anc-rows">
+          <div class="anc-row"><div class="anc-k">나이 표기 의무</div><div class="anc-v"><span class="anc-lab">숙성 연수 표기</span>의무 아님 · 선택<small>표기한다면 병 안에서 <b>가장 어린</b> 위스키의 나이</small></div><div class="anc-v"><span class="anc-lab">NAS</span>표기하지 않음<small>나이 표기를 하지 않았을 뿐, 법 밖은 아님</small></div></div>
+          <div class="anc-row"><div class="anc-k">블렌딩 자유도</div><div class="anc-v"><span class="anc-lab">숙성 연수 표기</span>병 전체가 명시 연수 이상이어야 함</div><div class="anc-v"><span class="anc-lab">NAS</span>연수 제약 없이 통을 고를 수 있음</div></div>
+          <div class="anc-row"><div class="anc-k">읽는 체크포인트</div><div class="anc-v"><span class="anc-lab">숙성 연수 표기</span>가장 어린 술의 나이 · 증류 연도 · 캐스크 · 도수</div><div class="anc-v"><span class="anc-lab">NAS</span>캐스크 종류 · 병입 도수 · 여과 · 증류 연도</div></div>
+          <div class="anc-row"><div class="anc-k">품질</div><div class="anc-v"><span class="anc-lab">숙성 연수 표기</span>나이가 품질을 보장하지는 않음</div><div class="anc-v"><span class="anc-lab">NAS</span>NAS라고 품질이 낮은 것도 아님</div></div>
         </div>
         <p class="note">※ 미국(27 CFR 5.74)도 나이를 적을 때는 가장 어린 위스키의 나이를 기준으로 하며, 4년 미만은 나이 표시가 원칙적으로 의무다. 스카치 규정 2009 제12조는 EU 규정 110/2008 제12조 3항을 받아들인다.</p>
       </section>
@@ -305,7 +413,7 @@ footer .red{color:var(--red)}
       <section class="closing" aria-label="오늘의 한 잔">
         <p class="kicker">TODAY'S SIP</p>
         <h2>숫자는 정보다.<br>품질 점수표는 아니다.</h2>
-        <p>라벨의 '12년'은 가장 어린 술이 몇 살인지 알려 주는 정보입니다. 숫자가 없다면 캐스크, 도수, 여과, 증류 연도 같은 다른 단서를 읽어 보세요. 어느 한 숫자만으로 병의 가치를 재지는 못합니다.</p>
+        <p>라벨의 '12년'은 가장 어린 술이 몇 살인지 알려 주는 정보입니다. 숫자가 없다면 캐스크, 도수, 여과, 증류 연도 같은 다른 단서를 읽어 보세요. <span class="hl-b">어느 한 숫자만으로 병의 가치를 재지는 못합니다</span>.</p>
         <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
         <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
         <p class="sign">@whi_riny · <span>위린이</span></p>
