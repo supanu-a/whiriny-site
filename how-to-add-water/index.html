@@ -317,7 +317,7 @@ footer .red{color:var(--red)}
         <p class="lead">바에서 '물 좀 주세요' 하고 한 방울 떨어뜨려 마시는 사람을 본 적 있나요? 이 습관에는 그럴듯한 과학이 있습니다. 2017년 <strong>Scientific Reports</strong>에 실린 연구는 <span class="hl-b">물을 타면 향 분자가 표면으로 올라오는 방식이 달라진다</span>고 설명합니다. 다만 <span class="hl-r">모든 위스키에 통하는 정답은 아닙니다</span>.</p>
         <aside class="keybox">
           <h2>이 글에서 읽을 것</h2>
-          <ul><li>2017년 Karlsson &amp; Friedman: 물·에탄올·구아이아콜 혼합물의 분자 컴퓨터 시뮬레이션</li><li>구아이아콜은 45 vol% 이하에서 액체 표면에, 59 vol% 이상에서 액체 속으로 이동</li><li>45%→27%로 희석하면 표면 확률이 더 올라간다 — 단, 향 농도는 묽어지는 것과 줄다리기</li></ul>
+          <ul><li>2017년 Karlsson &amp; Friedman: 물·에탄올·구아이아콜 혼합물의 분자 컴퓨터 시뮬레이션</li><li>모델 조건에서 구아이아콜은 45 vol% 이하에선 액체 표면으로, 59 vol% 이상에선 액체 속으로 이동</li><li>45%→27%로 희석하면 표면 확률이 더 올라간다 — 단, 향 농도는 묽어지는 것과 줄다리기</li></ul>
         </aside>
       </section>
 
@@ -325,14 +325,14 @@ footer .red{color:var(--red)}
         <p class="section-label"><span>01</span> 분자 시뮬레이션</p>
         <h2>향 분자는 '표면'에 있고 싶어 한다</h2>
         <p>위스키 향의 대표 격인 <span class="hl-b">구아이아콜(guaiacol)</span>은 물과 기름 성질을 함께 가진 친양매성(amphipathic) 분자입니다. 2017년 스웨덴 린네우스대 연구팀(비외른 칼손·란 프리드먼)은 물·에탄올·구아이아콜 혼합물을 <span class="hl-u">분자 단위로 컴퓨터 시뮬레이션</span>해, 이 분자가 어디에 머무는지 살폈습니다.</p>
-        <p>결과는 도수에 따라 갈렸습니다. 에탄올 농도가 <span class="hl-r">45 vol% 이하</span>일 때는 구아이아콜이 공기와 맞닿은 <span class="hl-b">액체 표면(액체-공기 계면)</span>에 모였고, <span class="hl-r">59 vol% 이상</span>이 되면 에탄올 분자에 둘러싸여 <span class="hl-b">액체 속(bulk)</span>으로 들어갔습니다. 45%와 59% 사이가 전환 구간입니다.</p>
+        <p>결과는 도수에 따라 갈렸습니다. 모델에서 에탄올 농도가 <span class="hl-r">45 vol% 이하</span>일 때는 구아이아콜이 공기와 맞닿은 <span class="hl-b">액체 표면(액체-공기 계면)</span>에 모였고, <span class="hl-r">59 vol% 이상</span>이 되면 에탄올 분자에 둘러싸여 <span class="hl-b">액체 속(bulk)</span>으로 들어갔습니다. 45%와 59% 사이는 모델에서 나타난 전환 구간으로, 모든 위스키에 통하는 보편적 임계점은 아닙니다. 2018년 수정본은 물과 에탄올이 이상적인 혼합에서 가장 벗어나는 도수를 '59~77%'에서 '약 59%'로 정정했습니다.</p>
         <p>그래서 캐스크 스트렝스처럼 도수가 높은 위스키(논문은 59% 이상을 예로 듭니다)에 물을 타 도수를 낮추면, 구아이아콜이 <span class="hl-u">다시 표면으로 올라올 확률</span>이 높아집니다. 표면 가까이 있는 향 분자는 증발하기 쉽고, 코와 입에 닿는 향·맛이 더 또렷해질 수 있다는 것이 연구팀의 해석입니다.</p>
       </section>
 
       <figure class="diag diag-wz" aria-label="도수에 따라 구아이아콜이 표면과 액체 속 중 어디에 머무는지 나타낸 도식">
         <div class="diag-head">
           <p class="kicker">그림 1 · 도수에 따라 달라지는 자리</p>
-          <p class="diag-title">45% 이하에선 표면으로, 59% 이상에선 속으로</p>
+          <p class="diag-title">모델 조건에서 45% 이하면 표면, 59% 이상이면 속으로</p>
         </div>
         <div class="wz-top">
           <img class="wz-art" src="assets/mascot-water-glass.webp" width="512" height="512" alt="호박빛 위스키 잔 캐릭터의 표면에서 작은 향 방울들이 반짝이며 올라오고, 위에서 물방울 캐릭터가 다이빙한다" loading="lazy" decoding="async">
@@ -347,7 +347,7 @@ footer .red{color:var(--red)}
           <span class="wz-zone z-bulk" style="left:59%; width:41%"><b>속 쪽</b><small>≥ 59%</small></span>
         </div>
         <div class="wz-ticks" aria-hidden="true"><span style="left:0%">0%</span><span style="left:45%">45%</span><span style="left:59%">59%</span><span style="left:100%">100%</span></div>
-        <figcaption>2017년 Karlsson &amp; Friedman의 분자 시뮬레이션 결과를 도식화했습니다. 59% 이상에서 45% 이하로 낮추면 구아이아콜이 표면에 있을 확률이 높아집니다. 45%에서 27%로 더 희석하면 그 확률은 더 올라가지만, 향의 농도 자체는 묽어집니다.</figcaption>
+        <figcaption>2017년 Karlsson &amp; Friedman의 분자 시뮬레이션 결과를 도식화했습니다. 45%·59%는 모델 조건에서 나타난 경향이고 보편적 임계점은 아닙니다. 59% 이상에서 45% 이하로 낮추면 구아이아콜이 표면에 있을 확률이 높아집니다. 45%에서 27%로 더 희석하면 그 확률은 더 올라가지만, 향의 농도 자체는 묽어집니다.</figcaption>
       </figure>
 
       <figure class="feature wide">
@@ -414,10 +414,11 @@ footer .red{color:var(--red)}
           <div class="scope-col said">
             <span class="scope-chip">말한 것</span>
             <ul>
-              <li>물·에탄올·구아이아콜 혼합물의 분자 컴퓨터 시뮬레이션(50나노초)</li>
-              <li>45 vol% 이하에서 구아이아콜이 액체-공기 표면에 모인다</li>
-              <li>59 vol% 이상에서는 액체 속으로 들어간다</li>
+              <li>물·에탄올·구아이아콜 혼합물의 분자 컴퓨터 시뮬레이션(50나노초, 모델 조건)</li>
+              <li>모델에서 45 vol% 이하이면 구아이아콜이 액체-공기 표면에 모인다</li>
+              <li>모델에서 59 vol% 이상이면 액체 속으로 들어간다</li>
               <li>45→27 vol%로 희석하면 표면에 있을 확률이 더 높아진다</li>
+              <li>수정본(2018): 혼합 밀도가 이상적인 혼합에서 가장 벗어나는 도수는 약 59 vol%</li>
             </ul>
           </div>
           <div class="scope-col notsaid">
@@ -427,10 +428,12 @@ footer .red{color:var(--red)}
               <li>실제 시음 점수나 개인의 기호</li>
               <li>다른 향 분자 모두가 똑같이 행동한다는 보장</li>
               <li>얼음·하이볼처럼 온도와 탄산이 함께 바뀌는 조건</li>
+              <li>45%·59%가 모든 위스키에 통하는 보편적 임계점이라는 주장</li>
+              <li>향이 몇 %나 강해지는지 — 53%는 에탄올 접촉 감소율</li>
             </ul>
           </div>
         </div>
-        <figcaption>논문은 특정 화합물(구아이아콜)과 상온의 물-에탄올 혼합물을 다룬 시뮬레이션입니다. "물을 타면 무조건 더 맛있다"까지 말하지는 않습니다.</figcaption>
+        <figcaption>논문은 특정 화합물(구아이아콜)과 상온의 물-에탄올 혼합물을 다룬 시뮬레이션입니다. 45%·59%는 모델 조건의 경향이고 "물을 타면 무조건 더 맛있다"까지 말하지는 않습니다.</figcaption>
       </figure>
 
       <figure class="feature wide">
@@ -442,11 +445,11 @@ footer .red{color:var(--red)}
         <p class="section-label"><span>03</span> 취향의 경계</p>
         <h2>그래서, 물을 타도 될까?</h2>
         <p>결론은 <span class="hl-b">취향</span>입니다. 물을 타면 향 분자의 표면 분포가 달라질 수 있다는 건 분자 시뮬레이션의 결과이고, 실제로 어떤 술이 더 맛있게 느껴지는지는 <span class="hl-u">사람마다 다릅니다</span>. 어떤 위스키는 몇 방울의 물에 향이 활짝 열리고, 어떤 위스키는 니트가 낫습니다.</p>
-        <p>실험실 조건과 실제 잔의 조건도 다릅니다. 연구는 50나노초 동안의 분자 시뮬레이션이었고, 잔 안에서는 온도·공기 흐름·잔 모양까지 작용합니다. <span class="hl-r">'물을 타면 무조건 맛있어진다'</span>는 말은 아직 근거가 부족합니다.</p>
+        <p>실험실 조건과 실제 잔의 조건도 다릅니다. 연구는 50나노초 동안의 분자 시뮬레이션이었고, 잔 안에서는 온도·공기 흐름·잔 모양까지 작용합니다. <span class="hl-r">'물을 타면 무조건 맛있어진다'</span>는 말은 아직 근거가 부족합니다. 논문에 나오는 53%도 45%에서 27%로 희석했을 때 구아이아콜의 첫 용매화 껍질 안에서 에탄올 접촉이 약 53% 줄어든다는 뜻이지, 향이 53% 강해진다는 수치가 아닙니다.</p>
         <p>그래도 한 번쯤 해 볼 만한 이유는 충분합니다. <span class="hl-b">니트로 먼저 마셔 보고 → 상온의 물을 한 방울씩 → 도수와 향이 어떻게 달라지는지 비교</span>. 이 순서면 내 취향의 경계를 스스로 찾을 수 있습니다. <span class="hl-u">정답은 잔 안에 있고, 기준은 내 혀에 있습니다</span>.</p>
       </section>
 
-      <div class="facts"><div class="fact"><span class="num">45%</span><span class="lbl">표면에 모이는 도수</span><span class="desc">45 vol% 이하 (Karlsson &amp; Friedman 2017)</span></div><div class="fact"><span class="num">59%</span><span class="lbl">액체 속으로 들어가는 도수</span><span class="desc">59 vol% 이상</span></div><div class="fact"><span class="num">53%</span><span class="lbl">에탄올 접촉 감소</span><span class="desc">45→27 vol%로 희석할 때 구아이아콜 기준</span></div></div>
+      <div class="facts"><div class="fact"><span class="num">45%</span><span class="lbl">표면 쪽 경향 (모델)</span><span class="desc">모델 조건 · 45 vol% 이하 (Karlsson &amp; Friedman 2017)</span></div><div class="fact"><span class="num">59%</span><span class="lbl">액체 속 쪽 경향 (모델)</span><span class="desc">모델 조건 · 59 vol% 이상</span></div><div class="fact"><span class="num">53%</span><span class="lbl">에탄올 접촉 감소</span><span class="desc">45→27 vol% 희석 시 첫 용매화 껍질 내 감소 · 향 강도 상승률 아님</span></div></div>
 
       <section class="closing" aria-label="오늘의 한 잔">
         <p class="kicker">TODAY'S SIP</p>
@@ -477,7 +480,7 @@ footer .red{color:var(--red)}
         <li><a href="https://www.nature.com/articles/s41598-017-06423-5" target="_blank" rel="noopener">Karlsson &amp; Friedman (2017), “Dilution of whisky – the molecular perspective”, Scientific Reports 7:6489</a></li>
         <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5561096/" target="_blank" rel="noopener">PMC5561096 — 같은 논문 전문 (PMC)</a></li>
         <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6210186/" target="_blank" rel="noopener">Author Correction (2018) — Scientific Reports, PMC6210186</a></li>
-        <li><a href="https://www.lnu.se/en/meet-linnaeus-university/current/news/2017/why-whisky-tastes-better-when-diluted-with-water/" target="_blank" rel="noopener">Lund University, “Why whisky tastes better when diluted with water” (2017-08-18)</a></li>
+        <li><a href="https://www.lnu.se/en/meet-linnaeus-university/current/news/2017/why-whisky-tastes-better-when-diluted-with-water/" target="_blank" rel="noopener">Linnaeus University, “Why whisky tastes better when diluted with water” (2017-08-18)</a></li>
       </ol>
       <p class="extra">함께 본 자료: doi:10.1038/s41598-017-06423-5 · <a href="../chill-filtration/">이 사이트의 냉각 여과 편</a></p>
     </section>
