@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술 · 위스키 인문학</title>
+<meta name="description" content="버번과 스카치는 둘 다 곡물을 증류해 오크통에서 숙성하지만, 법이 정한 곡물·오크통·증류 도수·숙성 기간이 전혀 다릅니다. 27 CFR 5.143과 스카치 규정 2009를 나란히 비교해 정리했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술 · 위스키 인문학">
+<meta property="og:description" content="옥수수 51% 이상과 새 불그을린 오크통, 그리고 보리 맥아와 재사용 통">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp">
+<meta property="og:url" content="https://supanu-a.github.io/whiriny-site/bourbon-vs-scotch/">
+<link rel="canonical" href="https://supanu-a.github.io/whiriny-site/bourbon-vs-scotch/">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+/* 생성 이미지 안내 */
+.ai-disclosure{margin:26px 2px 0; padding-top:12px; border-top:1px dashed rgba(20,18,16,.3); font-size:12px; line-height:1.7; color:var(--soft); letter-spacing:.01em}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+
+/* 그림 공용: 타임라인 (.tl) */
+.tl{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.tl-row{display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px; padding:11px 2px; border-top:1px solid var(--faint); align-items:baseline}
+.tl-row:first-child{border-top:0}
+.tl-y{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:19px; line-height:1.25; color:var(--red); letter-spacing:.01em}
+.tl-b{font-family:"Noto Serif KR",serif; font-weight:800; font-size:16px; line-height:1.35; letter-spacing:-.01em}
+.tl-b em{font-family:"Noto Sans KR",sans-serif; font-style:normal; font-weight:700; font-size:11.5px; color:var(--red); letter-spacing:.06em; margin-left:6px}
+.tl-d{margin:3px 0 0; font-size:12.5px; line-height:1.6; color:var(--soft)}
+.tl-d b{font-weight:800; color:var(--ink)}
+@media (max-width:480px){
+  .tl-row{grid-template-columns:64px minmax(0,1fr); gap:10px; padding:10px 0}
+  .tl-y{font-size:17px}
+}
+
+
+/* 그림 1 · 통 캐릭터 두 장 */
+.char-duo{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.char-card{display:flex; flex-direction:column; align-items:center; text-align:center; padding:12px 12px 12px; border:1px solid rgba(20,18,16,.32); background:var(--paper)}
+.char-card .char-art{display:block; width:108px; height:108px; margin-bottom:6px}
+.char-tag{margin:0; font:700 10.5px/1.4 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red)}
+.char-name{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:19px; line-height:1.3; margin:1px 0 8px; letter-spacing:-.01em}
+.char-dl{margin:0; display:grid; gap:5px; width:100%; text-align:left}
+.char-dl > div{display:grid; grid-template-columns:62px minmax(0,1fr); gap:6px; align-items:baseline; padding-top:5px; border-top:1px solid var(--faint)}
+.char-dl dt{font-size:10.5px; font-weight:800; letter-spacing:.06em; color:var(--soft)}
+.char-dl dd{margin:0; font-size:12.5px; line-height:1.5}
+.char-dl dd b{font-weight:800}
+@media (max-width:420px){
+  .char-card{padding:10px 8px 10px}
+  .char-card .char-art{width:86px; height:86px}
+  .char-name{font-size:16.5px}
+  .char-dl > div{grid-template-columns:54px minmax(0,1fr); gap:4px}
+  .char-dl dd{font-size:11.5px}
+  .char-dl dt{font-size:10px}
+}
+
+/* 그림 2 · 도수 눈금 (ABV %) */
+.abv-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.abv-row{display:grid; grid-template-columns:168px minmax(0,1fr); gap:14px; align-items:center; padding:9px 0; border-top:1px solid var(--faint)}
+.abv-row:first-child{border-top:0}
+.abv-info b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:15px; line-height:1.3}
+.abv-num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:23px; line-height:1.12; color:var(--red); letter-spacing:.01em}
+.abv-info small{display:block; font-size:11px; font-weight:600; color:var(--soft); line-height:1.45; margin-top:1px}
+.abv-track{position:relative; height:22px; border:1px solid rgba(20,18,16,.45); background:var(--white); border-radius:999px}
+.abv-band{position:absolute; top:3px; bottom:3px; border-radius:999px}
+.abv-band.b-bourbon{background:linear-gradient(90deg,#8d4a12,#d68a2e); box-shadow:0 0 0 1px rgba(20,18,16,.55)}
+.abv-band.b-scotch{background:repeating-linear-gradient(135deg, rgba(20,18,16,.32) 0 4px, rgba(20,18,16,.08) 4px 8px); box-shadow:inset 0 0 0 1px rgba(20,18,16,.5)}
+.abv-band.b-min{background:#e2bd78; box-shadow:inset 0 0 0 1px rgba(20,18,16,.35)}
+.abv-axis-row{display:grid; grid-template-columns:168px minmax(0,1fr); gap:14px}
+.abv-axis{position:relative; height:18px; border-top:1px solid rgba(20,18,16,.4); margin-top:-1px}
+.abv-axis span{position:absolute; top:5px; transform:translateX(-50%); font-size:10.5px; font-weight:700; color:var(--soft); line-height:1; white-space:nowrap}
+.abv-axis span:first-child{transform:none}
+.abv-axis span:last-child{transform:translateX(-100%)}
+@media (max-width:640px){
+  .abv-row{grid-template-columns:1fr; gap:6px; padding:10px 0}
+  .abv-info{display:flex; flex-wrap:wrap; align-items:baseline; gap:0 10px}
+  .abv-info b{font-size:15px}
+  .abv-num{font-size:21px}
+  .abv-info small{flex-basis:100%; margin-top:0; font-size:11.5px}
+  .abv-axis-row{grid-template-columns:1fr}
+  .abv-axis-row > span:first-child{display:none}
+  .abv-axis{margin-top:2px}
+}
+
+</style>
+</head>
+<body data-story-id="bourbon-vs-scotch">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CRAFT · 비교</p>
+          <h1>버번과 스카치는<br>완전히 다른 술</h1>
+          <p class="deck">옥수수와 보리, 새 오크통이 바꾸는 맛의 결</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 5분</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cover-bourbon-vs-scotch.webp" width="864" height="1152" alt="나무 탁자 위에 호박빛 버번과 황금빛 스카치가 담긴 잔 두 개가 나란히 놓여 있고, 뒤로 까맣게 그을린 새 오크통과 붉은 자국이 남은 오래된 오크통이 보인다" loading="eager" decoding="async">
+          <figcaption>왼쪽은 새 불그을린 오크통, 오른쪽은 재사용 오크통. 두 술의 차이는 여기서부터 갈린다.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">버번과 스카치는 둘 다 곡물을 증류해 오크통에서 익힌 술입니다. 그런데 법을 펴 보면 <span class="hl-b">곡물·통·도수 거의 모든 항목이 다릅니다</span>. 이 차이는 <span class="hl-u">'옥수수 51% 이상, 새 불그을린 오크통'이라는 버번의 두 규칙</span>에서 시작합니다.</p>
+        <aside class="keybox">
+          <h2>이 글에서 읽을 것</h2>
+          <ul><li>버번: 옥수수 51% 이상 · 증류 160 proof(80% ABV) 이하 · 새 불그을린 오크통에 125 proof(62.5% ABV) 이하로 입창</li><li>스카치: 보리 맥아 필수(다른 통곡물 첨가 가능) · 오크통 700리터 이하·재사용 가능 · 3년 이상 숙성 · 40% 이상 병입</li><li>'Straight bourbon'은 2년 이상 숙성. 버번 자체의 숙성 하한은 없고, 4년 미만이면 나이 표기 의무</li></ul>
+        </aside>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 곡물과 통</p>
+        <h2>옥수수 51%와 '새 불그을린 오크통'</h2>
+        <p>미국 연방규정 <strong>27 CFR 5.143</strong>은 버번을 <span class="hl-r">발효 매시의 옥수수 51% 이상</span>으로 빚어 <span class="hl-b">160 proof(80% ABV) 이하</span>로 증류하고, <span class="hl-b">새 불그을린 오크통(charred new oak)</span>에 <span class="hl-r">125 proof(62.5% ABV) 이하</span>로 담아야 하는 술로 정의합니다. 통을 새것만 쓰고 한 번 쓰면 끝이라는 점이 스카치와 가장 큰 차이입니다.</p>
+        <p>곁들이는 곡물은 자유입니다. 호밀이나 밀, 보리를 섞어도 되지만 옥수수는 51% 이상 들어가야 합니다. '버번'이라는 이름은 <span class="hl-u">미국에서 증류하고 숙성한 술에만</span> 쓸 수 있고(27 CFR 5.143(b)), 조문 어디에도 '켄터키에서만 만든다'는 요건은 없습니다.</p>
+        <p>스카치는 스코틀랜드에서 <span class="hl-b">물과 보리 맥아</span>로 빚습니다. 다른 곡물은 통곡물 형태로만 더할 수 있고, 당화는 증류소 안의 효소로, 발효는 이스트로만 해야 합니다(스카치 규정 2009 제3조). 증류 도수는 <span class="hl-r">94.8% ABV 미만</span>입니다.</p>
+      </section>
+
+      <figure class="diag diag-char" aria-label="버번과 스카치의 오크통 차이를 캐릭터로 나타낸 도식">
+        <div class="diag-head">
+          <p class="kicker">그림 1 · 통 캐릭터로 보는 차이</p>
+          <p class="diag-title">새 통만 쓰는 버번, 중고 통도 쓰는 스카치</p>
+        </div>
+        <div class="char-duo">
+          <div class="char-card">
+            <img class="char-art" src="assets/mascot-new-char.webp" width="512" height="512" alt="까맣게 그을린 새 오크통 캐릭터가 웃으며 옥수수 한 개를 안고 있다" loading="lazy" decoding="async">
+            <p class="char-tag">버번 · BOURBON</p>
+            <b class="char-name">새 불그을린 오크통</b>
+            <dl class="char-dl">
+              <div><dt>곡물</dt><dd><b>옥수수 51% 이상</b></dd></div>
+              <div><dt>통</dt><dd>새 통만 · 한 번 쓰고 끝</dd></div>
+              <div><dt>통입 도수</dt><dd>125 proof(62.5% ABV) 이하</dd></div>
+            </dl>
+          </div>
+          <div class="char-card">
+            <img class="char-art" src="assets/mascot-reused-cask.webp" width="512" height="512" alt="빨간 격자 목도리를 두른 재사용 오크통 캐릭터가 보리 이삭을 들고 웃고 있다" loading="lazy" decoding="async">
+            <p class="char-tag">스카치 · SCOTCH</p>
+            <b class="char-name">재사용 오크통</b>
+            <dl class="char-dl">
+              <div><dt>곡물</dt><dd><b>보리 맥아 필수</b></dd></div>
+              <div><dt>통</dt><dd>오크통 700L 이하 · 재사용 가능</dd></div>
+              <div><dt>숙성</dt><dd>스코틀랜드에서 <b>3년 이상</b></dd></div>
+            </dl>
+          </div>
+        </div>
+        <figcaption>버번은 새 불그을린 오크통에서만 숙성합니다. 스카치는 오크통이면 재사용할 수 있어, 다른 술을 익혔던 통을 넘겨받아 쓰는 경우가 많습니다(스카치 규정 2009 제3조).</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="assets/bourbon-vs-scotch-mash.webp" width="864" height="1152" alt="버번 증류소의 열린 매시 통 안에 노란 옥수수 매시가 김이 오르며 담겨 있고, 양 끝에 나무 삽이 걸려 있으며 뒤로 구리 컬럼 증류기가 보인다" loading="lazy" decoding="async">
+        <figcaption>옥수수 매시. 버번은 옥수수가 51% 이상 들어가야 한다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 숙성과 도수</p>
+        <h2>버번에는 숙성 하한이 없고, 스카치에는 있다</h2>
+        <p>버번이라는 이름 자체에는 <span class="hl-u">최소 숙성 기간이 없습니다</span>. 다만 라벨에 <span class="hl-b">'Straight bourbon'</span>을 쓰려면 새 불그을린 오크통에서 <span class="hl-r">2년 이상</span> 숙성해야 합니다(27 CFR 5.143(c) 표 1). 'Straight'가 붙으면 첨가물도 금지됩니다.</p>
+        <p>또 하나 헷갈리는 숫자는 4년입니다. <span class="hl-b">숙성 4년 미만이거나 4년 미만 원액이 섞인 위스키</span>는 나이를 반드시 적어야 합니다(27 CFR 5.74(b)). 혼합이면 가장 어린 위스키의 나이를 적습니다. '2년'과 '4년'은 서로 다른 조항에서 나오는 숫자입니다.</p>
+        <p>스카치는 이름 자체가 <span class="hl-r">3년 이상 숙성</span>을 요구합니다(제3조 1항 e). 통 크기도 <span class="hl-b">700리터 이하 오크통</span>으로 제한하고, 스코틀랜드 안에서만 숙성해야 합니다. 도수는 증류할 때 94.8% 미만, 병입할 때 40% 이상입니다.</p>
+        <p>첨가물도 다릅니다. 버번은 <span class="hl-u">착색·가향·블렌딩 물질을 넣을 수 없고</span>(27 CFR 5.143(c) 표 1), 스카치는 물과 <span class="hl-b">플레인 캐러멜 색소</span>만 허용합니다(제3조 1항 h).</p>
+      </section>
+
+      <section class="compare" aria-label="버번과 스카치 비교">
+        <p class="kicker">한눈에 비교</p>
+        <h2>버번 vs 스카치, 다섯 가지 기준</h2>
+        <div class="cmp-grid">
+          <div class="cmp-head"><div>항목</div><div>버번 (미국)</div><div>스카치 (스코틀랜드)</div></div>
+          <div class="cmp-row"><div class="k">곡물</div><div class="v" data-label="버번"><strong>옥수수 51% 이상</strong><br>호밀·밀·보리 등은 자유</div><div class="v" data-label="스카치"><strong>보리 맥아 필수</strong><br>다른 곡물은 통곡물로만</div></div>
+          <div class="cmp-row"><div class="k">증류 도수</div><div class="v" data-label="버번"><strong>160 proof 이하</strong><br>80% ABV</div><div class="v" data-label="스카치"><strong>94.8% ABV 미만</strong></div></div>
+          <div class="cmp-row"><div class="k">오크통</div><div class="v" data-label="버번"><strong>새 불그을린 오크통</strong><br>125 proof(62.5% ABV) 이하로 입창</div><div class="v" data-label="스카치"><strong>오크통 700리터 이하</strong><br>재사용 가능</div></div>
+          <div class="cmp-row"><div class="k">숙성 기간</div><div class="v" data-label="버번">버번 자체는 하한 없음<br>Straight는 <strong>2년 이상</strong> · 4년 미만은 나이 표기</div><div class="v" data-label="스카치"><strong>3년 이상</strong><br>스코틀랜드 안에서만</div></div>
+          <div class="cmp-row"><div class="k">첨가물·병입</div><div class="v" data-label="버번">착색·가향 불가<br>병입 40% ABV 이상</div><div class="v" data-label="스카치">물·플레인 캐러멜만<br>병입 40% ABV 이상</div></div>
+        </div>
+        <p class="note">※ 버번·스카치 모두 병입 도수는 최소 40% ABV다. 버번의 'Straight' 표기는 선택이며, 숙성 4년 미만이면 나이와 종류별 비율을 적어야 한다(27 CFR 5.74(b), 'bottled in bond' 표시는 예외).</p>
+      </section>
+
+      <figure class="diag diag-proof" aria-label="버번과 스카치의 법정 도수를 ABV 눈금으로 비교한 게이지">
+        <div class="diag-head">
+          <p class="kicker">그림 2 · 도수 게이지 (ABV %)</p>
+          <p class="diag-title">proof를 ABV로 바꾸면 법이 한눈에 보인다</p>
+        </div>
+        <div class="abv-list">
+          <div class="abv-row">
+            <div class="abv-info"><b>스카치 증류 상한</b><span class="abv-num">94.8% ABV</span><small>이 도수 미만으로 증류</small></div>
+            <div class="abv-track"><span class="abv-band b-scotch" style="left:0; width:94.8%"></span></div>
+          </div>
+          <div class="abv-row">
+            <div class="abv-info"><b>버번 증류 상한</b><span class="abv-num">80% ABV</span><small>160 proof 이하</small></div>
+            <div class="abv-track"><span class="abv-band b-bourbon" style="left:0; width:80%"></span></div>
+          </div>
+          <div class="abv-row">
+            <div class="abv-info"><b>버번 통입 상한</b><span class="abv-num">62.5% ABV</span><small>125 proof 이하 · 새 불그을린 통</small></div>
+            <div class="abv-track"><span class="abv-band b-bourbon" style="left:0; width:62.5%"></span></div>
+          </div>
+          <div class="abv-row">
+            <div class="abv-info"><b>공통 병입 하한</b><span class="abv-num">40% ABV</span><small>80 proof 이상 (버번·스카치)</small></div>
+            <div class="abv-track"><span class="abv-band b-min" style="left:40%; width:60%"></span></div>
+          </div>
+        </div>
+        <div class="abv-axis-row"><span></span><div class="abv-axis"><span style="left:0%">0%</span><span style="left:25%">25%</span><span style="left:50%">50%</span><span style="left:75%">75%</span><span style="left:100%">100%</span></div></div>
+        <figcaption>미국식 proof는 ABV(알코올 도수)의 2배입니다. 160 proof = 80% ABV, 125 proof = 62.5% ABV, 80 proof = 40% ABV. 막대는 각 기준의 범위(이하·미만·이상)를 나타냅니다.</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="assets/bourbon-vs-scotch-dunnage.webp" width="864" height="1152" alt="스코틀랜드 석조 숙성고의 나무 레일 위에 오래된 재사용 오크통들이 길게 늘어서 있고, 높은 창에서 빛줄기가 들어온다" loading="lazy" decoding="async">
+        <figcaption>스코틀랜드 숙성고의 오래된 오크통들. 스카치는 오크통을 재사용할 수 있다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 한 잔의 맛</p>
+        <h2>새 통과 중고 통은 맛을 어떻게 바꿀까</h2>
+        <p>통이 새것이냐 아니냐는 맛에 바로 드러납니다. 새 불그을린 오크통은 흔히 <span class="hl-b">바닐라·캐러멜·구운 나무 향</span>을 진하게 얹어 주는 것으로 설명되고, 그래서 버번은 <span class="hl-u">옥수수의 단맛과 새 통의 구수함</span>이 특징으로 꼽힙니다.</p>
+        <p>스카치는 재사용 통이 주는 <span class="hl-b">전에 담았던 술의 흔적</span>이 층을 더합니다. 셰리 와인을 담았던 통은 말린 과일·향신료, 버번을 담았던 통은 바닐라·코코넛 같은 결을 보탭니다. 스카치 증류소가 미국 버번 통을 넘겨받아 쓰는 것도 그래서입니다.</p>
+        <p>다음에 바에서 두 잔을 나란히 놓고 마시면, <span class="hl-u">'통을 새로 썼나, 다시 썼나'</span>를 떠올려 보세요. 같은 곡물주인데 왜 이렇게 다른지, 법 한 줄이 실마리를 줍니다.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">51%</span><span class="lbl">옥수수 최소 비율</span><span class="desc">버번 발효 매시 (27 CFR 5.143)</span></div><div class="fact"><span class="num">62.5%</span><span class="lbl">버번 통입 도수 상한</span><span class="desc">125 proof · 새 불그을린 오크통</span></div><div class="fact"><span class="num">3년</span><span class="lbl">스카치 최소 숙성</span><span class="desc">스카치 규정 2009 제3조</span></div></div>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>새 통과 중고 통,<br>둘 다 옳다.</h2>
+        <p>버번과 스카치는 우열의 문제가 아니라, 서로 다른 법과 전통이 만든 두 갈래입니다. <span class="hl-b">옥수수 51%와 새 불그을린 통</span>을 기억하면 버번을, <span class="hl-u">보리 맥아·3년·재사용 통</span>을 기억하면 스카치를 읽을 수 있습니다.</p>
+        <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+    </article>
+
+    <section class="terms" aria-label="핵심 용어 3개">
+      <div class="terms-head">
+        <p class="kicker">핵심 용어 3개</p>
+        <h2>이 글의 열쇠말</h2>
+      </div>
+      <div class="gloss">
+        <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>새 불그을린 오크통<i>Charred new oak container</i></b><p>속을 불로 그을려 검게 만든 새 오크통. 버번은 여기서만 숙성하며 한 번 쓰고 다시 쓰지 않는다(27 CFR 5.143).</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>Straight Bourbon<i>Straight bourbon whisky</i></b><p>옥수수 51% 이상 매시를 새 불그을린 오크통에 2년 이상 숙성한 버번. 첨가물 금지, 4년 미만이면 나이 표기 의무(27 CFR 5.74).</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>proof<i>Proof</i></b><p>미국식 도수 단위로 ABV의 2배. 160 proof = 80% ABV, 125 proof = 62.5% ABV, 80 proof = 40% ABV.</p></div>
+      </div>
+    </section>
+
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
+      </div>
+      <ol>
+        <li><a href="https://www.law.cornell.edu/cfr/text/27/5.143" target="_blank" rel="noopener">27 CFR § 5.143 — Whisky (Cornell LII)</a></li>
+        <li><a href="https://www.law.cornell.edu/cfr/text/27/5.74" target="_blank" rel="noopener">27 CFR § 5.74 — Statements of age, storage, and percentage</a></li>
+        <li><a href="https://www.ttb.gov/regulated-commodities/beverage-alcohol/distilled-spirits/distilled-spirits-faqs" target="_blank" rel="noopener">TTB, “Distilled Spirits FAQs — Age statements on whisky labels”</a></li>
+        <li><a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/3" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, reg. 3 — Definition of “Scotch Whisky”</a></li>
+        <li><a href="https://www.scotch-whisky.org.uk/media/2387/guidance-for-bottlers-and-producers_2025.pdf" target="_blank" rel="noopener">Scotch Whisky Association, “Guidance for Bottlers and Producers” (2025 PDF)</a></li>
+        <li><a href="https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf" target="_blank" rel="noopener">DEFRA, “Technical File for Scotch Whisky” (2019 PDF)</a></li>
+      </ol>
+      <p class="extra">함께 본 자료: <a href="https://www.ecfr.gov/current/title-27/section-5.143" target="_blank" rel="noopener">eCFR, 27 CFR § 5.143</a> · <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/pdf/CFR-2025-title27-vol1-sec5-74.pdf" target="_blank" rel="noopener">GovInfo, 27 CFR § 5.74 (CFR 2025 PDF)</a> · <a href="https://www.ttb.gov/system/files/images/pdfs/spirits_bam/chapter4.pdf" target="_blank" rel="noopener">TTB, Distilled Spirits BAM — Chapter 4</a></p>
+    </section>
+
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 궁금하다면</h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../sherry-vs-bourbon/" data-story-id="sherry-vs-bourbon" data-topic="셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까">셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까<small>오크통 하나가 바꾸는 향·맛·색</small></a>
+        <a class="topic" href="../three-year-rule/" data-story-id="three-year-rule" data-topic="스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림">스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림<small>1915년 전시법에서 스카치 규정 2009까지</small></a>
+        <a class="topic" href="../nas-vs-age/" data-story-id="nas-vs-age" data-topic="숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법">숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법<small>라벨의 '12년'은 가장 어린 술의 나이</small></a>
+      </div>
+    </section>
+  </main>
+
+  <p class="ai-disclosure">본문의 사진과 일러스트는 이해와 분위기를 돕기 위해 AI로 생성한 이미지입니다.</p>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'bourbon-vs-scotch';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+
+</body>
+</html>

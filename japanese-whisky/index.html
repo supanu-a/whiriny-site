@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>재패니즈 위스키 — 정말 일본에서 만든 술일까? · 위스키 인문학</title>
+<meta name="description" content="재패니즈 위스키는 법률이 아니라 일본양주주조조합(JSLMA)의 자율 표시 기준이 만든 이름입니다. 맥아 필수·일본 내 채수·3년 이상 숙성·40% 이상 병입 등 6가지 조건과 2024년 4월 완전 시행의 의미를 정리했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="재패니즈 위스키 — 정말 일본에서 만든 술일까? · 위스키 인문학">
+<meta property="og:description" content="법이 아니라 협회 자율 기준이 만든 반전 — 2024년 4월 완전 시행">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/japanese-whisky/assets/cover-japanese-whisky.webp">
+<meta property="og:url" content="https://supanu-a.github.io/whiriny-site/japanese-whisky/">
+<link rel="canonical" href="https://supanu-a.github.io/whiriny-site/japanese-whisky/">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+/* 생성 이미지 안내 */
+.ai-disclosure{margin:26px 2px 0; padding-top:12px; border-top:1px dashed rgba(20,18,16,.3); font-size:12px; line-height:1.7; color:var(--soft); letter-spacing:.01em}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+
+/* 그림 공용: 타임라인 (.tl) */
+.tl{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.tl-row{display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px; padding:11px 2px; border-top:1px solid var(--faint); align-items:baseline}
+.tl-row:first-child{border-top:0}
+.tl-y{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:19px; line-height:1.25; color:var(--red); letter-spacing:.01em}
+.tl-b{font-family:"Noto Serif KR",serif; font-weight:800; font-size:16px; line-height:1.35; letter-spacing:-.01em}
+.tl-b em{font-family:"Noto Sans KR",sans-serif; font-style:normal; font-weight:700; font-size:11.5px; color:var(--red); letter-spacing:.06em; margin-left:6px}
+.tl-d{margin:3px 0 0; font-size:12.5px; line-height:1.6; color:var(--soft)}
+.tl-d b{font-weight:800; color:var(--ink)}
+@media (max-width:480px){
+  .tl-row{grid-template-columns:64px minmax(0,1fr); gap:10px; padding:10px 0}
+  .tl-y{font-size:17px}
+}
+
+
+/* 그림 1 · Japanese Whisky의 조건 */
+.jp-mascots{display:flex; justify-content:center; gap:10px; margin:0 0 12px}
+.jp-m{display:flex; flex-direction:column; align-items:center; width:50%; max-width:190px; padding:8px 6px 9px; background:var(--paper); border:1px solid rgba(20,18,16,.32); text-align:center}
+.jp-m img{display:block; width:112px; height:112px}
+.jp-m span{font-size:12px; font-weight:800; line-height:1.4; margin-top:2px}
+.jp-cond{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+.jp-c{display:grid; grid-template-columns:30px minmax(0,1fr); gap:8px; align-items:start; padding:9px 10px; border:1px solid rgba(20,18,16,.32); background:var(--white)}
+.jp-c .n{display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:50%; background:var(--ink); color:var(--paper); font-family:"Noto Sans KR",sans-serif; font-weight:700; font-size:12.5px; line-height:1}
+.jp-c b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:15px; line-height:1.3}
+.jp-c p{margin:2px 0 0; font-size:12px; line-height:1.55; color:var(--soft)}
+@media (max-width:480px){
+  .jp-cond{grid-template-columns:1fr}
+  .jp-mascots{gap:8px}
+  .jp-m img{width:96px; height:96px}
+  .jp-m span{font-size:11.5px}
+}
+
+</style>
+</head>
+<body data-story-id="japanese-whisky">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CULTURE · 지역</p>
+          <h1>정말 일본에서<br>만든 술일까?</h1>
+          <p class="deck">재패니즈 위스키 — 법이 아니라 협회 자율 기준이 만든 반전</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 5분</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cover-japanese-whisky.webp" width="864" height="1152" alt="쇼지 문이 은은하게 비치는 어두운 호두나무 카운터 위에 라벨이 비어 있는 일본식 위스키 병과 잔이 놓여 있고, 뒤로 동백 가지를 꽂은 작은 도자기 화병이 보인다" loading="eager" decoding="async">
+          <figcaption>'Japanese Whisky'라는 이름은 일본에서 만든 술에만 쓸 수 있다. 단, 그 근거는 법률이 아니라 업계의 약속이다.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">병 라벨에 'Japanese Whisky'라고 또렷하게 적혀 있다면, 정말 일본에서 처음부터 끝까지 만든 술일까요? 결론부터 말하면 <span class="hl-b">이 이름을 지키는 기준은 법률이 아니라 업계 단체의 자율 기준</span>입니다. 2021년에 만들어져 <span class="hl-r">2024년 4월부터 완전히 시행</span>된 이 규칙은, 업계가 스스로 정한 <span class="hl-u">'이름을 쓸 수 있는 조건'</span>입니다.</p>
+        <aside class="keybox">
+          <h2>이 글에서 읽을 것</h2>
+          <ul><li>기준을 만든 곳은 일본양주주조조합(JSLMA). 법률이 아닌 자율 표시 기준이다</li><li>맥아 필수 · 일본 내 채수 · 일본에서 당화·발효·증류·병입 · 3년 이상 숙성 · 40% 이상 병입</li><li>기준을 못 채워도 판매는 가능 — 다만 'Japanese whisky'라는 이름은 쓸 수 없다</li></ul>
+        </aside>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 법이 아닌 약속</p>
+        <h2>'Japanese Whisky'는 법률이 아니라 약속이다</h2>
+        <p>2021년 2월 12일, 일본양주주조조합(Japan Spirits &amp; Liqueurs Makers Association, JSLMA)은 <span class="hl-b">'Japanese Whisky 표시 기준'</span>을 제정했습니다. 시행일은 2021년 4월 1일, 기존 제품을 위한 경과 조치가 <span class="hl-r">2024년 3월 31일</span>에 끝나면서 <span class="hl-u">2024년 4월 1일부터 완전히 시행</span>됩니다.</p>
+        <p>이 기준은 <span class="hl-b">법률이 아닙니다</span>. 주류세법이 아니라 업계 단체가 스스로 정한 자율 기준이지요. 그래서 기준을 지키지 않는 제품이 <span class="hl-u">당장 불법이 되는 것은 아닙니다</span>. 다만 그 제품에는 'Japanese whisky'라는 이름을 쓸 수 없습니다.</p>
+        <p>기준은 이름만 막지 않습니다. 'Nihon whisky'나 'Japanese style'처럼 비슷한 표현도 금지되고(제6조 1항), 기준을 충족하지 않는 제품에는 일본 인명·지명·산천·국기·연호 같은 표시도 <span class="hl-b">기준 미달임을 밝히지 않는 한</span> 쓸 수 없습니다(제6조 2항).</p>
+      </section>
+
+      <figure class="diag diag-jp" aria-label="Japanese Whisky가 되기 위한 6가지 조건을 캐릭터와 함께 정리한 도식">
+        <div class="diag-head">
+          <p class="kicker">그림 1 · 이름을 얻는 6가지 조건</p>
+          <p class="diag-title">이름을 얻으려면, 처음부터 끝까지 일본에서</p>
+        </div>
+        <div class="jp-mascots">
+          <div class="jp-m"><img src="assets/mascot-jp-bottle.webp" width="512" height="512" alt="남색 핫피를 입고 머리띠를 한 일본 위스키 병 캐릭터가 작은 잔을 들고 웃고 있다" loading="lazy" decoding="async"><span>Japanese whisky</span></div>
+          <div class="jp-m"><img src="assets/mascot-jp-cask.webp" width="512" height="512" alt="머리에 흰 수건을 얹은 작은 오크통 캐릭터가 손을 흔들고 있다" loading="lazy" decoding="async"><span>3년 이상 숙성</span></div>
+        </div>
+        <div class="jp-cond">
+          <div class="jp-c"><span class="n" aria-hidden="true">1</span><div><b>원료</b><p>맥아 필수, 다른 곡물 가능. 물은 일본에서 채수</p></div></div>
+          <div class="jp-c"><span class="n" aria-hidden="true">2</span><div><b>생산</b><p>당화·발효·증류를 모두 일본 증류소에서</p></div></div>
+          <div class="jp-c"><span class="n" aria-hidden="true">3</span><div><b>증류</b><p>증류 시 알코올 도수 95% 미만</p></div></div>
+          <div class="jp-c"><span class="n" aria-hidden="true">4</span><div><b>숙성</b><p>700리터 이하 목통, 일본에서 3년 이상</p></div></div>
+          <div class="jp-c"><span class="n" aria-hidden="true">5</span><div><b>병입</b><p>일본에서 병입, 알코올 도수 40% 이상</p></div></div>
+          <div class="jp-c"><span class="n" aria-hidden="true">6</span><div><b>착색</b><p>플레인 캐러멜 색소만 허용</p></div></div>
+        </div>
+        <figcaption>JSLMA 'Standards for Labeling Japanese Whisky' 제5조(2021년 2월 12일 제정, 2024년 4월 1일 완전 시행). 이 조건을 모두 충족한 위스키만 'Japanese whisky'를 표시할 수 있습니다.</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="assets/japanese-whisky-stills.webp" width="864" height="1152" alt="높은 천장의 일본 위스키 증류소 홀에 구리 팟 스틸들이 늘어서 있고, 큰 창밖으로 안개 낀 산과 숲이 보인다" loading="lazy" decoding="async">
+        <figcaption>일본의 어느 증류소. 당화·발효·증류가 모두 일본 안에서 이뤄져야 'Japanese whisky'다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 역사와 배경</p>
+        <h2>왜 2021년에 기준이 필요했을까</h2>
+        <p>일본 위스키의 역사는 100년이 조금 넘습니다. 1923년 야마자키 증류소가 착공해 1924년 문을 열었고, 1934년에는 다케쓰루 마사타카가 홋카이도 요이치에 증류소를 세웠습니다. 두 곳이 <span class="hl-b">일본 위스키의 출발점</span>입니다.</p>
+        <p>그런데 2010년대 들어 <span class="hl-u">수입 위스키를 섞거나 그대로 병입한 제품</span>까지 'Japanese whisky'라는 이름으로 팔리는 일이 생겼습니다. JSLMA 회장은 2021년 성명에서 외국산 위스키만 쓴 브랜드가 'Japanese whisky'로 팔리거나 위스키 요건을 갖추지 못한 술이 '위스키'로 팔리는 사례가 소비자에게 혼란을 준다고 짚었습니다. 기준이 만들어진 배경입니다.</p>
+        <p>JSLMA는 기준을 충족한 제품에 붙이는 <span class="hl-r">로고 마크</span>도 만들었습니다. 통 뚜껑 가운데 'JW'를 넣고 둘레에 'JAPANESE WHISKY'와 'JSLMA'를 두른 디자인입니다. 이름과 로고, 두 가지로 보증하는 셈입니다.</p>
+      </section>
+
+      <section class="compare" aria-label="스카치와 재패니즈 위스키 비교">
+        <p class="kicker">한눈에 비교</p>
+        <h2>스카치 vs 재패니즈 — 닮은 조건, 다른 힘</h2>
+        <div class="cmp-grid">
+          <div class="cmp-head"><div>항목</div><div>스카치 (스코틀랜드)</div><div>재패니즈 위스키 (일본)</div></div>
+          <div class="cmp-row"><div class="k">근거</div><div class="v" data-label="스카치"><strong>영국 법률</strong><br>Scotch Whisky Regulations 2009</div><div class="v" data-label="재패니즈"><strong>업계 자율 기준</strong><br>JSLMA 표시 기준</div></div>
+          <div class="cmp-row"><div class="k">곡물</div><div class="v" data-label="스카치"><strong>보리 맥아 필수</strong><br>다른 곡물은 통곡물로만</div><div class="v" data-label="재패니즈"><strong>맥아 필수</strong><br>다른 곡물 가능 · 물은 일본에서 채수</div></div>
+          <div class="cmp-row"><div class="k">증류 도수</div><div class="v" data-label="스카치">94.8% ABV 미만</div><div class="v" data-label="재패니즈">95% ABV 미만</div></div>
+          <div class="cmp-row"><div class="k">통·숙성</div><div class="v" data-label="스카치"><strong>오크통 700L 이하</strong><br>스코틀랜드에서 3년 이상</div><div class="v" data-label="재패니즈"><strong>목통 700L 이하</strong><br>일본에서 3년 이상</div></div>
+          <div class="cmp-row"><div class="k">병입</div><div class="v" data-label="스카치">최소 40% ABV</div><div class="v" data-label="재패니즈">일본에서 병입<br>최소 40% ABV</div></div>
+          <div class="cmp-row"><div class="k">착색</div><div class="v" data-label="스카치">물과 플레인 캐러멜만</div><div class="v" data-label="재패니즈">플레인 캐러멜만</div></div>
+        </div>
+        <p class="note">※ 조건은 비슷하지만 강제성의 출처가 다르다. 스카치는 영국 법률(SCR 2009)이 정한 정의이고, 재패니즈 위스키는 JSLMA라는 업계 단체가 만든 자율 기준이다.</p>
+      </section>
+
+      <figure class="diag diag-timeline" aria-label="일본 위스키와 Japanese Whisky 표시 기준의 연표">
+        <div class="diag-head">
+          <p class="kicker">그림 2 · 연표</p>
+          <p class="diag-title">100년의 역사, 그리고 2024년의 기준</p>
+        </div>
+        <div class="tl">
+          <div class="tl-row"><div class="tl-y">1923–24</div><div><div class="tl-b">야마자키 증류소</div><p class="tl-d">일본 최초의 몰트 위스키 증류소가 1923년에 착공해 1924년 문을 열었다.</p></div></div>
+          <div class="tl-row"><div class="tl-y">1934</div><div><div class="tl-b">니카 요이치 증류소</div><p class="tl-d">다케쓰루 마사타카가 홋카이도 요이치에 세운 증류소. 니카 위스키의 출발점.</p></div></div>
+          <div class="tl-row"><div class="tl-y">2021.2.12</div><div><div class="tl-b">JSLMA 표시 기준 제정</div><p class="tl-d">'Japanese Whisky'를 쓸 수 있는 조건을 업계 단체가 스스로 정했다.</p></div></div>
+          <div class="tl-row"><div class="tl-y">2021.4.1</div><div><div class="tl-b">시행</div><p class="tl-d">기준 시행. 기존 제품에는 2024년 3월 31일까지 경과 조치.</p></div></div>
+          <div class="tl-row"><div class="tl-y">2024.4.1</div><div><div class="tl-b">완전 시행<em>FULL</em></div><p class="tl-d">경과 조치 종료. 이후에는 조건을 충족한 제품만 'Japanese whisky'를 표시한다.</p></div></div>
+        </div>
+        <figcaption>JSLMA 기준 제정(2021.2.12)과 경과 조치 종료(2024.3.31)는 같은 규정 문서의 부칙에 적힌 날짜입니다. 야마자키·요이치 연도는 니카 위스키 창업자 기록을 따랐습니다.</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="assets/japanese-whisky-warehouse.webp" width="864" height="1152" alt="일본의 나무 숙성 창고 안 오크통들이 나무 선반에 쌓여 있고, 활짝 열린 큰 나무문 밖으로 안개 낀 산골짜기가 보인다" loading="lazy" decoding="async">
+        <figcaption>일본의 숙성 창고. 3년 이상, 일본 안에서 숙성해야 한다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 라벨 읽기</p>
+        <h2>라벨에서 만나는 세 가지 말</h2>
+        <p>라벨에 <span class="hl-b">'Japanese Whisky'</span>가 또렷하게 붙어 있다면 JSLMA 기준을 충족한 제품일 가능성이 큽니다. 반대로 'Japanese Style'이나 'Japanese Finish'처럼 <span class="hl-u">살짝 비켜 간 표현</span>은 기준을 충족하지 않았을 수 있으니, 원산지 표기를 함께 확인해 보세요.</p>
+        <p>기준 밖의 술이 나쁜 것은 아닙니다. 스코틀랜드나 미국에서 들여온 원액을 블렌딩한 <span class="hl-b">월드 위스키(world whisky)</span>도 얼마든지 좋은 술이 될 수 있습니다. <span class="hl-u">라벨이 무엇을 약속하는지 읽는 눈</span>이 중요한 이유입니다.</p>
+        <p>술자리에서 꺼낼 한마디는 이겁니다. "재패니즈 위스키는 법으로 정한 이름이 아니야. 2021년에 업계가 만든 기준이고, 2024년 4월부터 완전히 시행됐지." <span class="hl-r">법이 아니라 약속</span>이라는 점이 이 이야기의 핵심입니다.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">2021.2.12</span><span class="lbl">JSLMA 기준 제정</span><span class="desc">Standards for Labeling Japanese Whisky</span></div><div class="fact"><span class="num">2024.4.1</span><span class="lbl">완전 시행</span><span class="desc">경과 조치 종료 (2024.3.31)</span></div><div class="fact"><span class="num">3년</span><span class="lbl">일본 내 숙성 최소 기간</span><span class="desc">700리터 이하 목통 · 일본에서만</span></div></div>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>법이 아니라,<br>업계의 약속.</h2>
+        <p>'Japanese whisky'라는 이름은 100년 가까운 역사 끝에 업계가 스스로 만든 약속 위에 서 있습니다. <span class="hl-b">맥아 필수, 일본에서 당화·발효·증류·숙성·병입, 3년 이상, 40% 이상</span>. 이 조건이 라벨의 이름을 지탱한다는 점을 기억하면, 한 병을 고르는 눈이 조금 달라집니다.</p>
+        <p>더 궁금한 각도가 있다면 아래 「다음에 읽을 이야기」에서 이어 보세요.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+    </article>
+
+    <section class="terms" aria-label="핵심 용어 3개">
+      <div class="terms-head">
+        <p class="kicker">핵심 용어 3개</p>
+        <h2>이 글의 열쇠말</h2>
+      </div>
+      <div class="gloss">
+        <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>JSLMA<i>Japan Spirits &amp; Liqueurs Makers Association</i></b><p>일본양주주조조합. 2021년 'Japanese Whisky 표시 기준'을 만들고 2024년 4월부터 완전히 시행한 업계 단체.</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>Japanese Whisky 표시 기준<i>Standards for Labeling Japanese Whisky</i></b><p>법률이 아닌 자율 기준. 맥아 필수·일본 내 채수·일본 내 당화·발효·증류·병입·3년 이상 숙성·40% 이상 등 6가지 조건을 정한다.</p></div><div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>플레인 캐러멜<i>Plain caramel colouring (E150a)</i></b><p>색을 맞추는 데 쓰는 캐러멜 색소. 스카치와 Japanese Whisky 모두 이 색소만 허용한다.</p></div>
+      </div>
+    </section>
+
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
+      </div>
+      <ol>
+        <li><a href="https://www.yoshu.or.jp/en/files/libs/1491/202303291555304944.pdf" target="_blank" rel="noopener">JSLMA, “Standards for Labeling Japanese Whisky” (2021-02-12, PDF)</a></li>
+        <li><a href="https://www.yoshu.or.jp/en/pages/150/" target="_blank" rel="noopener">JSLMA, “Japanese Whisky” — 로고 마크와 표시 기준 안내</a></li>
+        <li><a href="https://www.nikka.com/eng/img/topics/pdf/MessagefromJapanSpirits_LiqueursMakersAssociation.pdf" target="_blank" rel="noopener">JSLMA 회장 성명 (2021-02, PDF)</a></li>
+        <li><a href="https://house.suntory.com/japanese-whisky-definition" target="_blank" rel="noopener">House of Suntory, “Japanese Whisky Definition”</a></li>
+        <li><a href="https://www.suntoryglobalspirits.com/news/house-suntory-welcomes-implementation-japanese-whisky-labelling-standards-japan-spirits" target="_blank" rel="noopener">Suntory Global Spirits, “The House of Suntory welcomes the implementation of Japanese Whisky labelling standards” (2024-04)</a></li>
+        <li><a href="https://www.nikka.com/en/story/founder/" target="_blank" rel="noopener">Nikka Whisky, “Founder — Masataka Taketsuru”</a></li>
+      </ol>
+      <p class="extra">함께 본 자료: <a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/3" target="_blank" rel="noopener">The Scotch Whisky Regulations 2009, reg. 3</a> · <a href="https://www.nikka.com/en/brands/labelingstandards/" target="_blank" rel="noopener">Nikka Whisky, “Standards for Labeling Japanese Whisky”</a> · <a href="https://www.japanhouselondon.uk/read-and-watch/the-story-of-japanese-whisky-from-modest-origins-to-international-acclaim/" target="_blank" rel="noopener">Japan House London, “The story of Japanese whisky”</a></p>
+    </section>
+
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 궁금하다면</h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../three-year-rule/" data-story-id="three-year-rule" data-topic="스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림">스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림<small>1915년 전시법에서 스카치 규정 2009까지</small></a>
+        <a class="topic" href="../scotch-regions/" data-story-id="scotch-regions" data-topic="스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법">스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법<small>하이랜드·로우랜드·스페이사이드·아일라·캠벨타운</small></a>
+        <a class="topic" href="../nas-vs-age/" data-story-id="nas-vs-age" data-topic="숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법">숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법<small>라벨의 '12년'은 가장 어린 술의 나이</small></a>
+      </div>
+    </section>
+  </main>
+
+  <p class="ai-disclosure">본문의 사진과 일러스트는 이해와 분위기를 돕기 위해 AI로 생성한 이미지입니다.</p>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'japanese-whisky';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+
+</body>
+</html>

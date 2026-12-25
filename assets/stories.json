@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "stories": [
     {
@@ -19,7 +19,8 @@
         "whisky-color",
         "water-of-life",
         "three-year-rule",
-        "nas-vs-age"
+        "nas-vs-age",
+        "how-to-add-water"
       ],
       "cover": "ep07/assets/cover-angel.webp"
     },
@@ -27,7 +28,7 @@
       "id": "devils-cut",
       "eyebrow": "CRAFT · 숙성",
       "title": "'악마의 몫'은 정말 사라진 것일까",
-      "subtitle": "통 나무에 스며들어 끝내 못 꺼내는 위스키",
+      "subtitle": "오크에 스며들어 회수하기 어려운 위스키",
       "path": "devils-cut/",
       "tags": [
         "숙성",
@@ -96,7 +97,9 @@
       "related": [
         "water-of-life",
         "single-malt-vs-blended",
-        "ep07"
+        "ep07",
+        "bourbon-vs-scotch",
+        "japanese-whisky"
       ],
       "cover": "whisky-vs-whiskey/assets/cover-e.webp"
     },
@@ -116,7 +119,8 @@
         "whisky-color",
         "devils-cut",
         "ep07",
-        "three-year-rule"
+        "three-year-rule",
+        "bourbon-vs-scotch"
       ],
       "cover": "sherry-vs-bourbon/assets/cover-casks.webp"
     },
@@ -158,7 +162,8 @@
         "single-malt-vs-blended",
         "chill-filtration",
         "whisky-color",
-        "scotch-regions"
+        "scotch-regions",
+        "how-to-add-water"
       ],
       "cover": "peat/assets/cover-peat.webp"
     },
@@ -181,7 +186,9 @@
         "sherry-vs-bourbon",
         "single-malt-vs-blended",
         "whisky-vs-whiskey",
-        "nas-vs-age"
+        "nas-vs-age",
+        "bourbon-vs-scotch",
+        "japanese-whisky"
       ],
       "cover": "three-year-rule/assets/cover-3year.webp"
     },
@@ -201,7 +208,8 @@
         "peat",
         "whisky-color",
         "three-year-rule",
-        "single-cask-vs-cask-strength"
+        "single-cask-vs-cask-strength",
+        "how-to-add-water"
       ],
       "cover": "chill-filtration/assets/cover-cloud.webp"
     },
@@ -219,7 +227,9 @@
       "related": [
         "three-year-rule",
         "ep07",
-        "single-cask-vs-cask-strength"
+        "single-cask-vs-cask-strength",
+        "bourbon-vs-scotch",
+        "japanese-whisky"
       ],
       "cover": "nas-vs-age/assets/cover-nas-vs-age.webp"
     },
@@ -238,7 +248,8 @@
         "single-malt-vs-blended",
         "chill-filtration",
         "nas-vs-age",
-        "scotch-regions"
+        "scotch-regions",
+        "how-to-add-water"
       ],
       "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
     },
@@ -260,9 +271,72 @@
         "peat",
         "single-malt-vs-blended",
         "water-of-life",
-        "single-cask-vs-cask-strength"
+        "single-cask-vs-cask-strength",
+        "japanese-whisky"
       ],
       "cover": "scotch-regions/assets/cover-scotch-regions.webp"
+    },
+    {
+      "id": "bourbon-vs-scotch",
+      "eyebrow": "CRAFT · 비교",
+      "title": "버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술",
+      "subtitle": "곡물과 새 오크통이 바꾸는 맛의 결",
+      "path": "bourbon-vs-scotch/",
+      "tags": [
+        "버번",
+        "스카치",
+        "오크통",
+        "법규",
+        "제조"
+      ],
+      "related": [
+        "sherry-vs-bourbon",
+        "three-year-rule",
+        "whisky-vs-whiskey",
+        "nas-vs-age"
+      ],
+      "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
+    },
+    {
+      "id": "japanese-whisky",
+      "eyebrow": "CULTURE · 지역",
+      "title": "재패니즈 위스키 — 정말 일본에서 만든 술일까?",
+      "subtitle": "법이 아니라 협회 자율 기준이 만든 반전",
+      "path": "japanese-whisky/",
+      "tags": [
+        "일본",
+        "라벨",
+        "법규",
+        "역사",
+        "숙성"
+      ],
+      "related": [
+        "three-year-rule",
+        "scotch-regions",
+        "nas-vs-age",
+        "whisky-vs-whiskey"
+      ],
+      "cover": "japanese-whisky/assets/cover-japanese-whisky.webp"
+    },
+    {
+      "id": "how-to-add-water",
+      "eyebrow": "CRAFT · 테이스팅",
+      "title": "위스키에 물 한 방울 — 정말 맛이 달라질까?",
+      "subtitle": "에탄올과 향 분자, 그리고 취향의 경계",
+      "path": "how-to-add-water/",
+      "tags": [
+        "테이스팅",
+        "과학",
+        "도수",
+        "여과"
+      ],
+      "related": [
+        "chill-filtration",
+        "single-cask-vs-cask-strength",
+        "peat",
+        "ep07"
+      ],
+      "cover": "how-to-add-water/assets/cover-how-to-add-water.webp"
     }
   ]
 }
