@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "stories": [
     {
@@ -99,7 +99,8 @@
         "single-malt-vs-blended",
         "ep07",
         "bourbon-vs-scotch",
-        "japanese-whisky"
+        "japanese-whisky",
+        "irish-whiskey"
       ],
       "cover": "whisky-vs-whiskey/assets/cover-e.webp"
     },
@@ -143,7 +144,8 @@
         "peat",
         "three-year-rule",
         "single-cask-vs-cask-strength",
-        "scotch-regions"
+        "scotch-regions",
+        "irish-whiskey"
       ],
       "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
@@ -163,7 +165,8 @@
         "chill-filtration",
         "whisky-color",
         "scotch-regions",
-        "how-to-add-water"
+        "how-to-add-water",
+        "glencairn-vs-rocks-glass"
       ],
       "cover": "peat/assets/cover-peat.webp"
     },
@@ -209,7 +212,8 @@
         "whisky-color",
         "three-year-rule",
         "single-cask-vs-cask-strength",
-        "how-to-add-water"
+        "how-to-add-water",
+        "ice-ball-vs-crushed"
       ],
       "cover": "chill-filtration/assets/cover-cloud.webp"
     },
@@ -249,7 +253,8 @@
         "chill-filtration",
         "nas-vs-age",
         "scotch-regions",
-        "how-to-add-water"
+        "how-to-add-water",
+        "glencairn-vs-rocks-glass"
       ],
       "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
     },
@@ -293,7 +298,8 @@
         "sherry-vs-bourbon",
         "three-year-rule",
         "whisky-vs-whiskey",
-        "nas-vs-age"
+        "nas-vs-age",
+        "irish-whiskey"
       ],
       "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
     },
@@ -334,9 +340,71 @@
         "chill-filtration",
         "single-cask-vs-cask-strength",
         "peat",
-        "ep07"
+        "ep07",
+        "ice-ball-vs-crushed",
+        "glencairn-vs-rocks-glass"
       ],
       "cover": "how-to-add-water/assets/cover-how-to-add-water.webp"
+    },
+    {
+      "id": "ice-ball-vs-crushed",
+      "eyebrow": "CRAFT · 과학",
+      "title": "얼음 모양이 맛을 바꿀까? — 아이스볼 vs 각얼음 vs 크러시드",
+      "subtitle": "표면적이 바꾸는 희석의 속도",
+      "path": "ice-ball-vs-crushed/",
+      "tags": [
+        "얼음",
+        "희석",
+        "과학",
+        "테이스팅"
+      ],
+      "related": [
+        "how-to-add-water",
+        "chill-filtration",
+        "glencairn-vs-rocks-glass"
+      ],
+      "cover": "ice-ball-vs-crushed/assets/cover-ice-ball-vs-crushed.webp"
+    },
+    {
+      "id": "irish-whiskey",
+      "eyebrow": "CULTURE · 지역",
+      "title": "아이리시 위스키 — 3번 증류가 만든 부드러움의 비밀",
+      "subtitle": "전통은 3회, 그러나 전부는 아니다",
+      "path": "irish-whiskey/",
+      "tags": [
+        "아일랜드",
+        "지역",
+        "법규",
+        "역사",
+        "증류"
+      ],
+      "related": [
+        "whisky-vs-whiskey",
+        "bourbon-vs-scotch",
+        "single-malt-vs-blended",
+        "three-year-rule"
+      ],
+      "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
+    },
+    {
+      "id": "glencairn-vs-rocks-glass",
+      "eyebrow": "CRAFT · 테이스팅",
+      "title": "위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?",
+      "subtitle": "모양이 향의 길을 만든다",
+      "path": "glencairn-vs-rocks-glass/",
+      "tags": [
+        "테이스팅",
+        "잔",
+        "도구",
+        "향"
+      ],
+      "related": [
+        "how-to-add-water",
+        "peat",
+        "single-cask-vs-cask-strength",
+        "ice-ball-vs-crushed"
+      ],
+      "cover": "glencairn-vs-rocks-glass/assets/cover-glencairn-vs-rocks-glass.webp"
     }
   ]
 }
