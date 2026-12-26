@@ -41,8 +41,10 @@
   function pad2(n) { return n < 10 ? '0' + n : String(n); }
 
   var CSS = [
-    /* 햄버거 버튼 (44×44px) */
-    '.whi-toc-btn{position:fixed; top:calc(14px + env(safe-area-inset-top, 0px)); right:12px; z-index:8990; width:44px; height:44px; min-width:44px; min-height:44px; margin:0; padding:0; display:flex; align-items:center; justify-content:center; background:var(--paper2,#f8f2e4); color:var(--ink,#141210); border:2.5px solid var(--ink,#141210); border-radius:9px; box-shadow:3px 3px 0 var(--ink,#141210); cursor:pointer; -webkit-appearance:none; appearance:none; -webkit-tap-highlight-color:transparent; touch-action:manipulation; transition:box-shadow .12s ease, transform .18s ease, opacity .18s ease}',
+    /* 햄버거 버튼 (44×44px) — 버튼 정중앙(top + 22px)을 .masthead 위/아래 선의 한가운데에 맞춘다.
+       · 개별 편: .masthead 18px~82.84px(높이 64.84px, 중심 50.42px) → top = 50.42 − 22 = 28.42px
+       · 홈(검은 상단 띠): .masthead 16px~67.25px(높이 51.25px, 중심 41.625px) → top = 41.625 − 22 = 19.63px */
+    '.whi-toc-btn{position:fixed; top:calc(28.42px + env(safe-area-inset-top, 0px)); right:12px; z-index:8990; width:44px; height:44px; min-width:44px; min-height:44px; margin:0; padding:0; display:flex; align-items:center; justify-content:center; background:var(--paper2,#f8f2e4); color:var(--ink,#141210); border:2.5px solid var(--ink,#141210); border-radius:9px; box-shadow:3px 3px 0 var(--ink,#141210); cursor:pointer; -webkit-appearance:none; appearance:none; -webkit-tap-highlight-color:transparent; touch-action:manipulation; transition:box-shadow .12s ease, transform .18s ease, opacity .18s ease}',
     '.whi-toc-btn:hover,.whi-toc-btn:focus-visible{box-shadow:3px 3px 0 var(--red,#d42a1f); outline:none}',
     '.whi-toc-btn:focus-visible{outline:2px solid var(--red,#d42a1f); outline-offset:2px}',
     '.whi-toc-btn:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink,#141210)}',
@@ -50,6 +52,8 @@
     '.whi-toc-btn.is-hidden{transform:translateY(-130%); opacity:0; pointer-events:none}',
     '.whi-toc-bars{display:flex; flex-direction:column; justify-content:center; gap:4px; width:20px; height:16px; pointer-events:none}',
     '.whi-toc-bars i{display:block; width:100%; height:2.5px; background:currentColor; border-radius:2px}',
+    /* 홈은 검은 상단 띠 높이가 달라(51.25px) 중심에 맞춘 top을 따로 둔다 */
+    'body[data-story-id="index"] .whi-toc-btn{top:calc(19.63px + env(safe-area-inset-top, 0px))}',
     /* 버튼이 상단 띠(.masthead)와 겹치는 좁은 화면에서는 오른쪽 자리를 비워 둔다 */
     '@media (max-width:1180px){ html.whi-toc-ready .masthead{padding-right:62px} }',
     'html.whi-toc-lock, html.whi-toc-lock body{overflow:hidden}',
