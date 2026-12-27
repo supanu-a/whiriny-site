@@ -146,6 +146,24 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
   .story-grid .thumb{flex-basis:98px; width:98px}
   .story-grid h3{font-size:18px}
 }
+/* ===== 데스크톱(≥1024px): 넓은 매거진 그리드 — 모바일(<1024px)은 위 규칙 그대로 ===== */
+@media (min-width:1024px){
+  .page{max-width:1200px; padding:0 24px 30px}
+  .hero{padding:38px 36px 34px; gap:30px}
+  .hero h1{font-size:clamp(54px, 5.2vw, 78px)}
+  .hero .lead{font-size:19px; max-width:34em}
+  .hero-art{height:340px}
+  .featured-grid{gap:24px}
+  .featured-grid h3{font-size:clamp(22px, 1.9vw, 27px)}
+  .featured-grid .sub{font-size:18px}
+  .story-grid{grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px}
+  .story-grid .thumb{flex-basis:104px; width:104px}
+  .story-grid .card-body{padding:12px 12px 11px}
+  .story-grid h3{font-size:clamp(17px, 1.4vw, 19.5px)}
+  .story-grid .sub{font-size:14.5px}
+  .sec{margin-top:44px}
+  .sec-head h2{font-size:40px}
+}
 </style>
 </head>
 <body data-story-id="index">

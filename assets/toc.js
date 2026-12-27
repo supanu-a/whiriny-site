@@ -19,6 +19,7 @@
   var siteRoot = new URL('../', script.src).href;
   var dataUrl = new URL('stories.json', script.src).href;
   var currentId = (document.body && document.body.getAttribute('data-story-id')) || '';
+  var isHome = (currentId === 'index' || currentId === '');
 
   // utm_*: 지금 주소 → 없으면 이번 방문 동안 기억해 둔 utm_source (related.js·루트와 같은 규칙)
   var utmParams = {};
@@ -89,13 +90,60 @@
     '.whi-toc-msg{margin:0; padding:22px 18px; font-family:"Noto Sans KR",sans-serif; font-size:12.5px; font-weight:700; line-height:1.6; color:var(--soft,#4a443d); text-align:center}',
     '.whi-toc-msg[hidden]{display:none}',
     '.whi-toc-foot{flex:none; margin:0; padding:10px 16px calc(12px + env(safe-area-inset-bottom, 0px)); border-top:1px dashed rgba(20,18,16,.28); font-family:"Noto Sans KR",sans-serif; font-size:11px; font-weight:600; line-height:1.5; color:var(--soft,#4a443d); text-align:center}',
-    '@media (prefers-reduced-motion:reduce){.whi-toc-btn,.whi-toc-overlay,.whi-toc-drawer{transition:none}}'
+    '@media (prefers-reduced-motion:reduce){.whi-toc-btn,.whi-toc-overlay,.whi-toc-drawer{transition:none}}',
+    /* ===== 데스크톱(>=1024px): 넓은 매거진 레이아웃 + 본문 오른쪽 옆 목차 레일 =====
+       모바일(<1024px)은 위의 기존 규칙 그대로 — 아래 규칙은 모두 1024px 이상에서만 적용된다. */
+    '@media (min-width:1024px){',
+      /* 개별 편: 넓은 2단 매거진. 본문 컬럼(1fr) + 오른쪽 sticky 목차 레일 */
+      'html.whi-rail-on .page{max-width:1104px; padding-left:24px; padding-right:24px; display:grid; grid-template-columns:minmax(0,1fr) clamp(232px, 22vw, 256px); column-gap:clamp(28px, 3.1vw, 40px); align-items:start}',
+      'html.whi-rail-on .page > .masthead{grid-column:1 / -1; grid-row:1}',
+      'html.whi-rail-on .page > main{grid-column:1; grid-row:2; min-width:0}',
+      'html.whi-rail-on .page > .whi-rail{grid-column:2; grid-row:2; align-self:start}',
+      'html.whi-rail-on .page > .ai-disclosure{grid-column:1 / -1; grid-row:3}',
+      'html.whi-rail-on .page > footer{grid-column:1 / -1; grid-row:4}',
+      'html.whi-rail-on .page .chapter, html.whi-rail-on .page .terms, html.whi-rail-on .page .sources, html.whi-rail-on .page .next{scroll-margin-top:24px}',
+      /* ☰ 버튼: 뷰포트 가장자리가 아니라 글/컨테이너의 오른쪽 끝에 맞춘다 */
+      'html.whi-article .whi-toc-btn{right:calc(max(0px, (100vw - 1104px) / 2) + 24px)}',
+      'html.whi-home .whi-toc-btn{right:calc(max(0px, (100vw - 1200px) / 2) + 24px)}',
+      'html.whi-toc-ready .masthead{padding-right:68px}',
+    '}',
+    /* 1024~1199px: 본문 컬럼이 720px 아래로 좁아지는 구간 — 큰 제목이 세 줄로 터지지 않게만 살짝 줄인다 */
+    '@media (min-width:1024px) and (max-width:1199px){',
+      'html.whi-rail-on .hero h1{font-size:clamp(36px, 4.3vw, 52px)}',
+    '}',
+    /* 목차 레일: 모바일에서는 숨기고 데스크톱에서만 표시 */
+    '.whi-rail{display:none}',
+    '@media (min-width:1024px){',
+      'html.whi-rail-on .whi-rail{display:block; position:sticky; top:92px; max-height:calc(100vh - 116px); overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scrollbar-width:thin; padding:0 2px 6px}',
+      '.whi-rail-in{border-top:3px solid var(--ink,#141210); padding-top:11px}',
+      '.whi-rail-kicker{margin:0 0 9px; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red,#d42a1f)}',
+      '.whi-rail-list{list-style:none; margin:0; padding:0; display:grid; gap:1px}',
+      '.whi-rail-item{margin:0}',
+      '.whi-rail-link{display:grid; grid-template-columns:26px minmax(0,1fr); gap:7px; align-items:baseline; padding:7px 7px 7px 6px; border-left:2px solid transparent; color:var(--ink,#141210); text-decoration:none; -webkit-tap-highlight-color:transparent}',
+      '.whi-rail-link:hover{color:var(--red,#d42a1f)}',
+      '.whi-rail-link:focus-visible{outline:2px solid var(--red,#d42a1f); outline-offset:1px}',
+      '.whi-rail-link.is-active{border-left-color:var(--red,#d42a1f); background:rgba(212,42,31,.08)}',
+      '.whi-rail-link.is-active .whi-rail-n{color:var(--red,#d42a1f)}',
+      '.whi-rail-n{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:17px; line-height:1.1; color:var(--soft,#575046)}',
+      '.whi-rail-t{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:13.5px; line-height:1.42; letter-spacing:-.01em; word-break:keep-all}',
+      '.whi-rail-s{display:block; margin-top:1px; font-family:"Noto Sans KR",sans-serif; font-weight:500; font-size:11.5px; line-height:1.45; color:var(--soft,#575046); word-break:keep-all}',
+      '.whi-rail-sub{margin-top:8px; padding-top:7px; border-top:1px solid rgba(20,18,16,.18)}',
+      '.whi-rail-sublink{font-family:"Noto Sans KR",sans-serif; font-weight:700; font-size:12.5px; line-height:1.4; padding-top:5px; padding-bottom:5px}',
+      '.whi-rail-sublink .whi-rail-n{font-family:"Noto Sans KR",sans-serif; font-style:normal; font-weight:800; font-size:10px; letter-spacing:.06em}',
+      '.whi-rail-actions{display:grid; gap:6px; margin-top:12px}',
+      '.whi-rail-all{display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; margin:0; padding:10px 11px; background:var(--paper2,#f8f2e4); color:var(--ink,#141210); border:2px solid var(--ink,#141210); box-shadow:3px 3px 0 var(--ink,#141210); font:800 13px/1.3 "Noto Sans KR",sans-serif; text-align:left; cursor:pointer; -webkit-appearance:none; appearance:none}',
+      '.whi-rail-all:hover,.whi-rail-all:focus-visible{box-shadow:3px 3px 0 var(--red,#d42a1f); outline:none}',
+      '.whi-rail-all:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink,#141210)}',
+      '.whi-rail-top{display:inline-block; padding:5px 2px; font:700 12px/1.4 "Noto Sans KR",sans-serif; color:var(--soft,#575046); text-decoration:none}',
+      '.whi-rail-top:hover{color:var(--red,#d42a1f)}',
+    '}'
   ].join('\n');
   var style = document.createElement('style');
   style.id = 'whi-toc-style';
   style.textContent = CSS;
   document.head.appendChild(style);
   document.documentElement.classList.add('whi-toc-ready');
+  document.documentElement.classList.add(isHome ? 'whi-home' : 'whi-article');
 
   // 햄버거 버튼
   var btn = document.createElement('button');
@@ -206,7 +254,8 @@
       }));
     });
     countEl.textContent = '총 ' + stories.length + '편';
-    msgEl.hidden = true;
+    if (railCountEl) railCountEl.textContent = String(stories.length);
+    msgEl.hidden = true; 
   }
 
   function showError() {
@@ -325,6 +374,128 @@
       close(true);
     }
   });
+
+  // ---- 데스크톱(>=1024px) 목차 레일: 이 글의 챕터 + 핵심 용어/참고 자료/이어 읽기 ----
+  var railEl = null;
+  var railCountEl = null;
+  var railLinks = [];
+  var railSpyTick = false;
+
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function updateRailSpy() {
+    railSpyTick = false;
+    if (!railLinks.length) return;
+    var y = (window.scrollY || 0) + 150;
+    var activeId = null;
+    for (var i = 0; i < railLinks.length; i++) {
+      var id = railLinks[i].getAttribute('data-rail-target');
+      var t = id ? document.getElementById(id) : null;
+      if (!t) continue;
+      if (t.getBoundingClientRect().top + (window.scrollY || 0) <= y) activeId = id;
+    }
+    if (!activeId) activeId = railLinks[0].getAttribute('data-rail-target');
+    var doc = document.documentElement;
+    if ((window.scrollY || 0) + window.innerHeight >= doc.scrollHeight - 4) {
+      activeId = railLinks[railLinks.length - 1].getAttribute('data-rail-target');
+    }
+    railLinks.forEach(function (a) {
+      var on = a.getAttribute('data-rail-target') === activeId;
+      if (on) { a.classList.add('is-active'); a.setAttribute('aria-current', 'true'); }
+      else { a.classList.remove('is-active'); a.removeAttribute('aria-current'); }
+    });
+  }
+
+  function buildRail() {
+    if (isHome) return;
+    var pageEl = document.querySelector('.page');
+    if (!pageEl) return;
+    var chapters = Array.prototype.slice.call(document.querySelectorAll('article.story section.chapter'));
+    var items = [];
+    chapters.forEach(function (ch, i) {
+      if (!ch.id) ch.id = 'whi-ch-' + (i + 1);
+      var labEl = ch.querySelector('.section-label');
+      var num = '', label = '';
+      if (labEl) {
+        var numEl = labEl.querySelector('span');
+        num = numEl ? numEl.textContent.trim() : '';
+        var clone = labEl.cloneNode(true);
+        var sp = clone.querySelector('span');
+        if (sp && sp.parentNode) sp.parentNode.removeChild(sp);
+        label = (clone.textContent || '').replace(/\s+/g, ' ').trim();
+      }
+      if (!num) num = pad2(i + 1);
+      var h2 = ch.querySelector('h2');
+      var sub = h2 ? h2.textContent.replace(/\s+/g, ' ').trim() : '';
+      items.push({ id: ch.id, n: num, t: label || sub, s: label ? sub : '' });
+    });
+    var subs = [];
+    [
+      { sel: '.terms', n: '용어', t: '핵심 용어 3개' },
+      { sel: '.sources', n: '출처', t: '참고 자료' },
+      { sel: '.next', n: '다음', t: '이어 읽을 이야기' }
+    ].forEach(function (sec) {
+      var el = document.querySelector(sec.sel);
+      if (!el) return;
+      if (!el.id) el.id = 'whi-sec-' + sec.sel.charAt(1);
+      subs.push({ id: el.id, n: sec.n, t: sec.t });
+    });
+    if (!items.length && !subs.length) return;
+
+    var html = '<div class="whi-rail-in"><p class="whi-rail-kicker">이 글의 목차</p>';
+    if (items.length) {
+      html += '<ol class="whi-rail-list">';
+      items.forEach(function (it) {
+        html += '<li class="whi-rail-item"><a class="whi-rail-link" href="#' + it.id + '" data-rail-target="' + it.id + '">' +
+          '<span class="whi-rail-n" aria-hidden="true">' + esc(it.n) + '</span><span class="whi-rail-t">' + esc(it.t) +
+          (it.s ? '<span class="whi-rail-s">' + esc(it.s) + '</span>' : '') + '</span></a></li>';
+      });
+      html += '</ol>';
+    }
+    if (subs.length) {
+      html += '<ul class="whi-rail-list whi-rail-sub">';
+      subs.forEach(function (it) {
+        html += '<li class="whi-rail-item"><a class="whi-rail-link whi-rail-sublink" href="#' + it.id + '" data-rail-target="' + it.id + '">' +
+          '<span class="whi-rail-n" aria-hidden="true">' + esc(it.n) + '</span><span>' + esc(it.t) + '</span></a></li>';
+      });
+      html += '</ul>';
+    }
+    html += '<div class="whi-rail-actions">' +
+      '<button type="button" class="whi-rail-all" data-rail-open><span>전체 <span data-rail-count></span>편 목차 보기</span><span aria-hidden="true">☰</span></button>' +
+      '<a class="whi-rail-top" href="#" data-rail-top>↑ 맨 위로</a>' +
+      '</div></div>';
+
+    railEl = document.createElement('aside');
+    railEl.className = 'whi-rail';
+    railEl.id = 'whi-rail';
+    railEl.setAttribute('aria-label', '이 글의 목차');
+    railEl.innerHTML = html;
+
+    var anchor = pageEl.querySelector('.ai-disclosure') || pageEl.querySelector('footer');
+    if (anchor && anchor.parentNode === pageEl) pageEl.insertBefore(railEl, anchor); else pageEl.appendChild(railEl);
+
+    railCountEl = railEl.querySelector('[data-rail-count]');
+    railLinks = Array.prototype.slice.call(railEl.querySelectorAll('[data-rail-target]'));
+
+    railEl.querySelector('[data-rail-open]').addEventListener('click', function () { open(); });
+    railEl.querySelector('[data-rail-top]').addEventListener('click', function (ev) {
+      ev.preventDefault();
+      try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+    });
+
+    document.documentElement.classList.add('whi-rail-on');
+    updateRailSpy();
+    window.addEventListener('scroll', function () {
+      if (railSpyTick) return;
+      railSpyTick = true;
+      window.requestAnimationFrame(updateRailSpy);
+    }, { passive: true });
+    window.addEventListener('resize', function () { updateRailSpy(); }, { passive: true });
+  }
+
+  buildRail();
 
   // ---- 목록 불러오기 (assets/stories.json — 새 편 자동 반영) ----
   if (window.fetch) {
