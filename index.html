@@ -30,7 +30,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Cormorant+Garamond:ital,wght@1,600&family=Noto+Sans+KR:wght@400;500;700;800;900&family=Noto+Serif+KR:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
@@ -44,10 +44,13 @@ body{
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   font:16px/1.75 "Noto Sans KR", system-ui, -apple-system, sans-serif;
   word-break:keep-all; overflow-wrap:anywhere;
+  font-synthesis:none;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
 }
 a{color:var(--ink); text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:3px}
-.display{font-family:"Black Han Sans", "Noto Sans KR", sans-serif; font-weight:400; letter-spacing:-.01em}
-.hand{font-family:"Gaegu", "Noto Sans KR", cursive}
+.display{font-family:"Noto Serif KR", "Noto Sans KR", serif; font-weight:800; letter-spacing:-.02em}
+.hand{font-family:"Noto Sans KR", "Noto Serif KR", sans-serif; font-weight:500; letter-spacing:-.01em}
 .red{color:var(--red)}
 b,strong{font-weight:900}
 
@@ -55,8 +58,8 @@ b,strong{font-weight:900}
 
 /* 상단 띠 */
 .masthead{display:flex; align-items:center; justify-content:space-between; margin:16px 0 18px; padding:9px 14px; background:var(--ink); color:var(--paper); box-shadow:5px 5px 0 var(--red)}
-.masthead .display{font-size:19px; letter-spacing:.02em}
-.masthead .hand{font-size:18px; font-weight:700; line-height:1.2}
+.masthead .display{font-size:20px; font-weight:900; letter-spacing:.04em}
+.masthead .hand{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; line-height:1.2}
 
 /* 칩·캡션 */
 .chip{display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; letter-spacing:.08em; padding:4px 10px 3px; line-height:1.5}
@@ -66,21 +69,37 @@ b,strong{font-weight:900}
 .hero{position:relative; display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr); gap:20px; align-items:center; background:var(--paper2); border:var(--line); box-shadow:8px 8px 0 var(--ink); padding:30px 28px 26px; overflow:hidden}
 .hero::before{content:""; position:absolute; left:-24px; bottom:-24px; width:230px; height:150px; background:radial-gradient(rgba(212,42,31,.38) 1.5px, transparent 1.7px) 0 0/9px 9px; transform:rotate(-7deg); pointer-events:none}
 .hero > *{position:relative; z-index:1}
-.hero h1{font-size:clamp(40px, 6.1vw, 66px); line-height:1.1; margin:14px 0 14px; letter-spacing:-.01em}
-.hero .lead{font-size:17px; font-weight:700; line-height:1.65; margin:0 0 20px; max-width:30em}
+.hero-copy{min-width:0}
+.hero h1{font-size:clamp(36px, 5.2vw, 56px); font-weight:900; line-height:1.14; margin:14px 0 14px; letter-spacing:-.025em}
+.hero .lead{font-size:17px; font-weight:700; line-height:1.65; margin:0 0 18px; max-width:30em}
 .hero .lead b{color:var(--red)}
-.hero-actions{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px}
 .hero-art{position:relative; height:300px}
 .hero-art img{position:absolute; top:50%; left:50%; width:44%; height:auto; aspect-ratio:3/4; object-fit:cover; border:3.5px solid var(--ink); background:var(--cream); box-shadow:6px 6px 0 var(--ink)}
 .hero-art img:nth-child(1){transform:translate(-112%,-52%) rotate(-8deg); z-index:1}
 .hero-art img:nth-child(2){transform:translate(-50%,-50%) rotate(1deg); z-index:3}
 .hero-art img:nth-child(3){transform:translate(12%,-52%) rotate(8deg); z-index:2}
 
-/* 링크 복사 버튼 */
-.btnlike{display:inline-block; border:3px solid var(--ink); border-radius:999px; padding:6px 20px; font:inherit; font-weight:700; font-size:15.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:3px 3px 0 var(--ink); margin:0; cursor:pointer; -webkit-appearance:none; appearance:none}
-.btnlike:hover,.btnlike:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
-.btnlike:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
-.copy-status{display:inline-block; font-size:14px; font-weight:700; color:var(--red); line-height:1.3}
+/* 히어로 검색창 */
+.hero-search{display:flex; align-items:center; gap:9px; width:100%; max-width:520px; height:52px; margin:0; padding:0 8px 0 13px; background:var(--white); border:3px solid var(--ink); box-shadow:4px 4px 0 var(--ink); transition:box-shadow .1s}
+.hero-search:focus-within{box-shadow:4px 4px 0 var(--red)}
+.search-ico{flex:none; width:21px; height:21px; display:block; color:var(--ink)}
+.search-ico svg{display:block; width:100%; height:100%}
+.search-input{flex:1; min-width:0; height:100%; margin:0; padding:0; border:0; outline:0; border-radius:0; background:transparent; color:var(--ink); font:700 16px/1.4 "Noto Sans KR", sans-serif; letter-spacing:-.01em; -webkit-appearance:none; appearance:none}
+.search-input::placeholder{color:#7d7468; font-weight:500; opacity:1}
+.search-input::-webkit-search-cancel-button,.search-input::-webkit-search-decoration{-webkit-appearance:none; appearance:none; display:none}
+.search-clear{flex:none; display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; margin:0; padding:0; border:2px solid var(--ink); background:var(--paper2); color:var(--ink); font:700 18px/1 "Noto Sans KR", sans-serif; cursor:pointer; -webkit-appearance:none; appearance:none}
+.search-clear:hover,.search-clear:focus-visible{background:var(--ink); color:var(--paper); outline:none}
+.search-clear[hidden]{display:none}
+.search-status{margin:7px 0 0; min-height:19px; font-size:13.5px; font-weight:700; line-height:1.4; color:var(--red); letter-spacing:.01em}
+.hero-tools{display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px}
+.pick-random,.copy-mini{display:inline-flex; align-items:center; gap:5px; margin:0; border-radius:0; color:var(--ink); font-family:"Noto Sans KR", sans-serif; font-weight:700; letter-spacing:-.01em; cursor:pointer; -webkit-appearance:none; appearance:none; -webkit-tap-highlight-color:transparent}
+.pick-random{padding:6px 11px 5px; border:2.5px solid var(--ink); background:var(--white); font-size:13px; line-height:1.3; box-shadow:3px 3px 0 var(--ink)}
+.pick-random:hover,.pick-random:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
+.pick-random:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.copy-mini{padding:5px 9px 4px; border:2px solid rgba(20,18,16,.4); background:transparent; color:var(--soft); font-size:12.5px; line-height:1.3}
+.copy-mini svg{flex:none; display:block}
+.copy-mini:hover,.copy-mini:focus-visible{border-color:var(--ink); color:var(--ink); outline:none}
+.copy-status{display:inline-block; font-size:13px; font-weight:700; color:var(--red); line-height:1.3}
 .copy-status:empty{display:none}
 
 /* 섹션 */
@@ -89,6 +108,22 @@ b,strong{font-weight:900}
 .sec-head h2{margin:0; font-size:clamp(24px, 2.9vw, 34px); line-height:1.25}
 .featured-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:20px}
 .story-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px}
+
+/* 카테고리 필터 */
+.filter-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 14px; margin:0 0 14px}
+.filter-bar{display:flex; flex-wrap:wrap; gap:8px}
+.fchip{display:inline-flex; align-items:center; gap:4px; margin:0; padding:7px 12px 6px; border:2.5px solid var(--ink); border-radius:0; background:var(--white); color:var(--ink); font:700 14px/1.25 "Noto Sans KR", sans-serif; letter-spacing:-.01em; white-space:nowrap; box-shadow:3px 3px 0 var(--ink); cursor:pointer; -webkit-appearance:none; appearance:none; -webkit-tap-highlight-color:transparent; transition:box-shadow .1s, transform .08s}
+.fchip:hover,.fchip:focus-visible{box-shadow:3px 3px 0 var(--red); outline:none}
+.fchip:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.fchip .n{font-size:12px; font-weight:800; font-variant-numeric:tabular-nums; color:var(--red)}
+.fchip[aria-pressed="true"]{background:var(--ink); color:var(--paper); box-shadow:3px 3px 0 var(--red)}
+.fchip[aria-pressed="true"] .n{color:var(--paper); opacity:.82}
+.filter-result{margin:0; font-size:13.5px; font-weight:700; line-height:1.4; color:var(--soft); letter-spacing:.01em}
+.story-card.is-off{display:none}
+.filter-empty{margin:0; padding:26px 16px; border:3px dashed var(--ink); background:var(--paper2); font-size:15px; font-weight:700; text-align:center; color:var(--soft)}
+.filter-empty[hidden]{display:none}
+.filter-reset{display:inline-block; margin:0 0 0 8px; padding:5px 10px 4px; border:2.5px solid var(--ink); background:var(--white); color:var(--ink); font:700 13px/1.3 "Noto Sans KR", sans-serif; box-shadow:2px 2px 0 var(--ink); cursor:pointer; -webkit-appearance:none; appearance:none}
+.filter-reset:hover,.filter-reset:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
 
 /* 카드 공통 */
 .story-card{position:relative; display:flex; background:var(--paper2); border:var(--line); box-shadow:7px 7px 0 var(--ink); color:var(--ink); text-decoration:none; transition:transform .08s, box-shadow .08s; overflow:hidden}
@@ -107,7 +142,7 @@ b,strong{font-weight:900}
 .featured-grid .thumb{width:100%; aspect-ratio:3/4; border-bottom:3px solid var(--ink)}
 .featured-grid .card-body{padding:15px 16px 15px; display:flex; flex-direction:column; flex:1; min-width:0}
 .featured-grid h3{font-size:clamp(21px, 2vw, 26px); line-height:1.28; margin:10px 0 6px; letter-spacing:-.01em}
-.featured-grid .sub{font-size:17px; font-weight:700; line-height:1.4; color:var(--soft); margin:0}
+.featured-grid .sub{font-size:17px; font-weight:500; line-height:1.45; color:var(--soft); margin:0}
 
 /* 전체 목록: 썸네일 왼쪽·글 오른쪽 */
 .story-grid .story-card{flex-direction:row; box-shadow:6px 6px 0 var(--ink)}
@@ -115,7 +150,7 @@ b,strong{font-weight:900}
 .story-grid .thumb{flex:0 0 118px; width:118px; aspect-ratio:3/4; border-right:3px solid var(--ink); align-self:stretch}
 .story-grid .card-body{padding:12px 14px; display:flex; flex-direction:column; flex:1; min-width:0}
 .story-grid h3{font-size:clamp(17px, 1.55vw, 20px); line-height:1.3; margin:8px 0 4px; letter-spacing:-.01em}
-.story-grid .sub{font-size:15.5px; font-weight:700; line-height:1.4; color:var(--soft); margin:0}
+.story-grid .sub{font-size:15.5px; font-weight:500; line-height:1.45; color:var(--soft); margin:0}
 .story-grid .new-badge{top:6px; left:6px; font-size:12px; padding:5px 7px 4px; border-width:2px}
 
 /* 생성 이미지 안내 */
@@ -135,24 +170,32 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
 }
 @media (max-width:760px){
   .page{padding:0 13px 18px}
-  .hero{grid-template-columns:1fr; padding:22px 16px 20px}
+  .hero{grid-template-columns:minmax(0,1fr); padding:22px 16px 20px}
   .hero-art{display:none}
-  .hero h1{font-size:clamp(38px, 11.2vw, 52px)}
+  .hero h1{font-size:clamp(34px, 10.2vw, 46px)}
   .hero .lead{font-size:16px}
+  .hero-search{height:50px}
+  .search-input{font-size:15.5px}
+  .search-input::placeholder{font-size:14px}
 }
 @media (max-width:680px){
   .sec{margin-top:30px}
   .story-grid{grid-template-columns:1fr; gap:14px}
   .story-grid .thumb{flex-basis:98px; width:98px}
   .story-grid h3{font-size:18px}
+  .filter-bar{gap:7px}
+  .fchip{font-size:13px; padding:6px 10px 5px}
+  .filter-result{font-size:13px}
 }
 /* ===== 데스크톱(≥1024px): 넓은 매거진 그리드 — 모바일(<1024px)은 위 규칙 그대로 ===== */
 @media (min-width:1024px){
   .page{max-width:1200px; padding:0 24px 30px}
   .hero{padding:38px 36px 34px; gap:30px}
-  .hero h1{font-size:clamp(54px, 5.2vw, 78px)}
+  .hero h1{font-size:clamp(46px, 4.5vw, 58px)}
   .hero .lead{font-size:19px; max-width:34em}
   .hero-art{height:340px}
+  .hero-search{height:54px; max-width:540px}
+  .fchip{font-size:15px; padding:8px 14px 7px}
   .featured-grid{gap:24px}
   .featured-grid h3{font-size:clamp(22px, 1.9vw, 27px)}
   .featured-grid .sub{font-size:18px}
@@ -179,8 +222,16 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
       <span class="chip">위스키 인문학 · <span data-count>22</span>편</span>
       <h1 class="display">한 잔에 담긴<br>역사와 과학</h1>
       <p class="lead">인스타그램 <b>@whi_riny</b>의 위스키 인문학을 한 페이지에 모았어요.</p>
-      <div class="hero-actions">
-        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+      <form class="hero-search" role="search" data-search-form>
+        <span class="search-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="M15.6 15.6 21 21"></path></svg></span>
+        <input type="search" id="whi-search" class="search-input" data-search-input autocomplete="off" enterkeyhint="search" placeholder="제목·주제로 찾기 (예: 피트, 버번, 얼음, 숙성)" aria-label="제목·주제로 글 찾기">
+        <button type="button" class="search-clear" data-search-clear aria-label="검색어 지우기" hidden>×</button>
+      </form>
+      <p class="search-status" data-search-status role="status" aria-live="polite"></p>
+      <div class="hero-tools">
+        <button type="button" class="pick-random" data-random-pick>아무 편이나 한 편 읽기</button>
+        <button type="button" class="copy-mini" data-copy-link aria-label="이 페이지 링크 복사"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1.1l2.9-2.9a5 5 0 0 0-7.1-7.1L11.6 4.4"></path><path d="M14 11a5 5 0 0 0-7.1-.1L4 13.8a5 5 0 0 0 7.1 7.1l1.3-1.3"></path></svg><span>링크 복사</span></button>
+        <span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -236,8 +287,12 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
       <h2 class="display">한눈에 보는 전체 목차</h2>
     </div>
     <!-- assets/stories.json 전체(최신순). 새 편이 배열 끝에 추가되면 여기에도 자동으로 붙습니다. -->
+    <div class="filter-row">
+      <div class="filter-bar" data-filter-bar role="group" aria-label="주제별로 보기"></div>
+      <p class="filter-result" data-filter-result role="status" aria-live="polite"></p>
+    </div>
     <div class="story-grid" data-story-list>
-      <a class="story-card list-card is-new" href="what-is-bourbon/" data-story-id="what-is-bourbon" data-topic="버번 위스키의 진짜 조건 — 꼭 켄터키에서만 만들어야 할까?" data-path="what-is-bourbon/">
+      <a class="story-card list-card is-new" href="what-is-bourbon/" data-story-id="what-is-bourbon" data-topic="버번 위스키의 진짜 조건 — 꼭 켄터키에서만 만들어야 할까?" data-path="what-is-bourbon/" data-group="라벨·법규" data-tags="버번 법규 미국 제조">
       <span class="new-badge" aria-hidden="true">NEW</span>
       <figure class="thumb"><img src="what-is-bourbon/assets/cover-what-is-bourbon.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
@@ -247,7 +302,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card is-new" href="prohibition/" data-story-id="prohibition" data-topic="금주법 시대, 위스키를 마시는 건 불법이었을까?" data-path="prohibition/">
+      <a class="story-card list-card is-new" href="prohibition/" data-story-id="prohibition" data-topic="금주법 시대, 위스키를 마시는 건 불법이었을까?" data-path="prohibition/" data-group="역사·문화" data-tags="역사 금주법 미국 법규">
       <span class="new-badge" aria-hidden="true">NEW</span>
       <figure class="thumb"><img src="prohibition/assets/cover-prohibition.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
@@ -257,7 +312,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card is-new" href="bottle-aging/" data-story-id="bottle-aging" data-topic="병 속에서도 위스키는 숙성될까? — 올드보틀 이펙트의 진실" data-path="bottle-aging/">
+      <a class="story-card list-card is-new" href="bottle-aging/" data-story-id="bottle-aging" data-topic="병 속에서도 위스키는 숙성될까? — 올드보틀 이펙트의 진실" data-path="bottle-aging/" data-group="숙성·오크통" data-tags="숙성 병입 올드보틀 과학">
       <span class="new-badge" aria-hidden="true">NEW</span>
       <figure class="thumb"><img src="bottle-aging/assets/cover-bottle-aging.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
@@ -267,7 +322,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="glencairn-vs-rocks-glass/" data-story-id="glencairn-vs-rocks-glass" data-topic="위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?" data-path="glencairn-vs-rocks-glass/">
+      <a class="story-card list-card" href="glencairn-vs-rocks-glass/" data-story-id="glencairn-vs-rocks-glass" data-topic="위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?" data-path="glencairn-vs-rocks-glass/" data-group="제조·과학" data-tags="테이스팅 잔 도구 향">
       <figure class="thumb"><img src="glencairn-vs-rocks-glass/assets/cover-glencairn-vs-rocks-glass.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 테이스팅</span>
@@ -276,7 +331,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="irish-whiskey/" data-story-id="irish-whiskey" data-topic="아이리시 위스키 — 3번 증류가 만든 부드러움의 비밀" data-path="irish-whiskey/">
+      <a class="story-card list-card" href="irish-whiskey/" data-story-id="irish-whiskey" data-topic="아이리시 위스키 — 3번 증류가 만든 부드러움의 비밀" data-path="irish-whiskey/" data-group="지역·종류" data-tags="아일랜드 지역 법규 역사 증류">
       <figure class="thumb"><img src="irish-whiskey/assets/cover-irish-whiskey.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CULTURE · 지역</span>
@@ -285,7 +340,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="ice-ball-vs-crushed/" data-story-id="ice-ball-vs-crushed" data-topic="얼음 모양이 맛을 바꿀까? — 아이스볼 vs 각얼음 vs 크러시드" data-path="ice-ball-vs-crushed/">
+      <a class="story-card list-card" href="ice-ball-vs-crushed/" data-story-id="ice-ball-vs-crushed" data-topic="얼음 모양이 맛을 바꿀까? — 아이스볼 vs 각얼음 vs 크러시드" data-path="ice-ball-vs-crushed/" data-group="제조·과학" data-tags="얼음 희석 과학 테이스팅">
       <figure class="thumb"><img src="ice-ball-vs-crushed/assets/cover-ice-ball-vs-crushed.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 과학</span>
@@ -294,7 +349,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="how-to-add-water/" data-story-id="how-to-add-water" data-topic="위스키에 물 한 방울 — 정말 맛이 달라질까?" data-path="how-to-add-water/">
+      <a class="story-card list-card" href="how-to-add-water/" data-story-id="how-to-add-water" data-topic="위스키에 물 한 방울 — 정말 맛이 달라질까?" data-path="how-to-add-water/" data-group="제조·과학" data-tags="테이스팅 과학 도수 여과">
       <figure class="thumb"><img src="how-to-add-water/assets/cover-how-to-add-water.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 테이스팅</span>
@@ -303,7 +358,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="japanese-whisky/" data-story-id="japanese-whisky" data-topic="재패니즈 위스키 — 정말 일본에서 만든 술일까?" data-path="japanese-whisky/">
+      <a class="story-card list-card" href="japanese-whisky/" data-story-id="japanese-whisky" data-topic="재패니즈 위스키 — 정말 일본에서 만든 술일까?" data-path="japanese-whisky/" data-group="지역·종류" data-tags="일본 라벨 법규 역사 숙성">
       <figure class="thumb"><img src="japanese-whisky/assets/cover-japanese-whisky.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CULTURE · 지역</span>
@@ -312,7 +367,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="bourbon-vs-scotch/" data-story-id="bourbon-vs-scotch" data-topic="버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술" data-path="bourbon-vs-scotch/">
+      <a class="story-card list-card" href="bourbon-vs-scotch/" data-story-id="bourbon-vs-scotch" data-topic="버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술" data-path="bourbon-vs-scotch/" data-group="지역·종류" data-tags="버번 스카치 오크통 법규 제조">
       <figure class="thumb"><img src="bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 비교</span>
@@ -321,7 +376,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="scotch-regions/" data-story-id="scotch-regions" data-topic="스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법" data-path="scotch-regions/">
+      <a class="story-card list-card" href="scotch-regions/" data-story-id="scotch-regions" data-topic="스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법" data-path="scotch-regions/" data-group="지역·종류" data-tags="지역 피트 아일라 스페이사이드 하이랜드 캠벨타운">
       <figure class="thumb"><img src="scotch-regions/assets/coast-distillery.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CULTURE · 지역</span>
@@ -330,7 +385,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="single-cask-vs-cask-strength/" data-story-id="single-cask-vs-cask-strength" data-topic="싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서" data-path="single-cask-vs-cask-strength/">
+      <a class="story-card list-card" href="single-cask-vs-cask-strength/" data-story-id="single-cask-vs-cask-strength" data-topic="싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서" data-path="single-cask-vs-cask-strength/" data-group="라벨·법규" data-tags="라벨 병입 캐스크">
       <figure class="thumb"><img src="single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 병입</span>
@@ -339,7 +394,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="nas-vs-age/" data-story-id="nas-vs-age" data-topic="숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법" data-path="nas-vs-age/">
+      <a class="story-card list-card" href="nas-vs-age/" data-story-id="nas-vs-age" data-topic="숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법" data-path="nas-vs-age/" data-group="라벨·법규" data-tags="숙성 라벨 숙성 연수">
       <figure class="thumb"><img src="nas-vs-age/assets/cover-nas-vs-age.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 라벨</span>
@@ -348,7 +403,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="chill-filtration/" data-story-id="chill-filtration" data-topic="냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까" data-path="chill-filtration/">
+      <a class="story-card list-card" href="chill-filtration/" data-story-id="chill-filtration" data-topic="냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까" data-path="chill-filtration/" data-group="제조·과학" data-tags="제조 색 여과 병입">
       <figure class="thumb"><img src="chill-filtration/assets/cover-cloud.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 여과</span>
@@ -357,7 +412,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="three-year-rule/" data-story-id="three-year-rule" data-topic="스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림" data-path="three-year-rule/">
+      <a class="story-card list-card" href="three-year-rule/" data-story-id="three-year-rule" data-topic="스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림" data-path="three-year-rule/" data-group="라벨·법규" data-tags="숙성 역사 스코틀랜드 아일랜드 제조">
       <figure class="thumb"><img src="three-year-rule/assets/cover-3year.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 숙성</span>
@@ -366,7 +421,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="peat/" data-story-id="peat" data-topic="피트(Peat) — 왜 병원 소독약 냄새가 매력적일까" data-path="peat/">
+      <a class="story-card list-card" href="peat/" data-story-id="peat" data-topic="피트(Peat) — 왜 병원 소독약 냄새가 매력적일까" data-path="peat/" data-group="제조·과학" data-tags="피트 스모키 아일라">
       <figure class="thumb"><img src="peat/assets/cover-peat.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 피트</span>
@@ -375,7 +430,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="single-malt-vs-blended/" data-story-id="single-malt-vs-blended" data-topic="싱글 몰트 vs 블렌디드 — &#x27;싱글&#x27;은 통 하나라는 뜻이 아니다?" data-path="single-malt-vs-blended/">
+      <a class="story-card list-card" href="single-malt-vs-blended/" data-story-id="single-malt-vs-blended" data-topic="싱글 몰트 vs 블렌디드 — &#x27;싱글&#x27;은 통 하나라는 뜻이 아니다?" data-path="single-malt-vs-blended/" data-group="지역·종류" data-tags="제조 스코틀랜드 용어 역사">
       <figure class="thumb"><img src="single-malt-vs-blended/assets/cover-blender.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 용어</span>
@@ -384,7 +439,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="sherry-vs-bourbon/" data-story-id="sherry-vs-bourbon" data-topic="셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까" data-path="sherry-vs-bourbon/">
+      <a class="story-card list-card" href="sherry-vs-bourbon/" data-story-id="sherry-vs-bourbon" data-topic="셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까" data-path="sherry-vs-bourbon/" data-group="숙성·오크통" data-tags="숙성 오크통 색 제조">
       <figure class="thumb"><img src="sherry-vs-bourbon/assets/cover-casks.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 오크통</span>
@@ -393,7 +448,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="whisky-vs-whiskey/" data-story-id="whisky-vs-whiskey" data-topic="whisky vs whiskey — 왜 &#x27;e&#x27;가 붙고 빠질까" data-path="whisky-vs-whiskey/">
+      <a class="story-card list-card" href="whisky-vs-whiskey/" data-story-id="whisky-vs-whiskey" data-topic="whisky vs whiskey — 왜 &#x27;e&#x27;가 붙고 빠질까" data-path="whisky-vs-whiskey/" data-group="역사·문화" data-tags="어원 역사 용어 스코틀랜드 아일랜드">
       <figure class="thumb"><img src="whisky-vs-whiskey/assets/cover-e.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CULTURE · 어원</span>
@@ -402,7 +457,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="water-of-life/" data-story-id="water-of-life" data-topic="&#x27;생명의 물&#x27; 위스키 이름의 어원" data-path="water-of-life/">
+      <a class="story-card list-card" href="water-of-life/" data-story-id="water-of-life" data-topic="&#x27;생명의 물&#x27; 위스키 이름의 어원" data-path="water-of-life/" data-group="역사·문화" data-tags="어원 역사 용어 스코틀랜드">
       <figure class="thumb"><img src="water-of-life/assets/cover-friar.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CULTURE · 어원</span>
@@ -411,7 +466,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까" data-path="whisky-color/">
+      <a class="story-card list-card" href="whisky-color/" data-story-id="whisky-color" data-topic="위스키는 왜 투명하게 태어나 갈색이 될까" data-path="whisky-color/" data-group="숙성·오크통" data-tags="숙성 오크통 색 제조">
       <figure class="thumb"><img src="whisky-color/assets/cover-color.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 색</span>
@@ -420,7 +475,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="devils-cut/" data-story-id="devils-cut" data-topic="&#x27;악마의 몫&#x27;은 정말 사라진 것일까" data-path="devils-cut/">
+      <a class="story-card list-card" href="devils-cut/" data-story-id="devils-cut" data-topic="&#x27;악마의 몫&#x27;은 정말 사라진 것일까" data-path="devils-cut/" data-group="숙성·오크통" data-tags="숙성 오크통 증발">
       <figure class="thumb"><img src="devils-cut/assets/cover-devil.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 숙성</span>
@@ -429,7 +484,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
         <span class="go">읽으러 가기 →</span>
       </div>
       </a>
-      <a class="story-card list-card" href="ep07/" data-story-id="ep07" data-topic="&#x27;천사의 몫&#x27;은 정말 오래된 전통일까" data-path="ep07/">
+      <a class="story-card list-card" href="ep07/" data-story-id="ep07" data-topic="&#x27;천사의 몫&#x27;은 정말 오래된 전통일까" data-path="ep07/" data-group="숙성·오크통" data-tags="숙성 오크통 증발">
       <figure class="thumb"><img src="ep07/assets/cover-angel.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
       <div class="card-body">
         <span class="chip">CRAFT · 숙성</span>
@@ -439,6 +494,7 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
       </div>
       </a>
     </div>
+    <p class="filter-empty" data-filter-empty hidden>조건에 맞는 편이 없어요. <button type="button" class="filter-reset" data-filter-reset>검색·필터 지우기</button></p>
   </section>
 
   <p class="ai-disclosure">본문의 사진과 일러스트는 이해와 분위기를 돕기 위해 AI로 생성한 이미지입니다.</p>
@@ -532,6 +588,19 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
   var featuredEl = document.querySelector('[data-featured]');
   var listEl = document.querySelector('[data-story-list]');
   var FEATURED_COUNT = 3;
+  var filterBarEl = document.querySelector('[data-filter-bar]');
+  var filterResultEl = document.querySelector('[data-filter-result]');
+  var filterEmptyEl = document.querySelector('[data-filter-empty]');
+  var filterResetBtn = document.querySelector('[data-filter-reset]');
+  var searchFormEl = document.querySelector('[data-search-form]');
+  var searchInput = document.querySelector('[data-search-input]');
+  var searchStatusEl = document.querySelector('[data-search-status]');
+  var searchClearBtn = document.querySelector('[data-search-clear]');
+  var randomBtn = document.querySelector('[data-random-pick]');
+  var GROUP_ORDER = ['숙성·오크통', '제조·과학', '라벨·법규', '지역·종류', '역사·문화'];
+  var activeGroup = '';
+  var storyMeta = {};   // id -> { group, hay }
+  var storiesData = []; // stories.json 원래 순서
 
   function withUtm(href){
     var keys = Object.keys(utmParams);
@@ -573,6 +642,8 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
     a.href = withUtm(story.path);
     a.setAttribute('data-story-id', story.id);
     a.setAttribute('data-topic', story.title || '');
+    a.setAttribute('data-group', story.group || '');
+    if (story.tags && story.tags.length) a.setAttribute('data-tags', story.tags.join(' '));
     if (opts.isNew) {
       var nb = document.createElement('span');
       nb.className = 'new-badge'; nb.setAttribute('aria-hidden', 'true'); nb.textContent = 'NEW';
@@ -606,8 +677,116 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
     return a;
   }
 
+  function searchHay(s){
+    return [s.title || '', s.subtitle || '', s.eyebrow || '', s.group || '', (s.tags || []).join(' ')].join(' ').toLowerCase();
+  }
+
+  // stories.json을 못 불러오면 정적 카드의 글자에서 같은 정보를 모아 둠
+  function metaFromDom(){
+    if (!listEl) return;
+    var cards = listEl.querySelectorAll('.story-card');
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      var id = c.getAttribute('data-story-id');
+      if (!id || storyMeta[id]) continue;
+      var h3 = c.querySelector('h3'), sub = c.querySelector('.sub'), chip = c.querySelector('.chip');
+      storyMeta[id] = {
+        group: c.getAttribute('data-group') || '',
+        hay: [h3 ? h3.textContent : '', sub ? sub.textContent : '', chip ? chip.textContent : '', c.getAttribute('data-tags') || ''].join(' ').toLowerCase()
+      };
+    }
+  }
+
+  function buildFilterBar(){
+    if (!filterBarEl) return;
+    var counts = {}, order = GROUP_ORDER.slice(), total = 0;
+    Object.keys(storyMeta).forEach(function(id){
+      var g = storyMeta[id].group;
+      total++;
+      if (!g) return;
+      counts[g] = (counts[g] || 0) + 1;
+      if (order.indexOf(g) === -1) order.push(g);
+    });
+    var defs = [{ g: '', label: '전체', n: total }];
+    order.forEach(function(g){ if (counts[g]) defs.push({ g: g, label: g, n: counts[g] }); });
+    filterBarEl.innerHTML = '';
+    defs.forEach(function(d){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'fchip';
+      b.setAttribute('data-filter-group', d.g);
+      b.setAttribute('aria-pressed', d.g === activeGroup ? 'true' : 'false');
+      b.appendChild(document.createTextNode(d.label + ' '));
+      var n = document.createElement('span');
+      n.className = 'n';
+      n.textContent = '(' + d.n + ')';
+      b.appendChild(n);
+      filterBarEl.appendChild(b);
+    });
+  }
+
+  function syncFilterChips(){
+    if (!filterBarEl) return;
+    var chips = filterBarEl.querySelectorAll('.fchip');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute('aria-pressed', (chips[i].getAttribute('data-filter-group') || '') === activeGroup ? 'true' : 'false');
+    }
+  }
+
+  // 카테고리(AND) + 검색어(모든 낱말 포함)로 목록 카드를 바로 추림
+  function applyFilter(){
+    if (!listEl) return;
+    var q = searchInput ? searchInput.value : '';
+    var tokens = q.toLowerCase().split(/\s+/).filter(Boolean);
+    var cards = listEl.querySelectorAll('.story-card');
+    var shown = 0;
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      var id = c.getAttribute('data-story-id');
+      var m = storyMeta[id] || { group: c.getAttribute('data-group') || '', hay: (c.textContent || '').toLowerCase() };
+      var ok = (!activeGroup || m.group === activeGroup);
+      if (ok && tokens.length) {
+        var hay = m.hay || '';
+        var hayNs = hay.replace(/\s+/g, '');
+        for (var t = 0; t < tokens.length; t++) {
+          var tok = tokens[t];
+          if (hay.indexOf(tok) === -1 && hayNs.indexOf(tok.replace(/\s+/g, '')) === -1) { ok = false; break; }
+        }
+      }
+      if (ok) c.classList.remove('is-off'); else c.classList.add('is-off');
+      if (ok) shown++;
+    }
+    var total = cards.length;
+    if (filterResultEl) {
+      filterResultEl.textContent = (!activeGroup && !tokens.length) ? ('전체 ' + total + '편') : (total + '편 중 ' + shown + '편');
+    }
+    if (filterEmptyEl) filterEmptyEl.hidden = (shown !== 0);
+    if (searchStatusEl) {
+      searchStatusEl.textContent = tokens.length ? (shown ? '검색 결과 ' + shown + '편' : '검색 결과가 없어요') : '';
+    }
+    if (searchClearBtn) searchClearBtn.hidden = !q;
+  }
+
+  function jumpToList(){
+    var target = document.getElementById('all');
+    if (!target) return;
+    var y = target.getBoundingClientRect().top + (window.pageYOffset || 0) - 12;
+    try { window.scrollTo({ top: y, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, y); }
+    if (searchInput && document.activeElement === searchInput) { try { searchInput.blur(); } catch (e) {} }
+  }
+
+  function resetFilters(){
+    if (searchInput) searchInput.value = '';
+    activeGroup = '';
+    syncFilterChips();
+    applyFilter();
+  }
+
   function render(stories){
     var ordered = stories.slice().reverse(); // stories.json은 새 편이 끝에 붙으므로 최신순으로 뒤집기
+    storiesData = stories.slice();
+    storyMeta = {};
+    stories.forEach(function(s){ storyMeta[s.id] = { group: s.group || '', hay: searchHay(s) }; });
     var newest = ordered.slice(0, FEATURED_COUNT);
     var newIds = {};
     newest.forEach(function(s){ newIds[s.id] = true; });
@@ -621,19 +800,68 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
     }
     var counts = document.querySelectorAll('[data-count]');
     for (var i = 0; i < counts.length; i++) counts[i].textContent = String(ordered.length);
+    buildFilterBar();
+    applyFilter();
   }
 
-  // 정적 링크에도 utm_* 파라미터를 먼저 붙여 둡니다.
+  // 필터 칩·검색창·랜덤 버튼
+  if (filterBarEl) filterBarEl.addEventListener('click', function(ev){
+    var node = ev.target;
+    while (node && node !== filterBarEl && !(node.className && (' ' + node.className + ' ').indexOf(' fchip ') !== -1)) node = node.parentNode;
+    if (!node || node === filterBarEl) return;
+    var g = node.getAttribute('data-filter-group') || '';
+    activeGroup = (g === activeGroup) ? '' : g;
+    syncFilterChips();
+    applyFilter();
+  });
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('search', applyFilter);
+    searchInput.addEventListener('keydown', function(ev){
+      if (ev.key === 'Enter' || ev.keyCode === 13) { ev.preventDefault(); applyFilter(); jumpToList(); }
+    });
+  }
+  if (searchFormEl) searchFormEl.addEventListener('submit', function(ev){ ev.preventDefault(); applyFilter(); jumpToList(); });
+  if (searchClearBtn) searchClearBtn.addEventListener('click', function(){
+    if (!searchInput) return;
+    searchInput.value = '';
+    applyFilter();
+    try { searchInput.focus(); } catch (e) {}
+  });
+  if (filterResetBtn) filterResetBtn.addEventListener('click', function(){
+    resetFilters();
+    if (searchInput) { try { searchInput.focus(); } catch (e) {} }
+  });
+  if (randomBtn) randomBtn.addEventListener('click', function(){
+    if (storiesData.length) {
+      var s = storiesData[Math.floor(Math.random() * storiesData.length)];
+      track('random_pick', { to_ep: s.id || '' });
+      location.href = withUtm(s.path);
+      return;
+    }
+    var cards = listEl ? listEl.querySelectorAll('.story-card') : [];
+    if (!cards.length) return;
+    var c = cards[Math.floor(Math.random() * cards.length)];
+    track('random_pick', { to_ep: c.getAttribute('data-story-id') || '' });
+    location.href = c.href;
+  });
+
+  // 정적 목록에도 utm_* 파라미터를 먼저 붙여 둡니다.
   var staticCards = document.querySelectorAll('a.story-card[data-story-id]');
   for (var i = 0; i < staticCards.length; i++) {
     var p = staticCards[i].getAttribute('data-path');
     if (p) staticCards[i].href = withUtm(p);
   }
 
+  metaFromDom();
+  buildFilterBar();
+  applyFilter();
+
   if ((featuredEl || listEl) && window.fetch) {
     fetch('assets/stories.json', { cache: 'no-cache' })
       .then(function(res){ if (!res.ok) throw new Error('stories.json ' + res.status); return res.json(); })
       .then(function(data){
+        if (data && Array.isArray(data.groups) && data.groups.length) GROUP_ORDER = data.groups.slice();
         var stories = (data && Array.isArray(data.stories)) ? data.stories.filter(function(s){ return s && s.id && s.path; }) : [];
         if (stories.length) render(stories);
       })

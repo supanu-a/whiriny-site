@@ -42,6 +42,8 @@
   function pad2(n) { return n < 10 ? '0' + n : String(n); }
 
   var CSS = [
+    /* 글꼴 합성(faux-bold) 방지 + 매끄러운 렌더링 — 모든 페이지 공용 (굵기 합성만 막고 기울임 합성은 유지) */
+    'html{font-synthesis:style; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; text-rendering:optimizeLegibility}',
     /* 햄버거 버튼 (44×44px) — 버튼 정중앙(top + 22px)을 .masthead 위/아래 선의 한가운데에 맞춘다.
        · 개별 편: .masthead 18px~82.84px(높이 64.84px, 중심 50.42px) → top = 50.42 − 22 = 28.42px
        · 홈(검은 상단 띠): .masthead 16px~67.25px(높이 51.25px, 중심 41.625px) → top = 41.625 − 22 = 19.63px */
@@ -72,6 +74,14 @@
     '.whi-toc-close{flex:none; width:44px; height:44px; min-width:44px; min-height:44px; margin:0; padding:0; display:flex; align-items:center; justify-content:center; background:transparent; color:var(--paper,#f3ecdd); border:2.5px solid rgba(243,236,221,.65); border-radius:9px; font:400 28px/1 "Noto Sans KR",sans-serif; cursor:pointer; -webkit-appearance:none; appearance:none; -webkit-tap-highlight-color:transparent}',
     '.whi-toc-close:hover,.whi-toc-close:focus-visible{background:var(--paper,#f3ecdd); color:var(--ink,#141210); border-color:var(--paper,#f3ecdd); outline:none}',
     '.whi-toc-close:focus-visible{outline:2px solid var(--red,#d42a1f); outline-offset:2px}',
+    '.whi-toc-filters{flex:none; display:flex; flex-wrap:wrap; gap:6px; padding:10px 14px; background:var(--paper2,#f8f2e4); border-bottom:2px solid var(--ink,#141210)}',
+    '.whi-toc-filters[hidden]{display:none}',
+    '.whi-toc-chip{display:inline-flex; align-items:center; gap:4px; margin:0; padding:5px 9px 4px; background:var(--white,#fffdf8); color:var(--ink,#141210); border:2px solid var(--ink,#141210); border-radius:0; box-shadow:2px 2px 0 var(--ink,#141210); font:700 12.5px/1.25 "Noto Sans KR",sans-serif; letter-spacing:-.01em; white-space:nowrap; cursor:pointer; -webkit-appearance:none; appearance:none; -webkit-tap-highlight-color:transparent; font-synthesis:none}',
+    '.whi-toc-chip:hover,.whi-toc-chip:focus-visible{box-shadow:2px 2px 0 var(--red,#d42a1f); outline:none}',
+    '.whi-toc-chip:active{transform:translate(1px,1px); box-shadow:1px 1px 0 var(--ink,#141210)}',
+    '.whi-toc-chip[aria-pressed="true"]{background:var(--ink,#141210); color:var(--paper,#f3ecdd); box-shadow:2px 2px 0 var(--red,#d42a1f)}',
+    '.whi-fchip-n{font-size:11px; font-weight:700; opacity:.72; font-variant-numeric:tabular-nums}',
+    '.whi-toc-row[hidden]{display:none}',
     '.whi-toc-nav{flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; padding:0 0 8px}',
     '.whi-toc-list{list-style:none; margin:0; padding:12px 14px 0; display:grid; gap:8px}',
     '.whi-toc-row{margin:0; padding:0}',
@@ -180,6 +190,7 @@
       '</div>' +
       '<button type="button" class="whi-toc-close" aria-label="목차 닫기"><span aria-hidden="true">×</span></button>' +
     '</div>' +
+    '<div class="whi-toc-filters" id="whi-toc-filters" role="group" aria-label="주제별로 보기" hidden></div>' +
     '<nav class="whi-toc-nav" aria-label="전체 편 목차">' +
       '<ol class="whi-toc-list" id="whi-toc-list"></ol>' +
       '<p class="whi-toc-msg" data-toc-msg role="status" aria-live="polite">목차를 불러오는 중…</p>' +
@@ -195,10 +206,14 @@
   var countEl = drawer.querySelector('[data-toc-count]');
   var closeBtn = drawer.querySelector('.whi-toc-close');
   var navEl = drawer.querySelector('.whi-toc-nav');
+  var filtersEl = drawer.querySelector('#whi-toc-filters');
+  var tocActiveGroup = '';
+  var tocOrder = ['숙성·오크통', '제조·과학', '라벨·법규', '지역·종류', '역사·문화'];
 
   function makeLink(opts) {
     var li = document.createElement('li');
     li.className = 'whi-toc-row';
+    li.setAttribute('data-group', opts.group || '');
     var a = document.createElement('a');
     a.className = 'whi-toc-link' + (opts.className ? ' ' + opts.className : '');
     a.href = opts.href;
@@ -231,7 +246,7 @@
     return li;
   }
 
-  function render(stories) {
+  function render(stories, groups) {
     listEl.innerHTML = '';
     var isHome = (currentId === 'index' || currentId === '');
     listEl.appendChild(makeLink({
@@ -241,7 +256,8 @@
       num: '홈',
       title: '전체 목록 · 홈',
       subtitle: '최신 3편과 전체 ' + stories.length + '편 한눈에',
-      current: isHome
+      current: isHome,
+      group: ''
     }));
     stories.forEach(function (story, i) {
       listEl.appendChild(makeLink({
@@ -250,16 +266,64 @@
         num: pad2(i + 1),
         title: story.title || '',
         subtitle: story.subtitle || '',
-        current: story.id === currentId
+        current: story.id === currentId,
+        group: story.group || ''
       }));
     });
     countEl.textContent = '총 ' + stories.length + '편';
     if (railCountEl) railCountEl.textContent = String(stories.length);
-    msgEl.hidden = true; 
+    msgEl.hidden = true;
+    buildTocFilters(stories, groups);
+    applyTocFilter();
+  }
+
+  // 드로어 상단 주제 필터 칩 (홈 카테고리와 같은 묶음·같은 이름)
+  function buildTocFilters(stories, groups) {
+    if (!filtersEl) return;
+    if (Array.isArray(groups) && groups.length) tocOrder = groups.slice();
+    var counts = {}, order = tocOrder.slice();
+    stories.forEach(function (s) {
+      var g = s.group || '';
+      if (!g) return;
+      counts[g] = (counts[g] || 0) + 1;
+      if (order.indexOf(g) === -1) order.push(g);
+    });
+    var defs = [{ g: '', label: '전체', n: stories.length }];
+    order.forEach(function (g) { if (counts[g]) defs.push({ g: g, label: g, n: counts[g] }); });
+    filtersEl.innerHTML = '';
+    defs.forEach(function (d) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'whi-toc-chip';
+      b.setAttribute('data-toc-filter', d.g);
+      b.setAttribute('aria-pressed', d.g === tocActiveGroup ? 'true' : 'false');
+      b.appendChild(document.createTextNode(d.label + ' '));
+      var n = document.createElement('span');
+      n.className = 'whi-fchip-n';
+      n.textContent = '(' + d.n + ')';
+      b.appendChild(n);
+      filtersEl.appendChild(b);
+    });
+    filtersEl.hidden = defs.length < 2;
+  }
+
+  function applyTocFilter() {
+    if (!filtersEl) return;
+    var rows = listEl.querySelectorAll('.whi-toc-row');
+    for (var i = 0; i < rows.length; i++) {
+      var g = rows[i].getAttribute('data-group') || '';
+      var show = (!tocActiveGroup) || (g === tocActiveGroup);
+      if (show) rows[i].removeAttribute('hidden'); else rows[i].setAttribute('hidden', '');
+    }
+    var chips = filtersEl.querySelectorAll('.whi-toc-chip');
+    for (var j = 0; j < chips.length; j++) {
+      chips[j].setAttribute('aria-pressed', (chips[j].getAttribute('data-toc-filter') || '') === tocActiveGroup ? 'true' : 'false');
+    }
   }
 
   function showError() {
     listEl.innerHTML = '';
+    if (filtersEl) filtersEl.hidden = true;
     listEl.appendChild(makeLink({
       href: hrefFor(''),
       id: 'index',
@@ -373,6 +437,17 @@
       ev.preventDefault();
       close(true);
     }
+  });
+
+  // 드로어 필터 칩: 고른 주제의 편만 목록에 남긴다 (다시 누르면 전체)
+  if (filtersEl) filtersEl.addEventListener('click', function (ev) {
+    var node = ev.target;
+    while (node && node !== filtersEl && !(node.className && (' ' + node.className + ' ').indexOf(' whi-toc-chip ') !== -1)) node = node.parentNode;
+    if (!node || node === filtersEl) return;
+    var g = node.getAttribute('data-toc-filter') || '';
+    tocActiveGroup = (g === tocActiveGroup) ? '' : g;
+    applyTocFilter();
+    if (navEl) navEl.scrollTop = 0;
   });
 
   // ---- 데스크톱(>=1024px) 목차 레일: 이 글의 챕터 + 핵심 용어/참고 자료/이어 읽기 ----
@@ -509,7 +584,7 @@
           ? data.stories.filter(function (s) { return s && s.id && s.path; })
           : [];
         if (!stories.length) throw new Error('empty stories');
-        render(stories);
+        render(stories, data && data.groups);
         if (isOpen) scrollCurrentIntoView();
       })
       .catch(function () { showError(); });
