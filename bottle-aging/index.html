@@ -254,6 +254,7 @@ footer .red{color:var(--red)}
 .ba-mc{border:1px solid rgba(20,18,16,.32); background:var(--white); padding:12px 13px 11px}
 .ba-mc .v{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:31px; line-height:1.02; color:var(--red); letter-spacing:-.01em}
 .ba-mc .v small{font-family:"Noto Sans KR",sans-serif; font-weight:700; font-size:13px; color:var(--soft); margin-left:1px}
+.ba-mc .v.v-none{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.58; letter-spacing:-.02em}
 .ba-mc b{display:block; font-size:13px; margin:4px 0 1px}
 .ba-mc > span:not(.v){display:block; font-size:11.5px; line-height:1.5; color:var(--soft)}
 .ba-bar{height:8px; background:rgba(20,18,16,.1); border-radius:999px; margin:7px 0 0; overflow:hidden}
@@ -289,7 +290,7 @@ footer .red{color:var(--red)}
             <h2>핵심 3줄</h2>
             <ul>
               <li>병입하는 순간 오크통 숙성은 끝난다, 12년은 계속 12년</li>
-              <li>밀폐해도 2년 뒤 액체는 1.7% 줄고 도수는 0.7%p 올랐다</li>
+              <li>50mL 실험 2년, 액체 1.7% 줄고 도수 0.7%p 올랐다</li>
               <li>'올드보틀 이펙트'는 있지만 원인과 크기는 논쟁 중</li>
             </ul>
           </aside>
@@ -338,7 +339,7 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>02</span> 측정된 변화</p>
         <h2>닫아 둔 병도 조금씩 변한다</h2>
-        <p>2010년 Aylott·MacKenzie 연구는 밀폐된 50mL 블렌디드 스카치(43% ABV)를 20°C에서 24개월 두고 분석했습니다. 2년 뒤 액체 무게는 <span class="hl-r">1.7% 줄고</span> 도수는 <span class="hl-r">0.7%p 올랐습니다</span>. 물이 코르크를 통해 알코올보다 빨리 빠져나간 탓입니다. 연구팀은 밀폐된 위스키를 '매우 안정적'이라고 평가했습니다.</p>
+        <p>2010년 Aylott·MacKenzie 연구는 밀폐된 50mL 블렌디드 스카치(43% ABV)를 20°C에서 24개월 두고 분석했습니다. 2년 뒤 액체 무게는 <span class="hl-r">1.7% 줄고</span> 도수는 <span class="hl-r">0.7%p 올랐습니다</span>. 마개 접합부에서 물의 이동이 더 빨랐을 가능성이 있습니다. 연구팀은 밀폐된 위스키를 '매우 안정적'이라고 평가했습니다.</p>
         <p>아세트알데히드는 5~10% 늘었지만 메탄올·에틸아세테이트·고급 알코올은 거의 그대로였습니다. <span class="hl-b">큰 틀은 안정적</span>이고, 빛·온도·남은 공기·코르크 상태가 변수를 만듭니다.</p>
         <p>병을 연 뒤에는 이야기가 다릅니다. 공기와 닿고 윗공간이 넓어질수록 산화와 증발이 빨라집니다. 남은 술은 마개를 꽉 닫아 서늘하고 어두운 곳에 두는 편이 좋습니다.</p>
       </section>
@@ -352,7 +353,7 @@ footer .red{color:var(--red)}
           <div class="ba-mc"><span class="v">-1.7<small>%</small></span><b>액체 무게</b><span>1년 -0.9% → 2년 -1.7%</span><div class="ba-bar"><i style="width:85%"></i></div></div>
           <div class="ba-mc"><span class="v">+0.7<small>%p</small></span><b>알코올 도수</b><span>1년 +0.4%p → 2년 +0.7%p</span><div class="ba-bar"><i style="width:70%"></i></div></div>
           <div class="ba-mc"><span class="v">+5~10<small>%</small></span><b>아세트알데히드</b><span>산화로 조금 증가</span><div class="ba-bar"><i style="width:45%"></i></div></div>
-          <div class="ba-mc"><span class="v">0<small>%</small></span><b>메탄올·고급 알코올</b><span>거의 변화 없음</span><div class="ba-bar"><i style="width:4%"></i></div></div>
+          <div class="ba-mc"><span class="v v-none">변화 없음</span><b>메탄올·고급 알코올</b><span>측정 농도 변화 없음</span><div class="ba-bar"><i style="width:0"></i></div></div>
         </div>
         <figcaption>50mL·43% ABV·20°C 밀폐 시료(0·3·6·12·24개월 측정) 결과로, 모든 보관 조건에 일반화할 수 없습니다.</figcaption>
       </figure>
@@ -365,11 +366,11 @@ footer .red{color:var(--red)}
       <section class="chapter">
         <p class="section-label"><span>03</span> 올드보틀 이펙트</p>
         <h2>있다? 없다? — 아직 논쟁 중</h2>
-        <p>오래된 병에서 익은 과일·왁스·부드러운 질감이 느껴진다는 '올드보틀 이펙트'가 있습니다. 고도 에탄올이 산소를 붙잡아 산화는 느리고, <span class="hl-u">오히려 환원 쪽 변화</span>라는 해석도 있습니다. 왁스·말린 과일·부드러운 목넘김 같은 표현이 자주 등장합니다.</p>
+        <p>오래된 병에서 익은 과일·왁스·부드러운 질감이 느껴진다는 '올드보틀 이펙트'라는 말이 있습니다. 고도 에탄올이 산소를 붙잡아 산화는 느리고, <span class="hl-u">오히려 환원 쪽 변화</span>라는 해석도 있습니다. 왁스·말린 과일·부드러운 목넘김 같은 표현이 자주 등장합니다.</p>
         <p>하지만 옛 병과 오늘 병을 비교하면 보관 시간과 <span class="hl-b">생산 방식 차이</span>(피트·보리 품종·직화 증류·웜 탑·셰리 통 시즈닝)가 뒤섞입니다. 100여 년 얼음 속에 있던 섀클턴 원정대 위스키(1907년)도 가볍고 현대적인 스타일이었습니다. 옛 병과 오늘 병의 차이를 '병 속 세월' 하나로 돌리기 어려운 이유입니다. 그래서 "변화는 가능하지만 원인과 크기는 미확정"이 현재의 결론입니다.</p>
       </section>
 
-      <div class="facts"><div class="fact"><span class="num">12년</span><span class="lbl">병입 후에도 나이는 그대로</span><span class="desc">숙성 시계는 병입 순간 멈춘다</span></div><div class="fact"><span class="num">1.7%</span><span class="lbl">2년 뒤 액체 무게 감소</span><span class="desc">물이 코르크를 통해 먼저 빠져나간다</span></div><div class="fact"><span class="num">5~10%</span><span class="lbl">아세트알데히드 증가</span><span class="desc">50mL·43% ABV·20°C 실험 기준</span></div></div>
+      <div class="facts"><div class="fact"><span class="num">12년</span><span class="lbl">병입 후에도 나이는 그대로</span><span class="desc">숙성 시계는 병입 순간 멈춘다</span></div><div class="fact"><span class="num">1.7%</span><span class="lbl">2년 뒤 액체 무게 감소</span><span class="desc">마개 접합부 물 이동이 더 빨랐을 가능성</span></div><div class="fact"><span class="num">5~10%</span><span class="lbl">아세트알데히드 증가</span><span class="desc">50mL·43% ABV·20°C 실험 기준</span></div></div>
 
       <section class="closing" aria-label="오늘의 한 잔">
         <p class="kicker">TODAY'S SIP</p>
@@ -385,7 +386,7 @@ footer .red{color:var(--red)}
           <h2>이 글의 열쇠말</h2>
         </div>
         <div class="gloss">
-          <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>올드보틀 이펙트<i>Old Bottle Effect</i></b><p>장기 병 보관 뒤 향과 질감이 달라진다는 현상. 원인은 아직 논쟁 중이다.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>올드보틀 이펙트<i>Old Bottle Effect</i></b><p>장기 병 보관 뒤 향과 질감이 달라진다는 보고가 있는 현상. 원인과 크기는 아직 논쟁 중이다.</p></div>
           <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>코르크 밀폐<i>Closure</i></b><p>병을 막는 마개. 미량의 공기와 수분이 오가며 증발과 산화에 영향을 준다.</p></div>
           <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>아세트알데히드<i>Acetaldehyde</i></b><p>에탄올 산화의 첫 중간물질. 밀폐 보관 2년에 5~10% 증가했다.</p></div>
         </div>
@@ -401,6 +402,7 @@ footer .red{color:var(--red)}
         <li><a href="https://scotch-whisky.org.uk/discover-scotch/faqs/" target="_blank" rel="noopener" title="Scotch Whisky Association, “Scotch Whisky FAQs” — 병에서 숙성되지 않는다는 안내">SWA FAQs</a></li>
         <li><a href="https://www.legislation.gov.uk/uksi/2009/2890/regulation/12/made" target="_blank" rel="noopener" title="The Scotch Whisky Regulations 2009, reg. 12 — Maturation, age and distillation statements">SCR 2009, reg. 12</a></li>
         <li><a href="https://doi.org/10.1002/j.2050-0416.2010.tb00424.x" target="_blank" rel="noopener" title="Aylott &amp; MacKenzie (2010), J. Inst. Brew. 116(3) — Analytical Strategies to Confirm the Generic Authenticity of Scotch Whisky">Aylott &amp; MacKenzie 2010</a></li>
+        <li><a href="https://www.researchgate.net/publication/228460036_Analytical_Strategies_to_Confirm_the_Generic_Authenticity_of_Scotch_Whisky" target="_blank" rel="noopener" title="ResearchGate — Aylott &amp; MacKenzie (2010) 원논문 전문 페이지">Aylott &amp; MacKenzie 2010 (ResearchGate)</a></li>
         <li><a href="https://doi.org/10.1002/j.2050-0416.2011.tb00455.x" target="_blank" rel="noopener" title="Pryde et al. (2011), J. Inst. Brew. 117(2) — Sensory and Chemical Analysis of ‘Shackleton’s’ Mackinlay Scotch Whisky">Pryde et al. 2011</a></li>
         <li><a href="https://scotchwhisky.com/magazine/ask-the-professor/16942/does-whisky-change-in-an-unopened-bottle/" target="_blank" rel="noopener" title="The Whisky Professor, “Does whisky change in an unopened bottle?” (2017)">Whisky Professor 2017</a></li>
         <li><a href="https://unfiltered.smws.com/uk/08-2021/the-knowledge-old-bottle-effect.html" target="_blank" rel="noopener" title="SMWS Unfiltered (2021-08), “The Knowledge: Old bottle effect”">SMWS Unfiltered 2021</a></li>
