@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>라이 위스키란? — 호밀 51%, 미국과 캐나다가 다른 이유 · 위스키 인문학</title>
+<meta name="description" content="미국 라이 위스키는 27 CFR 5.143에 따라 발효 매시의 호밀 51% 이상, 160프루프 이하 증류, 새 탄화 오크통, 80프루프 이상 병입을 지킨 위스키입니다. 스트레이트 라이의 2년 숙성·첨가물 금지, 4년 미만 나이 표시, 그리고 호밀 최소 비율이 없는 캐나다 라이 기준까지 원문으로 비교했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="라이 위스키란? — 호밀 51%, 미국과 캐나다가 다른 이유 · 위스키 인문학">
+<meta property="og:description" content="호밀 51%가 가르는 미국 라이와 캐나다 라이">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/rye-whiskey/assets/cover-rye-whiskey.webp">
+<meta property="og:url" content="https://supanu-a.github.io/whiriny-site/rye-whiskey/">
+<link rel="canonical" href="https://supanu-a.github.io/whiriny-site/rye-whiskey/">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+/* 생성 이미지 안내 */
+.ai-disclosure{margin:26px 2px 0; padding-top:12px; border-top:1px dashed rgba(20,18,16,.3); font-size:12px; line-height:1.7; color:var(--soft); letter-spacing:.01em}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+.diag .card-grid{gap:10px}
+.diag .card{padding:13px 13px 12px}
+
+
+/* 그림 1 · 미국 라이의 조건 */
+.ry-top{display:flex; justify-content:center; gap:12px; margin:0 0 12px}
+.ry-m{display:flex; flex-direction:column; align-items:center; width:50%; max-width:200px; text-align:center}
+.ry-m img{display:block; width:116px; height:116px; border:1px solid rgba(20,18,16,.3); background:var(--paper)}
+.ry-m span{font-size:12px; font-weight:800; line-height:1.4; margin-top:2px}
+.ry-mash{display:flex; height:30px; margin:0 0 12px; border:1px solid rgba(20,18,16,.35); border-radius:999px; overflow:hidden; font-size:11.5px; font-weight:800; letter-spacing:-.01em}
+.ry-rye{width:51%; display:flex; align-items:center; justify-content:center; background:linear-gradient(90deg,#e7bd63,#c88f33); color:#241a08; white-space:nowrap}
+.ry-other{width:49%; display:flex; align-items:center; justify-content:center; background:var(--white); color:var(--soft); white-space:nowrap}
+.ry-ladder{display:grid; gap:7px; margin:0 0 12px}
+.ry-row{display:grid; grid-template-columns:96px minmax(0,1fr) 96px; gap:9px; align-items:center}
+.ry-row .lab{font-size:12px; font-weight:800; line-height:1.25}
+.ry-row .lab small{display:block; font-size:10px; font-weight:600; color:var(--soft)}
+.ry-track{position:relative; height:16px; background:var(--white); border-radius:999px; box-shadow:inset 0 0 0 1px rgba(20,18,16,.25); overflow:hidden}
+.ry-fill{position:absolute; top:0; bottom:0; left:0; border-radius:999px}
+.ry-fill.f1{width:80%; background:linear-gradient(90deg,#f0d08c,#d9a441)}
+.ry-fill.f2{width:62.5%; background:linear-gradient(90deg,#c98b55,#9a5a2e)}
+.ry-fill.f3{width:40%; background:linear-gradient(90deg,#7a4a30,#4b2d1c)}
+.ry-row .val{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:19px; color:var(--red); text-align:right; line-height:1.05; white-space:nowrap}
+.ry-row .val small{display:block; font-family:"Noto Sans KR",sans-serif; font-size:9.5px; font-weight:700; color:var(--soft); white-space:nowrap}
+.ry-rules{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+.ry-r{border:1px solid rgba(20,18,16,.32); background:var(--white); padding:9px 10px 8px}
+.ry-r b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:13.5px; line-height:1.3}
+.ry-r p{margin:3px 0 0; font-size:11px; line-height:1.5; color:var(--soft)}
+@media (max-width:480px){
+  .ry-rules{grid-template-columns:1fr}
+  .ry-row{grid-template-columns:74px minmax(0,1fr) 86px; gap:7px}
+  .ry-m img{width:98px; height:98px}
+  .ry-mash{font-size:10.5px}
+}
+
+/* 4열 비교표(미국 라이·스트레이트 라이·캐나다 라이) */
+.cmp-rye .cmp-head, .cmp-rye .cmp-row{grid-template-columns:106px minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}
+.cmp-rye .cmp-head > div, .cmp-rye .cmp-row > div{font-size:13px; padding:10px 9px}
+@media (max-width:640px){
+  .cmp-rye .cmp-head{display:none}
+  .cmp-rye .cmp-row{grid-template-columns:1fr}
+}
+
+/* v3: 핵심 3줄 박스를 표지(제목·부제목 바로 아래)에 둘 때 */
+.hero-copy .keybox{margin:22px 0 0}
+</style>
+</head>
+<body data-story-id="rye-whiskey">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CRAFT · 법규</p>
+          <h1>호밀이 51%,<br>그래야 라이 위스키</h1>
+          <p class="deck">라이 위스키란? — 미국 27 CFR 5.143과 캐나다 기준</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 3분</p>
+
+          <aside class="keybox">
+            <h2>핵심 3줄</h2>
+            <ul>
+              <li>미국 라이 위스키는 발효 매시의 호밀 51% 이상</li>
+              <li>160프루프 이하 증류, 새 탄화 오크통, 80프루프 이상</li>
+              <li>캐나다의 '라이'는 호밀 비율을 정하지 않는다</li>
+            </ul>
+          </aside>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cover-rye-whiskey.webp" width="864" height="1152" alt="어두운 오크 탁자 위에 크림색 빈 라벨의 호박색 라이 위스키 병과 황금빛 이삭이 달린 마른 호밀 단, 곡선진 탄화 오크 통조각, 작은 빈 테이스팅 잔이 놓여 있다" loading="eager" decoding="async">
+          <figcaption>버번의 옥수수를 호밀로 바꾸면 라이 위스키가 된다.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">버번의 옥수수를 호밀로 바꾸면 라이 위스키가 됩니다. 숫자 <span class="hl-u">51%</span> 하나가 버번과 라이를 가르고, 증류·오크통·병입 규칙은 거의 같습니다.</p>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 미국 기준</p>
+        <h2>호밀 51%, 나머지 49%는 자유</h2>
+        <p>미국 연방규정 27 CFR 5.143은 라이 위스키를 <span class="hl-r">발효 매시의 51% 이상이 호밀</span>인 위스키로 정의합니다. 증류 160프루프(80% ABV) 이하, 새로 태운 오크통에 125프루프(62.5% ABV) 이하로 담아야 하고, 병입 도수는 80프루프(40% ABV) 이상입니다.</p>
+        <p>중성주정은 넣을 수 없고, <span class="hl-b">일반 라이 위스키</span>는 무해한 착색·향료·블렌딩 재료가 허용됩니다. 버번은 이것도 금지되니, 규정 표의 '버번 제외'라는 한 줄이 둘을 갈라놓습니다.</p>
+      </section>
+
+      <figure class="diag diag-ry" aria-label="미국 라이 위스키의 법적 조건을 정리한 도식">
+        <div class="diag-head">
+          <p class="kicker">그림 1 · 미국 라이의 조건</p>
+          <p class="diag-title">호밀 51%에서 병입까지, 버번과 같은 뼈대</p>
+        </div>
+        <div class="ry-top">
+          <div class="ry-m"><img src="assets/mascot-rye-stalk.webp" width="512" height="512" alt="팔을 벌리고 웃는 귀여운 호밀 이삭 캐릭터" loading="lazy" decoding="async"><span>호밀 51% 이상</span></div>
+          <div class="ry-m"><img src="assets/mascot-rye-glass.webp" width="512" height="512" alt="호밀 이삭을 든 귀여운 위스키 잔 캐릭터" loading="lazy" decoding="async"><span>스트레이트는 첨가물 금지</span></div>
+        </div>
+        <div class="ry-mash" role="img" aria-label="발효 매시의 호밀 51% 이상, 다른 곡물 49% 이하">
+          <span class="ry-rye">호밀 51% 이상</span><span class="ry-other">다른 곡물 49% 이하</span>
+        </div>
+        <div class="ry-ladder">
+          <div class="ry-row"><span class="lab">증류<small>이하</small></span><div class="ry-track"><span class="ry-fill f1"></span></div><span class="val">160°<small>80% ABV</small></span></div>
+          <div class="ry-row"><span class="lab">통입<small>이하</small></span><div class="ry-track"><span class="ry-fill f2"></span></div><span class="val">125°<small>62.5% ABV</small></span></div>
+          <div class="ry-row"><span class="lab">병입<small>이상</small></span><div class="ry-track"><span class="ry-fill f3"></span></div><span class="val">80°<small>40% ABV</small></span></div>
+        </div>
+        <div class="ry-rules">
+          <div class="ry-r"><b>곡물</b><p>발효 매시의 호밀 51% 이상, 나머지는 자유</p></div>
+          <div class="ry-r"><b>오크통</b><p>새로 태운 오크통, 125프루프 이하로 입고</p></div>
+          <div class="ry-r"><b>라벨</b><p>4년 미만이면 가장 어린 원액의 나이 표시</p></div>
+        </div>
+        <figcaption>27 CFR 5.143 표 1 (2)·(5), 5.74(b). 2026-12-22 기준 현행 eCFR. 프루프는 미국식으로 도수(ABV)의 2배다.</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="assets/rye-whiskey-field.webp" width="864" height="1152" alt="해질녘 황금빛으로 익은 호밀밭, 이삭이 고개를 숙이고 바람에 흔들리며 뒤로 낡은 나무 울타리와 헛간이 흐릿하다" loading="lazy" decoding="async">
+        <figcaption>호밀은 이삭이 고개를 숙인다. 미국 라이는 이 호밀을 매시의 절반 넘게 써야 한다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 스트레이트</p>
+        <h2>'스트레이트 라이'가 더하는 세 가지</h2>
+        <p>라벨에 '스트레이트(Straight)'를 붙이면 조건이 빡빡해집니다. 새로 태운 오크통에서 <span class="hl-r">2년 이상</span> 숙성해야 하고, 중성주정과 색소·향료·블렌딩 재료를 <span class="hl-b">일절 넣지 못합니다</span>.</p>
+        <p>숙성이 4년에 못 미치면 나이를 적어야 합니다(27 CFR 5.74(b)). 일반 라이 위스키에는 법정 최소 숙성 기간이 없지만, '스트레이트'에는 2년이 생기고, 그 2년을 채워도 4년 전에는 라벨에 가장 어린 원액의 나이를 밝혀야 합니다.</p>
+      </section>
+
+      <section class="compare cmp-rye" aria-label="미국 라이·스트레이트 라이·캐나다 라이 비교">
+        <p class="kicker">한눈에 비교</p>
+        <h2>미국 라이 vs 스트레이트 라이 vs 캐나다 라이</h2>
+        <div class="cmp-grid">
+          <div class="cmp-head"><div>항목</div><div>미국 라이 위스키</div><div>스트레이트 라이</div><div>캐나다 라이 위스키</div></div>
+          <div class="cmp-row"><div class="k">곡물</div><div class="v" data-label="미국 라이 위스키"><strong>호밀 51% 이상</strong></div><div class="v" data-label="스트레이트 라이"><strong>호밀 51% 이상</strong></div><div class="v" data-label="캐나다 라이 위스키">곡물 매시, <strong>호밀 비율 없음</strong></div></div>
+          <div class="cmp-row"><div class="k">숙성</div><div class="v" data-label="미국 라이 위스키">새 탄화 오크통, 최소 기간 없음</div><div class="v" data-label="스트레이트 라이">새 탄화 오크통, <strong>2년 이상</strong></div><div class="v" data-label="캐나다 라이 위스키">스몰 우드(700L 이하), <strong>3년 이상</strong></div></div>
+          <div class="cmp-row"><div class="k">첨가물</div><div class="v" data-label="미국 라이 위스키">무해한 착색·향료·블렌딩 재료 허용</div><div class="v" data-label="스트레이트 라이"><strong>금지</strong></div><div class="v" data-label="캐나다 라이 위스키">플레이버링 허용</div></div>
+          <div class="cmp-row"><div class="k">병입 도수</div><div class="v" data-label="미국 라이 위스키">80프루프(40% ABV) 이상</div><div class="v" data-label="스트레이트 라이">80프루프(40% ABV) 이상</div><div class="v" data-label="캐나다 라이 위스키">40% ABV 이상</div></div>
+          <div class="cmp-row"><div class="k">나이 표시</div><div class="v" data-label="미국 라이 위스키">4년 미만이면 필수</div><div class="v" data-label="스트레이트 라이">4년 미만이면 필수</div><div class="v" data-label="캐나다 라이 위스키">스몰 우드 숙성 기간만</div></div>
+        </div>
+        <p class="note">※ 미국: 27 CFR 5.143 표 1 (2)·(5), 5.74(b). 캐나다: 식품 구성 기준(CFCS 제2권) 2.1.3(2024-12-18 시행, 이전 식품규정 B.02.020). '스몰 우드'는 700리터 이하 목통이다(B.02.002). 캐나다 기준의 'flavouring'은 허용되는 향료·가향을 뜻한다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/rye-whiskey-barrel.webp" width="864" height="1152" alt="새로 태운 오크통의 열린 입구 안쪽, 검게 그을린 나무면이 반짝이고 통 테두리 위에 호박색 위스키 한 잔이 놓여 있다" loading="lazy" decoding="async">
+        <figcaption>새로 태운 오크통 안쪽. 미국 라이와 스트레이트 라이는 모두 이 통에 담아야 한다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 캐나다</p>
+        <h2>캐나다의 '라이'는 호밀 비율을 약속하지 않는다</h2>
+        <p>캐나다 기준은 <span class="hl-b">캐나다 위스키·캐나다 라이 위스키·라이 위스키</span>를 한 묶음으로 다룹니다. 곡물 매시로 빚어 스몰 우드에서 3년 이상 숙성하고, 캐나다에서 매시·증류·숙성을 마치면 40% 이상으로 병입합니다.</p>
+        <p>이 기준 어디에도 <span class="hl-u">호밀 최소 비율은 없습니다</span>. 호밀을 넣은 위스키가 인기였던 역사 탓에 '라이'라는 별칭이 굳었다고 설명되지만, 라벨의 '라이'만으로 호밀 함량을 읽으면 안 됩니다. 같은 '라이'라도 미국은 51%부터, 캐나다는 0%부터입니다.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">51%</span><span class="lbl">미국 라이 호밀 최소 비율</span><span class="desc">발효 매시 기준</span></div><div class="fact"><span class="num">2년</span><span class="lbl">스트레이트 라이 최소 숙성</span><span class="desc">새 탄화 오크통에서</span></div><div class="fact"><span class="num">0%</span><span class="lbl">캐나다 '라이'의 호밀 최소 비율</span><span class="desc">현행 구성 기준에 규정 없음</span></div></div>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>같은 이름,<br>다른 법.</h2>
+        <p>병에 'Rye'가 보이면 <span class="hl-b">어느 나라 라벨인지부터</span> 확인하세요. 미국 라이는 호밀 51% 이상, 캐나다 라이는 호밀 비율 약속이 없습니다.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+
+      <section class="terms" aria-label="핵심 용어 3개">
+        <div class="terms-head">
+          <p class="kicker">핵심 용어 3개</p>
+          <h2>이 글의 열쇠말</h2>
+        </div>
+        <div class="gloss">
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>스트레이트 라이<i>Straight Rye Whiskey</i></b><p>호밀 51% 이상, 새 탄화 오크통 2년 이상, 첨가물 금지인 미국 라이 위스키.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>스몰 우드<i>Small wood</i></b><p>캐나다 식품규정상 용량 700리터 이하의 나무 통.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>매시빌<i>Mash bill</i></b><p>증류에 쓰는 곡물 배합. 미국은 발효 매시의 곡물 비율로 정한다.</p></div>
+        </div>
+      </section>
+    </article>
+
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
+      </div>
+      <ol>
+        <li><a href="https://www.ecfr.gov/current/title-27/section-5.143" target="_blank" rel="noopener" title="27 CFR 5.143 Whisky (eCFR, 2026-12-22 기준 현행)">27 CFR 5.143 (eCFR)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-27/section-5.74" target="_blank" rel="noopener" title="27 CFR 5.74 Statements of age, storage, and percentage">27 CFR 5.74 (eCFR)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-27/section-5.1" target="_blank" rel="noopener" title="27 CFR 5.1 Definitions">27 CFR 5.1 (eCFR)</a></li>
+        <li><a href="https://inspection.canada.ca/en/about-cfia/acts-and-regulations/list-acts-and-regulations/documents-incorporated-reference/canadian-food-compositional-standards-0" target="_blank" rel="noopener" title="CFIA, Canadian Food Compositional Standards, Volume 2 — 2.1.3 Canadian Whisky, Canadian Rye Whisky or Rye Whisky">CFIA Food Compositional Standards Vol.2 2.1.3</a></li>
+        <li><a href="https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._870/section-B.02.020.html" target="_blank" rel="noopener" title="Food and Drug Regulations, C.R.C., c. 870, s. B.02.020">FDR B.02.020 (Justice Laws)</a></li>
+        <li><a href="https://inspection.canada.ca/en/food-labels/labelling/industry/alcoholic-beverages" target="_blank" rel="noopener" title="CFIA, Labelling requirements for alcoholic beverages — age claims for whisky">CFIA — 술 라벨 표시 기준</a></li>
+        <li><a href="https://inspection.canada.ca/en/food-labels/labelling/summary-changes-compositional-standards/regulatory-references" target="_blank" rel="noopener" title="CFIA, Changes to regulatory references (2025-04-10)">CFIA — 기준 이전표 (2024-12-18)</a></li>
+        <li><a href="https://www.ttb.gov/system/files/images/pdfs/whisky-webinar.pdf" target="_blank" rel="noopener" title="TTB, Whisky Webinar (2018, PDF)">TTB Whisky Webinar 2018</a></li>
+      </ol>
+      <p class="extra">함께 본: <a href="../what-is-bourbon/">버번 위스키의 진짜 조건</a> · <a href="../bourbon-vs-scotch/">버번 vs 스카치</a> · <a href="../bottled-in-bond/">병입 보증(Bottled-in-Bond)</a></p>
+    </section>
+
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 궁금하다면</h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../what-is-bourbon/" data-story-id="what-is-bourbon" data-topic="버번 위스키의 진짜 조건 — 꼭 켄터키에서만 만들어야 할까?">버번 위스키의 진짜 조건 — 꼭 켄터키에서만 만들어야 할까?<small>옥수수 51%와 새 탄화 오크통</small></a>
+        <a class="topic" href="../bottled-in-bond/" data-story-id="bottled-in-bond" data-topic="병입 보증(Bottled-in-Bond)이란? — 100프루프, 4년, 한 증류소의 약속">병입 보증(Bottled-in-Bond)이란? — 100프루프, 4년, 한 증류소의 약속<small>4년 이상·100프루프의 국가 보증</small></a>
+        <a class="topic" href="../bourbon-vs-scotch/" data-story-id="bourbon-vs-scotch" data-topic="버번과 스카치는 완전히 다른 술 — 옥수수와 보리가 만든 맛의 결">버번과 스카치는 완전히 다른 술 — 옥수수와 보리가 만든 맛의 결<small>곡물과 오크통이 바꾸는 차이</small></a>
+      </div>
+    </section>
+  </main>
+
+  <p class="ai-disclosure">본문의 사진과 일러스트는 이해와 분위기를 돕기 위해 AI로 생성한 이미지입니다.</p>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'rye-whiskey';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+<script src="../assets/toc.js" defer></script>
+
+</body>
+</html>

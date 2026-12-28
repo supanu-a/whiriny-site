@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "groups": [
     "숙성·오크통",
@@ -92,7 +92,8 @@
         "ep07",
         "whisky-color",
         "devils-cut",
-        "prohibition"
+        "prohibition",
+        "what-is-scotch"
       ],
       "cover": "water-of-life/assets/cover-friar.webp"
     },
@@ -164,7 +165,8 @@
         "three-year-rule",
         "single-cask-vs-cask-strength",
         "scotch-regions",
-        "irish-whiskey"
+        "irish-whiskey",
+        "what-is-scotch"
       ],
       "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
@@ -213,7 +215,8 @@
         "nas-vs-age",
         "bourbon-vs-scotch",
         "japanese-whisky",
-        "bottle-aging"
+        "bottle-aging",
+        "what-is-scotch"
       ],
       "cover": "three-year-rule/assets/cover-3year.webp"
     },
@@ -305,7 +308,8 @@
         "single-malt-vs-blended",
         "water-of-life",
         "single-cask-vs-cask-strength",
-        "japanese-whisky"
+        "japanese-whisky",
+        "what-is-scotch"
       ],
       "cover": "scotch-regions/assets/coast-distillery.webp"
     },
@@ -330,7 +334,9 @@
         "nas-vs-age",
         "irish-whiskey",
         "what-is-bourbon",
-        "prohibition"
+        "prohibition",
+        "what-is-scotch",
+        "rye-whiskey"
       ],
       "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
     },
@@ -353,7 +359,8 @@
         "scotch-regions",
         "nas-vs-age",
         "whisky-vs-whiskey",
-        "what-is-bourbon"
+        "what-is-bourbon",
+        "what-is-scotch"
       ],
       "cover": "japanese-whisky/assets/cover-japanese-whisky.webp"
     },
@@ -419,7 +426,8 @@
         "bourbon-vs-scotch",
         "single-malt-vs-blended",
         "three-year-rule",
-        "prohibition"
+        "prohibition",
+        "what-is-scotch"
       ],
       "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
     },
@@ -484,7 +492,8 @@
         "what-is-bourbon",
         "bourbon-vs-scotch",
         "irish-whiskey",
-        "water-of-life"
+        "water-of-life",
+        "bottled-in-bond"
       ],
       "cover": "prohibition/assets/cover-prohibition.webp"
     },
@@ -506,9 +515,76 @@
         "sherry-vs-bourbon",
         "prohibition",
         "three-year-rule",
-        "japanese-whisky"
+        "japanese-whisky",
+        "rye-whiskey",
+        "bottled-in-bond"
       ],
       "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
+    },
+    {
+      "id": "what-is-scotch",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "스카치 위스키의 조건 — 스코틀랜드가 지키는 다섯 숫자",
+      "subtitle": "스카치라는 이름을 얻는 다섯 숫자",
+      "path": "what-is-scotch/",
+      "tags": [
+        "스카치",
+        "스코틀랜드",
+        "법규",
+        "역사"
+      ],
+      "related": [
+        "three-year-rule",
+        "scotch-regions",
+        "single-malt-vs-blended",
+        "bourbon-vs-scotch",
+        "what-is-bourbon"
+      ],
+      "cover": "what-is-scotch/assets/cover-what-is-scotch.webp"
+    },
+    {
+      "id": "rye-whiskey",
+      "eyebrow": "CRAFT · 법규",
+      "group": "지역·종류",
+      "title": "라이 위스키란? — 호밀 51%, 미국과 캐나다가 다른 이유",
+      "subtitle": "같은 '라이', 다른 법",
+      "path": "rye-whiskey/",
+      "tags": [
+        "라이",
+        "호밀",
+        "법규",
+        "미국",
+        "캐나다"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "bottled-in-bond",
+        "bourbon-vs-scotch",
+        "prohibition"
+      ],
+      "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
+    },
+    {
+      "id": "bottled-in-bond",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "병입 보증(Bottled-in-Bond)이란? — 100프루프, 4년, 한 증류소의 약속",
+      "subtitle": "라벨의 'Bottled in Bond'가 보증하는 것",
+      "path": "bottled-in-bond/",
+      "tags": [
+        "병입",
+        "법규",
+        "미국",
+        "역사"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "rye-whiskey",
+        "prohibition",
+        "three-year-rule"
+      ],
+      "cover": "bottled-in-bond/assets/cover-bottled-in-bond.webp"
     }
   ]
 }
