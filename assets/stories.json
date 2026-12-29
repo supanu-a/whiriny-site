@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "groups": [
     "숙성·오크통",
@@ -50,7 +50,8 @@
         "whisky-color",
         "water-of-life",
         "three-year-rule",
-        "bottle-aging"
+        "bottle-aging",
+        "cask-finish"
       ],
       "cover": "devils-cut/assets/cover-devil.webp"
     },
@@ -71,7 +72,8 @@
         "devils-cut",
         "ep07",
         "water-of-life",
-        "bottle-aging"
+        "bottle-aging",
+        "cask-finish"
       ],
       "cover": "whisky-color/assets/cover-color.webp"
     },
@@ -140,7 +142,8 @@
         "ep07",
         "three-year-rule",
         "bourbon-vs-scotch",
-        "what-is-bourbon"
+        "what-is-bourbon",
+        "cask-finish"
       ],
       "cover": "sherry-vs-bourbon/assets/cover-casks.webp"
     },
@@ -166,7 +169,9 @@
         "single-cask-vs-cask-strength",
         "scotch-regions",
         "irish-whiskey",
-        "what-is-scotch"
+        "what-is-scotch",
+        "cask-finish",
+        "canadian-whisky"
       ],
       "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
@@ -216,7 +221,9 @@
         "bourbon-vs-scotch",
         "japanese-whisky",
         "bottle-aging",
-        "what-is-scotch"
+        "what-is-scotch",
+        "canadian-whisky",
+        "cask-finish"
       ],
       "cover": "three-year-rule/assets/cover-3year.webp"
     },
@@ -284,7 +291,8 @@
         "nas-vs-age",
         "scotch-regions",
         "how-to-add-water",
-        "glencairn-vs-rocks-glass"
+        "glencairn-vs-rocks-glass",
+        "cask-finish"
       ],
       "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
     },
@@ -336,7 +344,9 @@
         "what-is-bourbon",
         "prohibition",
         "what-is-scotch",
-        "rye-whiskey"
+        "rye-whiskey",
+        "tennessee-whiskey",
+        "cask-finish"
       ],
       "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
     },
@@ -360,7 +370,8 @@
         "nas-vs-age",
         "whisky-vs-whiskey",
         "what-is-bourbon",
-        "what-is-scotch"
+        "what-is-scotch",
+        "cask-finish"
       ],
       "cover": "japanese-whisky/assets/cover-japanese-whisky.webp"
     },
@@ -427,7 +438,9 @@
         "single-malt-vs-blended",
         "three-year-rule",
         "prohibition",
-        "what-is-scotch"
+        "what-is-scotch",
+        "cask-finish",
+        "canadian-whisky"
       ],
       "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
     },
@@ -493,7 +506,8 @@
         "bourbon-vs-scotch",
         "irish-whiskey",
         "water-of-life",
-        "bottled-in-bond"
+        "bottled-in-bond",
+        "tennessee-whiskey"
       ],
       "cover": "prohibition/assets/cover-prohibition.webp"
     },
@@ -517,7 +531,9 @@
         "three-year-rule",
         "japanese-whisky",
         "rye-whiskey",
-        "bottled-in-bond"
+        "bottled-in-bond",
+        "tennessee-whiskey",
+        "cask-finish"
       ],
       "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
     },
@@ -539,7 +555,9 @@
         "scotch-regions",
         "single-malt-vs-blended",
         "bourbon-vs-scotch",
-        "what-is-bourbon"
+        "what-is-bourbon",
+        "cask-finish",
+        "canadian-whisky"
       ],
       "cover": "what-is-scotch/assets/cover-what-is-scotch.webp"
     },
@@ -561,7 +579,9 @@
         "what-is-bourbon",
         "bottled-in-bond",
         "bourbon-vs-scotch",
-        "prohibition"
+        "prohibition",
+        "tennessee-whiskey",
+        "canadian-whisky"
       ],
       "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
     },
@@ -582,9 +602,80 @@
         "what-is-bourbon",
         "rye-whiskey",
         "prohibition",
-        "three-year-rule"
+        "three-year-rule",
+        "tennessee-whiskey",
+        "cask-finish"
       ],
       "cover": "bottled-in-bond/assets/cover-bottled-in-bond.webp"
+    },
+    {
+      "id": "tennessee-whiskey",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "테네시 위스키와 링컨 카운티 공정 — 버번과 진짜 뭐가 다를까?",
+      "subtitle": "다른 건 숯 한 겹뿐",
+      "path": "tennessee-whiskey/",
+      "tags": [
+        "테네시",
+        "버번",
+        "링컨카운티",
+        "법규",
+        "미국"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "bourbon-vs-scotch",
+        "rye-whiskey",
+        "bottled-in-bond",
+        "prohibition"
+      ],
+      "cover": "tennessee-whiskey/assets/cover-tennessee-whiskey.webp"
+    },
+    {
+      "id": "canadian-whisky",
+      "eyebrow": "CRAFT · 법규",
+      "group": "지역·종류",
+      "title": "캐나디안 위스키 — 왜 ‘라이’라고 적혀 있어도 호밀이 적을까?",
+      "subtitle": "라이 이름표, 호밀은 필수가 아니다",
+      "path": "canadian-whisky/",
+      "tags": [
+        "캐나다",
+        "라이",
+        "법규",
+        "블렌딩",
+        "가향"
+      ],
+      "related": [
+        "rye-whiskey",
+        "what-is-bourbon",
+        "what-is-scotch",
+        "three-year-rule",
+        "single-malt-vs-blended"
+      ],
+      "cover": "canadian-whisky/assets/cover-canadian-whisky.webp"
+    },
+    {
+      "id": "cask-finish",
+      "eyebrow": "CRAFT · 숙성",
+      "group": "숙성·오크통",
+      "title": "캐스크 피니시(Cask Finish)란? — 숙성 끝에 잠깐 옮겨 담은 통의 마법",
+      "subtitle": "마지막 한 통이 향을 바꾼다",
+      "path": "cask-finish/",
+      "tags": [
+        "숙성",
+        "오크통",
+        "피니시",
+        "셰리",
+        "버번"
+      ],
+      "related": [
+        "sherry-vs-bourbon",
+        "whisky-color",
+        "devils-cut",
+        "what-is-scotch",
+        "what-is-bourbon"
+      ],
+      "cover": "cask-finish/assets/cover-cask-finish.webp"
     }
   ]
 }
