@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>위스키 다리(눈물)는 도수의 증거일까? — 잔벽을 오르는 표면장력 · 위스키 인문학</title>
+<meta name="description" content="위스키 다리(레그스·눈물)는 술이 잔벽을 타고 올라갔다 방울져 떨어지는 마랑고니 효과입니다. 에탄올이 먼저 증발해 표면장력이 올라가 술을 끌어올립니다. 1855년 톰슨의 관찰, 2015년 Scientific Reports 연구, 2022년 리뷰를 바탕으로 다리가 도수와 대략 비례할 뿐 나이·품질의 증거는 아니라는 점을 정리했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="위스키 다리(눈물)는 도수의 증거일까? — 잔벽을 오르는 표면장력 · 위스키 인문학">
+<meta property="og:description" content="다리는 내려오기 전에 먼저 올라간다 — 표면장력의 작은 드라마">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/whisky-legs-tears/assets/cover-whisky-legs-tears.webp">
+<meta property="og:url" content="https://supanu-a.github.io/whiriny-site/whisky-legs-tears/">
+<link rel="canonical" href="https://supanu-a.github.io/whiriny-site/whisky-legs-tears/">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+/* 생성 이미지 안내 */
+.ai-disclosure{margin:26px 2px 0; padding-top:12px; border-top:1px dashed rgba(20,18,16,.3); font-size:12px; line-height:1.7; color:var(--soft); letter-spacing:.01em}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+.diag .card-grid{gap:10px}
+.diag .card{padding:13px 13px 12px}
+
+
+/* 그림 1 · 위스키 다리 3단계 + 표면장력 */
+.lg-top{display:flex; justify-content:center; gap:12px; margin:0 0 12px}
+.lg-m{display:flex; flex-direction:column; align-items:center; width:50%; max-width:200px; text-align:center}
+.lg-m img{display:block; width:116px; height:116px; border:1px solid rgba(20,18,16,.3); background:var(--paper)}
+.lg-m span{font-size:12px; font-weight:800; line-height:1.4; margin-top:2px}
+.lg-flow{display:grid; grid-template-columns:1fr auto 1fr auto 1fr; align-items:stretch; gap:6px; margin:0 0 12px}
+.lg-step{display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; border:1px solid rgba(20,18,16,.32); background:var(--white); padding:9px 6px; font-size:12px; line-height:1.4; font-weight:700}
+.lg-step b{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:18px; color:var(--red); line-height:1; margin-bottom:4px}
+.lg-step.hi{border-color:var(--red); background:#fdf3e6}
+.lg-arrow{align-self:center; font-family:"Cormorant Garamond",Georgia,serif; font-size:20px; color:var(--red); line-height:1}
+.lg-bars{display:grid; gap:6px; margin:0 0 4px}
+.lg-bar{display:grid; grid-template-columns:92px minmax(0,1fr) 46px; gap:8px; align-items:center; font-size:11.5px; font-weight:800; line-height:1.2}
+.lg-lab{white-space:nowrap}
+.lg-track{display:block; height:14px; border-radius:999px; background:var(--white); box-shadow:inset 0 0 0 1px rgba(20,18,16,.25); overflow:hidden}
+.lg-fill{display:block; height:100%; background:linear-gradient(90deg,#f0d08c,#d9a441)}
+.lg-fill.w1{width:100%}
+.lg-fill.w2{width:41%}
+.lg-fill.w3{width:30%}
+.lg-val{text-align:right; color:var(--red)}
+@media (max-width:480px){
+  .lg-m img{width:98px; height:98px}
+  .lg-flow{grid-template-columns:1fr; gap:4px}
+  .lg-arrow{transform:rotate(90deg); justify-self:center}
+  .lg-bar{grid-template-columns:84px minmax(0,1fr) 40px}
+}
+
+/* v3: 핵심 3줄 박스를 표지(제목·부제목 바로 아래)에 둘 때 */
+.hero-copy .keybox{margin:22px 0 0}
+</style>
+</head>
+<body data-story-id="whisky-legs-tears">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../">위스키 인문학</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CRAFT · 테이스팅</p>
+          <h1>다리는 내려오기 전에<br>먼저 올라간다</h1>
+          <p class="deck">위스키 다리(레그스)와 눈물(티어스) — 잔벽을 오르는 표면장력</p>
+          <p class="byline">글 <b>위린이</b> · 읽는 시간 약 3분</p>
+
+          <aside class="keybox">
+            <h2>핵심 3줄</h2>
+            <ul>
+              <li>위스키 다리는 술이 잔벽을 타고 올라갔다 떨어지는 것</li>
+              <li>에탄올이 먼저 증발해 생긴 표면장력 차이가 끌어올린다</li>
+              <li>도수와 대충 비례할 뿐, 나이·품질의 증거는 아니다</li>
+            </ul>
+          </aside>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cover-whisky-legs-tears.webp" width="864" height="1152" alt="어두운 오크 탁자 위, 창 빛을 받은 튤립형 시음잔 안 앰버빛 위스키 위쪽 잔벽에 작은 술방울들과 줄이 맺혀 있고 옆에 빈 잔이 놓여 있다" loading="eager" decoding="async">
+          <figcaption>잔벽의 얇은 술막이 다리의 시작이다.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">잔을 돌리면 잔벽에 맺힌 술방울이 줄을 지어 흘러내립니다. '다리가 굵고 느리면 숙성된 좋은 술'이라는 말이 있지만, 물리학자들이 보는 이 현상은 조금 다릅니다. 술은 내려오기 전에 <span class="hl-b">먼저 위로 올라갑니다</span>.</p>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> 올라가는 힘</p>
+        <h2>먼저 올라간다, 마랑고니 효과</h2>
+        <p>1855년 영국 물리학자 제임스 톰슨은 와인 잔 벽에서 술이 이슬처럼 모였다가 방울져 떨어지는 움직임을 논문으로 남겼습니다. 15년 뒤 이탈리아 물리학자 카를로 마랑고니의 이름이 이 현상에 붙었습니다.</p>
+        <p>잔벽에 남은 얇은 술막에서는 에탄올이 물보다 빨리 증발합니다(20°C에서 증기압이 물의 <span class="hl-r">약 2.5배</span>). 에탄올이 빠진 막은 물에 가까워져 표면장력이 올라가고, 물의 표면장력은 에탄올의 세 배가 넘습니다. 표면장력이 높은 막이 낮은 본체의 술을 끌어당겨 술이 잔벽을 타고 오릅니다. 막이 무거워지면 방울져 떨어지고요.</p>
+      </section>
+
+      <figure class="diag diag-lg" aria-label="위스키 다리가 생기는 세 단계와 표면장력 차이를 정리한 도식">
+        <div class="diag-head">
+          <p class="kicker">그림 1 · 눈물의 순환</p>
+          <p class="diag-title">올라가고, 맺히고, 떨어지는 세 단계</p>
+        </div>
+        <div class="lg-top">
+          <div class="lg-m"><img src="assets/mascot-tears-glass.webp" width="512" height="512" alt="손수건으로 눈물을 닦는 귀여운 위스키 잔 캐릭터" loading="lazy" decoding="async"><span>우는 잔</span></div>
+          <div class="lg-m"><img src="assets/mascot-ethanol-drop.webp" width="512" height="512" alt="작은 날개를 달고 위로 떠오르는 귀여운 에탄올 방울 캐릭터" loading="lazy" decoding="async"><span>떠나는 에탄올</span></div>
+        </div>
+        <div class="lg-flow">
+          <div class="lg-step"><b>01</b><span>잔벽에<br>얇은 술막</span></div>
+          <div class="lg-arrow" aria-hidden="true">→</div>
+          <div class="lg-step hi"><b>02</b><span>에탄올 증발<br>표면장력 ↑</span></div>
+          <div class="lg-arrow" aria-hidden="true">→</div>
+          <div class="lg-step"><b>03</b><span>올라온 술이<br>방울져 낙하</span></div>
+        </div>
+        <div class="lg-bars" aria-label="표면장력 비교">
+          <div class="lg-bar"><span class="lg-lab">물</span><span class="lg-track"><span class="lg-fill w1"></span></span><span class="lg-val">73</span></div>
+          <div class="lg-bar"><span class="lg-lab">40% 위스키</span><span class="lg-track"><span class="lg-fill w2"></span></span><span class="lg-val">약 30</span></div>
+          <div class="lg-bar"><span class="lg-lab">에탄올</span><span class="lg-track"><span class="lg-fill w3"></span></span><span class="lg-val">22</span></div>
+        </div>
+        <figcaption>표면장력(mN/m, 20~25°C 문헌값). 잔을 덮으면 증발이 멈춰 다리도 멈춘다. 잔 모양·세척제·습도·온도도 다리를 바꾼다.</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="assets/whisky-legs-tears-swirl.webp" width="864" height="1152" alt="살짝 기울인 튤립형 위스키 잔 안쪽 벽에 얇은 앰버빛 술막이 코팅되고 작은 방울들이 맺혀 흘러내린다" loading="lazy" decoding="async">
+        <figcaption>잔을 돌려 남은 술막에서 에탄올이 빠져나가면 표면장력이 올라간다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> 도수와 나이</p>
+        <h2>도수는 보이지만, 나이는 안 보인다</h2>
+        <p>다리는 에탄올이 있을 때만 생깁니다. 물만, 순수 에탄올만으로는 잘 만들어지지 않고 40% 안팎의 혼합물에서 뚜렷합니다. 물과 에탄올을 섞으면 <span class="hl-b">40% 부근에서 점도가 가장 높아지기도 합니다</span>(물 1.0, 에탄올 1.1, 40% 약 2.9mPa·s). 2015년 연구는 에탄올이 증발하며 식는 냉각 효과까지 흐름에 기여한다고 봤습니다. 그래서 다리의 굵기와 속도는 도수와 대략 비례합니다.</p>
+        <p>하지만 나이·바디·품질의 증거로 쓰기엔 근거가 약합니다. 2022년 유체역학 리뷰는 다리가 더 뚜렷하다고 더 달거나 좋은 술이라는 뜻은 아니며 <span class="hl-u">순수한 물리 현상</span>이라고 정리했습니다. 잔 모양, 세척제 잔여물, 습도, 온도에 따라 같은 술도 다리가 달라집니다.</p>
+      </section>
+
+      <section class="compare" aria-label="위스키 다리에 대한 흔한 말과 실제 비교">
+        <p class="kicker">한눈에 비교</p>
+        <h2>다리에 대해 흔히 말하는 것 vs 실제</h2>
+        <div class="cmp-grid">
+          <div class="cmp-head"><div>항목</div><div>흔한 말</div><div>실제</div></div>
+          <div class="cmp-row"><div class="k">도수</div><div class="v" data-label="흔한 말">도수가 높으면 다리가 굵다</div><div class="v" data-label="실제"><strong>대체로 큰 경향</strong>. 40%와 60%를 나란히 부으면 차이가 보인다</div></div>
+          <div class="cmp-row"><div class="k">숙성·바디</div><div class="v" data-label="흔한 말">천천히 흐르면 좋은 술</div><div class="v" data-label="실제">근거 약함. 오크 추출물 몇백 mg/L로 점도가 뚜렷이 바뀌지 않는다</div></div>
+          <div class="cmp-row"><div class="k">단맛</div><div class="v" data-label="흔한 말">다리가 많으면 단맛</div><div class="v" data-label="실제">글리세롤은 증류로 넘어오지 않는다. 단맛과 별개</div></div>
+          <div class="cmp-row"><div class="k">잔을 덮으면</div><div class="v" data-label="흔한 말">그래도 다리가 생긴다</div><div class="v" data-label="실제">아니다. 증발이 멈추면 마랑고니 흐름도 멈춘다</div></div>
+        </div>
+        <p class="note">※ Thomson 1855, Venerus &amp; Nieto Simavilla 2015(Sci Rep), Mathijssen et al. 2022 리뷰. 점도·표면장력 수치는 20~25°C 문헌값의 참고치다.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="assets/whisky-legs-tears-light.webp" width="864" height="1152" alt="위스키 잔 안쪽 벽을 타고 흘러내리는 앰버빛 술방울들이 따뜻한 창빛을 받아 반짝이고 아래 술 표면은 부드럽게 흐릿하다" loading="lazy" decoding="async">
+        <figcaption>방울이 떨어지는 속도는 점도와 두께에 좌우된다. 도수·잔·환경이 함께 만드는 결과다.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> 읽는 법</p>
+        <h2>그럼 다리로 뭘 할 수 있나</h2>
+        <p>한 줄로 정리하면 이렇습니다. <span class="hl-b">같은 잔, 같은 방, 같은 온도에서 두 잔을 나란히</span> 놓고 보면 도수 차이는 대략 눈에 들어옵니다. 하지만 어제 다른 바에서 마신 잔과 비교하거나, 다리만 보고 연수를 짐작하는 건 의미가 없습니다.</p>
+        <p>와인에서 다리를 '글리세롤의 증거'로 읽는 이야기도 있지만, 글리세롤은 끓는점이 <span class="hl-r">약 290°C</span>라 증류기를 거쳐 위스키로 넘어오지 않습니다. 한 칼럼니스트는 같은 45% 보드카와 버번의 다리가 거의 같았다고 적기도 했습니다. 다리는 도수 쪽 힌트로만 남겨 두고, 나이는 라벨에서 읽읍시다.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">1855</span><span class="lbl">다리 현상 첫 논문</span><span class="desc">제임스 톰슨, Phil. Mag.</span></div><div class="fact"><span class="num">2.5배</span><span class="lbl">에탄올 증기압(20°C)</span><span class="desc">물보다 빨리 증발한다</span></div><div class="fact"><span class="num">2.9</span><span class="lbl">40% 혼합물 점도(mPa·s)</span><span class="desc">물 1.0·에탄올 1.1의 약 2.5배</span></div></div>
+
+      <section class="closing" aria-label="오늘의 한 잔">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>다리는<br>도수 쪽 이야기다</h2>
+        <p>다리는 예쁘지만, 나이나 품질을 알려 주는 계기는 아닙니다. 잔을 돌려 향을 깨우는 건 좋아도, 다리를 읽어 술을 판단하지는 말아요.</p>
+        <button type="button" class="btnlike" data-copy-link>링크 복사</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>위린이</span></p>
+      </section>
+
+      <section class="terms" aria-label="핵심 용어 3개">
+        <div class="terms-head">
+          <p class="kicker">핵심 용어 3개</p>
+          <h2>이 글의 열쇠말</h2>
+        </div>
+        <div class="gloss">
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>다리(레그스)<i>Legs</i></b><p>잔벽을 따라 올라갔다 방울져 떨어지는 술. 마랑고니 흐름의 결과다.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>마랑고니 효과<i>Marangoni Effect</i></b><p>표면장력 차이가 액체를 표면장력이 높은 쪽으로 끌어당기는 현상.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>증기압<i>Vapor Pressure</i></b><p>같은 온도에서 액체가 증기로 되려는 압력. 20°C에서 에탄올이 물의 약 2.5배다.</p></div>
+        </div>
+      </section>
+    </article>
+
+    <section class="sources" aria-label="참고 자료">
+      <div class="sources-head">
+        <p class="kicker">참고 자료</p>
+        <h2>함께 확인한 출처</h2>
+      </div>
+      <ol>
+        <li><a href="https://doi.org/10.1080/14786445508641982" target="_blank" rel="noopener" title="James C. Thomson 1855, Philosophical Magazine 10(67):330–333">Thomson 1855 — 와인 표면에서 관찰되는 이상한 움직임 (DOI)</a></li>
+        <li><a href="https://www.nature.com/articles/srep16162" target="_blank" rel="noopener" title="Venerus &amp; Nieto Simavilla 2015, Scientific Reports 5:16162 — Tears of wine: new insights on an old phenomenon">Venerus &amp; Nieto Simavilla 2015, Sci Rep — 눈물 현상의 재검토</a></li>
+        <li><a href="https://arxiv.org/abs/2201.12128" target="_blank" rel="noopener" title="Mathijssen et al. 2022 — Culinary fluid mechanics and other currents in food science">Mathijssen et al. 2022 — 요리 유체역학 리뷰 (arXiv)</a></li>
+        <li><a href="https://doi.org/10.1016/j.cis.2018.05.001" target="_blank" rel="noopener" title="Nikolov, Wasan, Lee 2018, Advances in Colloid and Interface Science — Tears of wine: The dance of the droplets">Nikolov et al. 2018 — 눈물 방울의 춤 (DOI)</a></li>
+        <li><a href="https://hdl.handle.net/2013/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/352860" target="_blank" rel="noopener" title="Parimalanathan, Rednikov, Colinet 2022 — Tears of Wine in strong alcoholic beverages">Parimalanathan et al. 2022 — 독한 술의 눈물 (ULB)</a></li>
+        <li><a href="https://doi.org/10.36961/si10420" target="_blank" rel="noopener" title="Kadlec, Henke, Bubník 2010, Sugar Industry — Properties of ethanol and ethanol-water solutions">Kadlec et al. 2010 — 에탄올·물 혼합물 물성 표 (DOI)</a></li>
+        <li><a href="https://catalogimages.wiley.com/images/db/pdf/9781118627808.excerpt.pdf" target="_blank" rel="noopener" title="Waterhouse, Sacks, Jeffery 2016, Understanding Wine Chemistry — Table 1.2">Waterhouse et al. 2016 — 와인 화학 1장 물성표 (PDF)</a></li>
+        <li><a href="https://thewhiskeywash.com/lifestyle/whiskeys-legs-matter/" target="_blank" rel="noopener" title="The Whiskey Wash 2017 — Do Whiskey's Legs Matter?">The Whiskey Wash 2017 — 위스키 다리가 중요할까</a></li>
+      </ol>
+      <p class="extra">함께 본: <a href="../glencairn-vs-rocks-glass/">위스키 잔의 과학</a> · <a href="../how-to-add-water/">위스키에 물 한 방울</a> · <a href="../chill-filtration/">냉각 여과란?</a></p>
+    </section>
+
+    <section class="next" aria-label="다음에 읽을 이야기">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">다음에 읽을 이야기</p>
+        <h2>이어서 궁금하다면</h2>
+      </div>
+      <div class="topics" data-related-list>
+        <a class="topic" href="../glencairn-vs-rocks-glass/" data-story-id="glencairn-vs-rocks-glass" data-topic="위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?">위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?<small>모양이 향의 길을 만든다</small></a>
+        <a class="topic" href="../how-to-add-water/" data-story-id="how-to-add-water" data-topic="위스키에 물 한 방울 — 정말 맛이 달라질까?">위스키에 물 한 방울 — 정말 맛이 달라질까?<small>에탄올과 향 분자의 자리</small></a>
+        <a class="topic" href="../chill-filtration/" data-story-id="chill-filtration" data-topic="냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까?">냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까?<small>온도가 바꾸는 용해도</small></a>
+      </div>
+    </section>
+  </main>
+
+  <p class="ai-disclosure">본문의 사진과 일러스트는 이해와 분위기를 돕기 위해 AI로 생성한 이미지입니다.</p>
+
+  <footer><span>위스키 인문학</span><span>@whi_riny · <span class="red">위린이</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // 인스타 유입: utm_source=instagram 이면 이번 방문 동안 기억해 두고 이벤트에 같이 붙여요.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'whisky-legs-tears';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[측정 대기 · GA4 ID 없음]', name, data); }
+  }
+  // 공용 연관 추천(assets/related.js)이 next_topic_click 을 부를 때 씁니다.
+  window.whiTrack = track;
+
+  // 70% 스크롤: 처음 넘을 때 한 번만
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // 링크 복사 버튼
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // 공유용 주소: utm_* 파라미터만 뺍니다 (페이지 자체 주소·측정은 그대로)
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('링크를 복사했어요!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('링크를 복사했어요!');
+            else showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('링크를 복사했어요!');
+      } else {
+        showCopyStatus('복사가 막혀 있어요. 주소창의 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../assets/related.js" defer></script>
+<script src="../assets/toc.js" defer></script>
+
+</body>
+</html>

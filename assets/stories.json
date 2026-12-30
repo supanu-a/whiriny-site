@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "groups": [
     "숙성·오크통",
@@ -29,7 +29,8 @@
         "three-year-rule",
         "nas-vs-age",
         "how-to-add-water",
-        "bottle-aging"
+        "bottle-aging",
+        "barrel-char-vs-toast"
       ],
       "cover": "ep07/assets/cover-angel.webp"
     },
@@ -51,7 +52,8 @@
         "water-of-life",
         "three-year-rule",
         "bottle-aging",
-        "cask-finish"
+        "cask-finish",
+        "barrel-char-vs-toast"
       ],
       "cover": "devils-cut/assets/cover-devil.webp"
     },
@@ -73,7 +75,8 @@
         "ep07",
         "water-of-life",
         "bottle-aging",
-        "cask-finish"
+        "cask-finish",
+        "barrel-char-vs-toast"
       ],
       "cover": "whisky-color/assets/cover-color.webp"
     },
@@ -95,7 +98,8 @@
         "whisky-color",
         "devils-cut",
         "prohibition",
-        "what-is-scotch"
+        "what-is-scotch",
+        "old-fashioned-history"
       ],
       "cover": "water-of-life/assets/cover-friar.webp"
     },
@@ -119,7 +123,8 @@
         "ep07",
         "bourbon-vs-scotch",
         "japanese-whisky",
-        "irish-whiskey"
+        "irish-whiskey",
+        "old-fashioned-history"
       ],
       "cover": "whisky-vs-whiskey/assets/cover-e.webp"
     },
@@ -143,7 +148,8 @@
         "three-year-rule",
         "bourbon-vs-scotch",
         "what-is-bourbon",
-        "cask-finish"
+        "cask-finish",
+        "barrel-char-vs-toast"
       ],
       "cover": "sherry-vs-bourbon/assets/cover-casks.webp"
     },
@@ -193,7 +199,8 @@
         "whisky-color",
         "scotch-regions",
         "how-to-add-water",
-        "glencairn-vs-rocks-glass"
+        "glencairn-vs-rocks-glass",
+        "barrel-char-vs-toast"
       ],
       "cover": "peat/assets/cover-peat.webp"
     },
@@ -223,7 +230,8 @@
         "bottle-aging",
         "what-is-scotch",
         "canadian-whisky",
-        "cask-finish"
+        "cask-finish",
+        "barrel-char-vs-toast"
       ],
       "cover": "three-year-rule/assets/cover-3year.webp"
     },
@@ -247,7 +255,8 @@
         "single-cask-vs-cask-strength",
         "how-to-add-water",
         "ice-ball-vs-crushed",
-        "bottle-aging"
+        "bottle-aging",
+        "whisky-legs-tears"
       ],
       "cover": "chill-filtration/assets/cover-cloud.webp"
     },
@@ -292,7 +301,8 @@
         "scotch-regions",
         "how-to-add-water",
         "glencairn-vs-rocks-glass",
-        "cask-finish"
+        "cask-finish",
+        "whisky-legs-tears"
       ],
       "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
     },
@@ -394,7 +404,9 @@
         "peat",
         "ep07",
         "ice-ball-vs-crushed",
-        "glencairn-vs-rocks-glass"
+        "glencairn-vs-rocks-glass",
+        "whisky-legs-tears",
+        "old-fashioned-history"
       ],
       "cover": "how-to-add-water/assets/cover-how-to-add-water.webp"
     },
@@ -414,7 +426,8 @@
       "related": [
         "how-to-add-water",
         "chill-filtration",
-        "glencairn-vs-rocks-glass"
+        "glencairn-vs-rocks-glass",
+        "whisky-legs-tears"
       ],
       "cover": "ice-ball-vs-crushed/assets/cover-ice-ball-vs-crushed.webp"
     },
@@ -461,7 +474,8 @@
         "how-to-add-water",
         "peat",
         "single-cask-vs-cask-strength",
-        "ice-ball-vs-crushed"
+        "ice-ball-vs-crushed",
+        "whisky-legs-tears"
       ],
       "cover": "glencairn-vs-rocks-glass/assets/cover-glencairn-vs-rocks-glass.webp"
     },
@@ -507,7 +521,8 @@
         "irish-whiskey",
         "water-of-life",
         "bottled-in-bond",
-        "tennessee-whiskey"
+        "tennessee-whiskey",
+        "old-fashioned-history"
       ],
       "cover": "prohibition/assets/cover-prohibition.webp"
     },
@@ -533,7 +548,9 @@
         "rye-whiskey",
         "bottled-in-bond",
         "tennessee-whiskey",
-        "cask-finish"
+        "cask-finish",
+        "barrel-char-vs-toast",
+        "old-fashioned-history"
       ],
       "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
     },
@@ -581,7 +598,8 @@
         "bourbon-vs-scotch",
         "prohibition",
         "tennessee-whiskey",
-        "canadian-whisky"
+        "canadian-whisky",
+        "old-fashioned-history"
       ],
       "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
     },
@@ -604,7 +622,8 @@
         "prohibition",
         "three-year-rule",
         "tennessee-whiskey",
-        "cask-finish"
+        "cask-finish",
+        "old-fashioned-history"
       ],
       "cover": "bottled-in-bond/assets/cover-bottled-in-bond.webp"
     },
@@ -627,7 +646,8 @@
         "bourbon-vs-scotch",
         "rye-whiskey",
         "bottled-in-bond",
-        "prohibition"
+        "prohibition",
+        "barrel-char-vs-toast"
       ],
       "cover": "tennessee-whiskey/assets/cover-tennessee-whiskey.webp"
     },
@@ -650,7 +670,8 @@
         "what-is-bourbon",
         "what-is-scotch",
         "three-year-rule",
-        "single-malt-vs-blended"
+        "single-malt-vs-blended",
+        "barrel-char-vs-toast"
       ],
       "cover": "canadian-whisky/assets/cover-canadian-whisky.webp"
     },
@@ -673,9 +694,79 @@
         "whisky-color",
         "devils-cut",
         "what-is-scotch",
-        "what-is-bourbon"
+        "what-is-bourbon",
+        "barrel-char-vs-toast"
       ],
       "cover": "cask-finish/assets/cover-cask-finish.webp"
+    },
+    {
+      "id": "barrel-char-vs-toast",
+      "eyebrow": "CRAFT · 오크통",
+      "group": "숙성·오크통",
+      "title": "오크통 차링 vs 토스팅 — 검게 굽는 통과 노릇하게 굽는 통",
+      "subtitle": "숯층은 거르고, 향은 그 아래에서",
+      "path": "barrel-char-vs-toast/",
+      "tags": [
+        "오크통",
+        "차링",
+        "토스팅",
+        "숯",
+        "바닐린"
+      ],
+      "related": [
+        "whisky-color",
+        "cask-finish",
+        "what-is-bourbon",
+        "sherry-vs-bourbon",
+        "devils-cut"
+      ],
+      "cover": "barrel-char-vs-toast/assets/cover-barrel-char-vs-toast.webp"
+    },
+    {
+      "id": "whisky-legs-tears",
+      "eyebrow": "CRAFT · 테이스팅",
+      "group": "제조·과학",
+      "title": "위스키 다리(눈물)는 도수의 증거일까? — 잔벽을 오르는 표면장력",
+      "subtitle": "다리는 먼저 위로 올라간다",
+      "path": "whisky-legs-tears/",
+      "tags": [
+        "다리",
+        "눈물",
+        "표면장력",
+        "마랑고니",
+        "테이스팅"
+      ],
+      "related": [
+        "glencairn-vs-rocks-glass",
+        "how-to-add-water",
+        "chill-filtration",
+        "ice-ball-vs-crushed",
+        "single-cask-vs-cask-strength"
+      ],
+      "cover": "whisky-legs-tears/assets/cover-whisky-legs-tears.webp"
+    },
+    {
+      "id": "old-fashioned-history",
+      "eyebrow": "CRAFT · 역사",
+      "group": "역사·문화",
+      "title": "올드 패션드(Old Fashioned) — '칵테일'이라는 말이 태어난 자리",
+      "subtitle": "'예전 방식으로'라고 주문한 술",
+      "path": "old-fashioned-history/",
+      "tags": [
+        "올드패션드",
+        "칵테일",
+        "역사",
+        "비터스",
+        "미국"
+      ],
+      "related": [
+        "prohibition",
+        "what-is-bourbon",
+        "rye-whiskey",
+        "water-of-life",
+        "whisky-vs-whiskey"
+      ],
+      "cover": "old-fashioned-history/assets/cover-old-fashioned-history.webp"
     }
   ]
 }
