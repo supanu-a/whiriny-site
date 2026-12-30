@@ -266,6 +266,16 @@ footer .red{color:var(--red)}
   .sa-num{font-size:18px}
 }
 
+
+/* ===== 언어 전환 (KO | EN) ===== */
+.lang-switch{display:flex; justify-content:flex-end; align-items:center; gap:8px; margin:10px 2px 0; padding:0 4px; font:700 12.5px/1 "Noto Sans KR",system-ui,sans-serif; letter-spacing:.1em; color:var(--soft)}
+.lang-switch a{color:var(--soft); text-decoration:none; padding-bottom:2px; border-bottom:1.5px solid transparent}
+.lang-switch a:hover,.lang-switch a:focus-visible{color:var(--red); border-bottom-color:var(--red); outline:none}
+.lang-switch .lang-cur{color:var(--ink); padding-bottom:2px; border-bottom:2px solid var(--red)}
+.lang-switch .lang-sep{color:var(--faint); font-weight:500}
+@media (max-width:640px){
+  .lang-switch{gap:7px; margin:8px 0 0; font-size:12px}
+}
 </style>
 </head>
 <body data-story-id="ice-ball-vs-crushed">
@@ -277,6 +287,12 @@ footer .red{color:var(--red)}
   </header>
 
   <main>
+    <nav class="lang-switch" aria-label="언어 선택">
+      <span class="lang-cur" aria-current="true">KO</span>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <a href="../en/" hreflang="en" lang="en">EN</a>
+    </nav>
+
     <article class="story">
 
       <header class="hero">

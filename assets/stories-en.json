@@ -1,0 +1,321 @@
+{
+  "site": "Whisky Humanities (@whi_riny)",
+  "updated": "2026-12-30",
+  "note": "English editions listed first, then the Korean-only archive. New English episodes go at the end of \"en_rows\" order.",
+  "groups": [
+    "In English",
+    "Korean only for now"
+  ],
+  "stories": [
+    {
+      "id": "ep07",
+      "num": "01",
+      "lang": "en",
+      "group": "In English",
+      "title": "Is the 'angel's share' really an old tradition?",
+      "subtitle": "What vanishes from the cask — and where the name came from",
+      "path": "en/ep07/",
+      "cover": "ep07/assets/cover-angel.webp"
+    },
+    {
+      "id": "scotch-regions",
+      "num": "13",
+      "lang": "en",
+      "group": "In English",
+      "title": "The five Scotch whisky regions — reading a map from the bottle",
+      "subtitle": "Highland, Lowland, Speyside, Islay, Campbeltown — and 'Islands'",
+      "path": "en/scotch-regions/",
+      "cover": "scotch-regions/assets/coast-distillery.webp"
+    },
+    {
+      "id": "whisky-legs-tears",
+      "num": "30",
+      "lang": "en",
+      "group": "In English",
+      "title": "Whisky legs: are they proof of strength?",
+      "subtitle": "Before the legs run down, they climb",
+      "path": "en/whisky-legs-tears/",
+      "cover": "whisky-legs-tears/assets/cover-whisky-legs-tears.webp"
+    },
+    {
+      "id": "devils-cut",
+      "num": "02",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "'악마의 몫'은 정말 사라진 것일까",
+      "subtitle": "오크에 스며들어 회수하기 어려운 위스키",
+      "path": "devils-cut/",
+      "cover": "devils-cut/assets/cover-devil.webp"
+    },
+    {
+      "id": "whisky-color",
+      "num": "03",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "위스키는 왜 투명하게 태어나 갈색이 될까",
+      "subtitle": "위스키 색의 비밀",
+      "path": "whisky-color/",
+      "cover": "whisky-color/assets/cover-color.webp"
+    },
+    {
+      "id": "water-of-life",
+      "num": "04",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "'생명의 물' 위스키 이름의 어원",
+      "subtitle": "위스키라는 이름은 어디서 왔을까",
+      "path": "water-of-life/",
+      "cover": "water-of-life/assets/cover-friar.webp"
+    },
+    {
+      "id": "whisky-vs-whiskey",
+      "num": "05",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "whisky vs whiskey — 왜 'e'가 붙고 빠질까",
+      "subtitle": "한 글자에 담긴 서로 다른 자존심",
+      "path": "whisky-vs-whiskey/",
+      "cover": "whisky-vs-whiskey/assets/cover-e.webp"
+    },
+    {
+      "id": "sherry-vs-bourbon",
+      "num": "06",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까",
+      "subtitle": "오크통 하나가 바꾸는 향·맛·색",
+      "path": "sherry-vs-bourbon/",
+      "cover": "sherry-vs-bourbon/assets/cover-casks.webp"
+    },
+    {
+      "id": "single-malt-vs-blended",
+      "num": "07",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다?",
+      "subtitle": "초보가 가장 많이 헷갈리는 스카치 용어",
+      "path": "single-malt-vs-blended/",
+      "cover": "single-malt-vs-blended/assets/cover-blender.webp"
+    },
+    {
+      "id": "peat",
+      "num": "08",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "피트(Peat) — 왜 병원 소독약 냄새가 매력적일까",
+      "subtitle": "아일라 스모키 향의 정체, PPM이라는 숫자",
+      "path": "peat/",
+      "cover": "peat/assets/cover-peat.webp"
+    },
+    {
+      "id": "three-year-rule",
+      "num": "09",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림",
+      "subtitle": "1915년 전시법에서 스카치 규정 2009까지",
+      "path": "three-year-rule/",
+      "cover": "three-year-rule/assets/cover-3year.webp"
+    },
+    {
+      "id": "chill-filtration",
+      "num": "10",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까",
+      "subtitle": "46% ABV라는 경계와 플록 현상",
+      "path": "chill-filtration/",
+      "cover": "chill-filtration/assets/cover-cloud.webp"
+    },
+    {
+      "id": "nas-vs-age",
+      "num": "11",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법",
+      "subtitle": "라벨의 '12년'은 가장 어린 술의 나이",
+      "path": "nas-vs-age/",
+      "cover": "nas-vs-age/assets/cover-nas-vs-age.webp"
+    },
+    {
+      "id": "single-cask-vs-cask-strength",
+      "num": "12",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서",
+      "subtitle": "한 통에서 나왔는지, 몇 통을 섞었는지, 물을 탔는지",
+      "path": "single-cask-vs-cask-strength/",
+      "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
+    },
+    {
+      "id": "bourbon-vs-scotch",
+      "num": "14",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술",
+      "subtitle": "곡물과 새 오크통이 바꾸는 맛의 결",
+      "path": "bourbon-vs-scotch/",
+      "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
+    },
+    {
+      "id": "japanese-whisky",
+      "num": "15",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "재패니즈 위스키 — 정말 일본에서 만든 술일까?",
+      "subtitle": "법이 아니라 협회 자율 기준이 만든 반전",
+      "path": "japanese-whisky/",
+      "cover": "japanese-whisky/assets/cover-japanese-whisky.webp"
+    },
+    {
+      "id": "how-to-add-water",
+      "num": "16",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "위스키에 물 한 방울 — 정말 맛이 달라질까?",
+      "subtitle": "에탄올과 향 분자, 그리고 취향의 경계",
+      "path": "how-to-add-water/",
+      "cover": "how-to-add-water/assets/cover-how-to-add-water.webp"
+    },
+    {
+      "id": "ice-ball-vs-crushed",
+      "num": "17",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "얼음 모양이 맛을 바꿀까? — 아이스볼 vs 각얼음 vs 크러시드",
+      "subtitle": "표면적이 바꾸는 희석의 속도",
+      "path": "ice-ball-vs-crushed/",
+      "cover": "ice-ball-vs-crushed/assets/cover-ice-ball-vs-crushed.webp"
+    },
+    {
+      "id": "irish-whiskey",
+      "num": "18",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "아이리시 위스키 — 3번 증류가 만든 부드러움의 비밀",
+      "subtitle": "전통은 3회, 그러나 전부는 아니다",
+      "path": "irish-whiskey/",
+      "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
+    },
+    {
+      "id": "glencairn-vs-rocks-glass",
+      "num": "19",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?",
+      "subtitle": "모양이 향의 길을 만든다",
+      "path": "glencairn-vs-rocks-glass/",
+      "cover": "glencairn-vs-rocks-glass/assets/cover-glencairn-vs-rocks-glass.webp"
+    },
+    {
+      "id": "bottle-aging",
+      "num": "20",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "병 속에서도 위스키는 숙성될까? — 올드보틀 이펙트의 진실",
+      "subtitle": "병입하는 순간 멈추는 숙성 시계",
+      "path": "bottle-aging/",
+      "cover": "bottle-aging/assets/cover-bottle-aging.webp"
+    },
+    {
+      "id": "prohibition",
+      "num": "21",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "금주법 시대, 위스키를 마시는 건 불법이었을까?",
+      "subtitle": "금지된 건 마시기가 아니었다",
+      "path": "prohibition/",
+      "cover": "prohibition/assets/cover-prohibition.webp"
+    },
+    {
+      "id": "what-is-bourbon",
+      "num": "22",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "버번 위스키의 진짜 조건 — 꼭 켄터키에서만 만들어야 할까?",
+      "subtitle": "켄터키가 아니어도 버번이다",
+      "path": "what-is-bourbon/",
+      "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
+    },
+    {
+      "id": "what-is-scotch",
+      "num": "23",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "스카치 위스키의 조건 — 스코틀랜드가 지키는 다섯 숫자",
+      "subtitle": "스카치라는 이름을 얻는 다섯 숫자",
+      "path": "what-is-scotch/",
+      "cover": "what-is-scotch/assets/cover-what-is-scotch.webp"
+    },
+    {
+      "id": "rye-whiskey",
+      "num": "24",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "라이 위스키란? — 호밀 51%, 미국과 캐나다가 다른 이유",
+      "subtitle": "같은 '라이', 다른 법",
+      "path": "rye-whiskey/",
+      "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
+    },
+    {
+      "id": "bottled-in-bond",
+      "num": "25",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "병입 보증(Bottled-in-Bond)이란? — 100프루프, 4년, 한 증류소의 약속",
+      "subtitle": "라벨의 'Bottled in Bond'가 보증하는 것",
+      "path": "bottled-in-bond/",
+      "cover": "bottled-in-bond/assets/cover-bottled-in-bond.webp"
+    },
+    {
+      "id": "tennessee-whiskey",
+      "num": "26",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "테네시 위스키와 링컨 카운티 공정 — 버번과 진짜 뭐가 다를까?",
+      "subtitle": "다른 건 숯 한 겹뿐",
+      "path": "tennessee-whiskey/",
+      "cover": "tennessee-whiskey/assets/cover-tennessee-whiskey.webp"
+    },
+    {
+      "id": "canadian-whisky",
+      "num": "27",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "캐나디안 위스키 — 왜 ‘라이’라고 적혀 있어도 호밀이 적을까?",
+      "subtitle": "라이 이름표, 호밀은 필수가 아니다",
+      "path": "canadian-whisky/",
+      "cover": "canadian-whisky/assets/cover-canadian-whisky.webp"
+    },
+    {
+      "id": "cask-finish",
+      "num": "28",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "캐스크 피니시(Cask Finish)란? — 숙성 끝에 잠깐 옮겨 담은 통의 마법",
+      "subtitle": "마지막 한 통이 향을 바꾼다",
+      "path": "cask-finish/",
+      "cover": "cask-finish/assets/cover-cask-finish.webp"
+    },
+    {
+      "id": "barrel-char-vs-toast",
+      "num": "29",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "오크통 차링 vs 토스팅 — 검게 굽는 통과 노릇하게 굽는 통",
+      "subtitle": "숯층은 거르고, 향은 그 아래에서",
+      "path": "barrel-char-vs-toast/",
+      "cover": "barrel-char-vs-toast/assets/cover-barrel-char-vs-toast.webp"
+    },
+    {
+      "id": "old-fashioned-history",
+      "num": "31",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "올드 패션드(Old Fashioned) — '칵테일'이라는 말이 태어난 자리",
+      "subtitle": "'예전 방식으로'라고 주문한 술",
+      "path": "old-fashioned-history/",
+      "cover": "old-fashioned-history/assets/cover-old-fashioned-history.webp"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Whisky legs: are they proof of strength? — surface tension on the glass · Whisky Humanities</title>
+<meta name="description" content="Whisky legs (tears) are the Marangoni effect: a thin film climbs the glass wall, beads up and falls back. Ethanol evaporates faster than water, raising the film's surface tension. Based on Thomson's 1855 note, a 2015 Scientific Reports study and a 2022 review, legs can be a rough hint at strength — not evidence of age or quality.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Whisky legs: are they proof of strength? — surface tension on the glass · Whisky Humanities">
+<meta property="og:description" content="Before the legs run down, they climb — a small drama of surface tension">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:image" content="https://supanu-a.github.io/whiriny-site/whisky-legs-tears/assets/cover-whisky-legs-tears.webp">
+<meta property="og:url" content="https://supanu-a.github.io/whiriny-site/en/whisky-legs-tears/">
+<link rel="canonical" href="https://supanu-a.github.io/whiriny-site/en/whisky-legs-tears/">
+<link rel="alternate" hreflang="ko" href="https://supanu-a.github.io/whiriny-site/whisky-legs-tears/">
+<link rel="alternate" hreflang="en" href="https://supanu-a.github.io/whiriny-site/en/whisky-legs-tears/">
+<link rel="alternate" hreflang="x-default" href="https://supanu-a.github.io/whiriny-site/whisky-legs-tears/">
+<meta name="theme-color" content="#f3ecdd">
+<!-- GA4 -->
+<script>
+  const GA4_ID = "G-TL0P00GGMT";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (GA4_ID) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4_ID);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#f3ecdd; --paper2:#f8f2e4; --cream:#efe3c8; --white:#fffdf8;
+  --ink:#141210; --soft:#575046; --faint:rgba(20,18,16,.16); --red:#d42a1f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; color:var(--ink); background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .16 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font:17px/1.85 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit; text-decoration-color:var(--red); text-decoration-thickness:1.5px; text-underline-offset:3px}
+a:hover{color:var(--red)}
+.red{color:var(--red)}
+.page{max-width:1060px; margin:0 auto; padding:0 22px 24px}
+
+/* 상단 띠 */
+.masthead{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:18px 0 0; padding:10px 4px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink)}
+.masthead .brand{font-family:"Noto Serif KR",serif; font-weight:900; font-size:20px; letter-spacing:.06em; text-decoration:none; color:var(--ink)}
+.masthead .brand:hover{color:var(--ink)}
+.masthead .handle{font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:.02em; color:var(--soft)}
+
+/* 표지 */
+.hero{display:grid; grid-template-columns:1.04fr .96fr; gap:42px; align-items:center; padding:42px 4px 36px; border-bottom:1px solid var(--faint)}
+.kicker{margin:0 0 14px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.22em; color:var(--red); text-transform:uppercase}
+.kicker::before{content:""; display:inline-block; width:26px; height:2px; background:var(--red); vertical-align:middle; margin-right:10px}
+.hero h1{font-family:"Noto Serif KR",serif; font-weight:900; font-size:clamp(36px, 5.4vw, 58px); line-height:1.17; letter-spacing:-.025em; margin:0 0 20px}
+.deck{font-family:"Noto Serif KR",serif; font-weight:600; font-size:clamp(17px, 1.8vw, 20px); line-height:1.6; color:var(--soft); margin:0 0 18px}
+.byline{margin:0; font-size:13.5px; letter-spacing:.04em; color:var(--soft); font-weight:500}
+.byline b{color:var(--ink); font-weight:700}
+
+figure{margin:0}
+.hero-figure{position:relative}
+.hero-figure img, .feature img{display:block; width:100%; height:auto; border:1px solid rgba(20,18,16,.28); box-shadow:0 18px 36px -16px rgba(45,32,14,.42); background:#e9dfc8}
+figcaption{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:13px; line-height:1.6; color:var(--soft); font-weight:500}
+figcaption::before{content:""; flex:none; width:14px; height:1px; background:var(--red); margin-top:.78em}
+
+/* 본문 컬럼 */
+.story{max-width:760px; margin:0 auto}
+.intro{padding:38px 0 6px}
+.lead{font-family:"Noto Serif KR",serif; font-weight:500; font-size:clamp(19px, 2vw, 22px); line-height:1.82; letter-spacing:-.01em; margin:0 0 26px}
+.lead strong{font-weight:800; box-shadow:inset 0 -.42em 0 rgba(212,42,31,.15)}
+.keybox{border-top:2px solid var(--ink); border-bottom:1px solid var(--faint); padding:16px 2px 14px; margin:0 0 8px}
+.keybox h2{font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.2em; color:var(--red); margin:0 0 11px}
+.keybox ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.keybox li{position:relative; padding-left:18px; font-size:15px; line-height:1.65; font-weight:500}
+.keybox li::before{content:""; position:absolute; left:2px; top:.72em; width:6px; height:6px; background:var(--red); border-radius:50%}
+
+.chapter{padding:34px 0 6px}
+.section-label{display:flex; align-items:center; gap:12px; margin:0 0 12px; font:700 12.5px/1 "Noto Sans KR",sans-serif; letter-spacing:.18em; color:var(--soft)}
+.section-label span{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:21px; letter-spacing:0; color:var(--red)}
+.section-label::after{content:""; flex:1; height:1px; background:var(--faint)}
+.chapter h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3.2vw, 34px); line-height:1.32; letter-spacing:-.02em; margin:0 0 16px}
+.chapter p{margin:0 0 15px}
+.chapter h3.subhead{font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(19px, 2.1vw, 22px); line-height:1.45; letter-spacing:-.015em; margin:28px 0 10px; padding-top:18px; border-top:1px solid var(--faint)}
+.chapter p strong{font-weight:800}
+strong.mark{background:linear-gradient(transparent 62%, rgba(212,42,31,.2) 62%)}
+.pull{margin:26px 0; padding:4px 0 4px 20px; border-left:3px solid var(--red); font-family:"Noto Serif KR",serif; font-weight:700; font-size:clamp(20px, 2.3vw, 24px); line-height:1.6; letter-spacing:-.015em}
+
+.feature{margin:30px auto 6px; max-width:600px}
+.feature.wide{max-width:760px}
+
+/* 숫자 3개 */
+.facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin:24px 0 24px}
+.fact{padding:14px 16px 13px; border-left:1px solid var(--faint)}
+.fact:first-child{border-left:0; padding-left:2px}
+.fact .num{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:32px; line-height:1.05; color:var(--red); letter-spacing:-.01em; margin-bottom:6px}
+.fact .lbl{display:block; font-size:12.5px; font-weight:800; letter-spacing:.02em; margin-bottom:3px}
+.fact .desc{display:block; font-size:12.5px; line-height:1.55; color:var(--soft)}
+
+/* 비교: 표 */
+.compare{margin:38px 0 0; padding:26px 0 6px; border-top:2px solid var(--ink)}
+.compare .kicker{margin-bottom:8px}
+.compare h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(24px, 2.8vw, 30px); margin:0 0 18px; letter-spacing:-.02em}
+.cmp-grid{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.cmp-head, .cmp-row{display:grid; grid-template-columns:150px 1fr 1fr}
+.cmp-head > div, .cmp-row > div{padding:10px 12px; border-left:1px solid var(--faint); font-size:14px; line-height:1.62}
+.cmp-head > div:first-child, .cmp-row > div:first-child{border-left:0; padding-left:2px}
+.cmp-head{background:rgba(20,18,16,.045); font-weight:800; font-size:12.5px; letter-spacing:.05em}
+.cmp-row + .cmp-row{border-top:1px solid var(--faint)}
+.cmp-row .k{font-weight:800; font-size:12.5px; letter-spacing:.04em; color:var(--soft)}
+.cmp-row .v strong{font-weight:800}
+.compare .note{font-size:12.5px; color:var(--soft); line-height:1.7; margin:12px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3)}
+
+/* 비교: 3장 카드 */
+.card-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:4px 0 6px}
+.card{border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); background:var(--paper2); padding:16px 16px 14px; box-shadow:0 12px 24px -16px rgba(45,32,14,.4)}
+.card .tag{display:inline-block; font:700 11px/1 "Noto Sans KR",sans-serif; letter-spacing:.14em; color:var(--red); margin-bottom:8px}
+.card h3{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; margin:0 0 2px; letter-spacing:-.01em}
+.card .en{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:16px; color:var(--soft); margin:0 0 12px; line-height:1.3}
+.card dl{margin:0; display:grid; gap:8px}
+.card dt{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--soft)}
+.card dd{margin:1px 0 0; font-size:13.5px; line-height:1.62}
+
+/* 지역 목록 */
+.region-list{border-top:1px solid var(--ink); border-bottom:1px solid var(--ink)}
+.region{display:grid; grid-template-columns:180px 1fr; gap:20px; padding:16px 2px; border-top:1px solid var(--faint)}
+.region:first-child{border-top:0}
+.region .rname{font-family:"Noto Serif KR",serif; font-weight:800; font-size:20px; line-height:1.3; letter-spacing:-.01em; margin:0}
+.region .rname small{display:block; font:600 15px/1.4 "Cormorant Garamond",Georgia,serif; font-style:italic; color:var(--soft); letter-spacing:.02em; margin-top:2px}
+.region .rmeta{font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--red); margin:6px 0 0}
+.region p{margin:0 0 6px; font-size:14.5px; line-height:1.72}
+.region p:last-child{margin-bottom:0}
+
+/* 마무리 */
+.closing{margin:40px 0 0; padding:26px 24px 22px; background:var(--paper2); border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); position:relative}
+.closing::before{content:""; position:absolute; left:0; top:-3px; width:64px; height:3px; background:var(--red)}
+.closing h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(26px, 3vw, 33px); line-height:1.36; margin:0 0 14px; letter-spacing:-.02em}
+.closing p{margin:0 0 14px}
+.closing .sign{margin:18px 0 0; text-align:right; font-weight:700; font-size:14px; letter-spacing:.02em}
+.closing .sign span{color:var(--red)}
+
+/* 링크 복사 버튼 (chill-filtration의 동작 CSS) */
+.btnlike{display:inline-block; align-self:flex-start; border:1.5px solid var(--ink); border-radius:999px; padding:7px 20px; font:inherit; font-weight:700; font-size:14.5px; line-height:1.5; color:var(--ink); background:var(--white); box-shadow:2px 2px 0 var(--ink); margin-top:2px; cursor:pointer; -webkit-appearance:none; appearance:none}
+.btnlike:hover,.btnlike:focus-visible{box-shadow:2px 2px 0 var(--red); outline:none}
+.btnlike:active{transform:translate(2px,2px); box-shadow:0 0 0 var(--ink)}
+.copy-status{display:inline-block; margin-left:10px; font-size:13.5px; font-weight:700; color:var(--red); vertical-align:middle}
+.copy-status:empty{display:none}
+
+/* 핵심 용어 */
+.terms{margin-top:44px}
+.terms-head{display:flex; align-items:baseline; gap:12px; margin:0 0 14px; padding-bottom:8px}
+.terms-head .kicker{margin:0}
+.terms-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(21px,2.4vw,26px); margin:0; letter-spacing:-.02em}
+.gloss{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.gloss-card{padding-top:12px; border-top:1px solid var(--ink)}
+.gloss-card .g-no{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:22px; color:var(--red); line-height:1; margin-bottom:7px}
+.gloss-card b{display:block; font-family:"Noto Serif KR",serif; font-weight:800; font-size:17.5px; line-height:1.45; margin-bottom:5px; letter-spacing:-.01em}
+.gloss-card b i{display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; color:var(--soft); letter-spacing:.01em}
+.gloss-card p{margin:0; font-size:14px; line-height:1.7}
+
+/* 참고 자료 */
+.sources{margin-top:40px; padding-top:22px; border-top:2px solid var(--ink)}
+.sources-head{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.sources-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:21px; margin:0}
+.sources ol{margin:0 0 12px; padding-left:20px; font-size:13.5px; line-height:1.7; columns:2; column-gap:36px}
+.sources li{margin:0 0 8px; break-inside:avoid}
+.sources .extra{margin:6px 0 0; padding-top:10px; border-top:1px dashed rgba(20,18,16,.3); font-size:12.5px; line-height:1.7; color:var(--soft)}
+
+/* 다음에 읽을 이야기 */
+.next{margin-top:42px}
+.next-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:8px}
+.next-head h2{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(22px,2.6vw,28px); margin:0; letter-spacing:-.02em}
+.topics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:next}
+.topic{display:flex; flex-direction:column; width:100%; text-align:left; background:var(--white); color:var(--ink); border:1px solid rgba(20,18,16,.35); border-top:3px solid var(--ink); padding:15px 16px 14px; margin:0; font:inherit; font-weight:800; font-size:16px; line-height:1.5; cursor:pointer; text-decoration:none; transition:transform .08s, box-shadow .08s, border-color .08s}
+.topic::before{content:"이어 읽기 0" counter(next); counter-increment:next; display:block; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600; font-size:15px; letter-spacing:.05em; color:var(--red); margin-bottom:6px}
+.topic small{display:block; font-weight:500; font-size:13px; color:var(--soft); margin-top:6px; line-height:1.55}
+.topic:hover,.topic:focus-visible{border-top-color:var(--red); box-shadow:0 12px 22px -14px rgba(45,32,14,.45); outline:none}
+.topic:active{transform:translate(2px,2px)}
+a.topic{text-decoration:none; color:var(--ink)}
+a.topic:visited{color:var(--ink)}
+.notice{display:none}
+.notice.show{display:block}
+
+/* 생성 이미지 안내 */
+.ai-disclosure{margin:26px 2px 0; padding-top:12px; border-top:1px dashed rgba(20,18,16,.3); font-size:12px; line-height:1.7; color:var(--soft); letter-spacing:.01em}
+
+footer{display:flex; justify-content:space-between; border-top:1px solid var(--ink); margin-top:44px; padding:14px 2px 34px; font-weight:600; font-size:13.5px; letter-spacing:.02em}
+footer .red{color:var(--red)}
+
+@media (max-width:880px){
+  .page{padding:0 16px 20px}
+  .hero{grid-template-columns:1fr; gap:24px; padding:26px 0 26px}
+  .hero-figure{max-width:460px; margin:0 auto; width:100%}
+  .hero h1{font-size:clamp(32px, 10vw, 46px)}
+  .kicker{font-size:12px; letter-spacing:.18em}
+  .story{max-width:none}
+  .card-grid{grid-template-columns:1fr}
+  .gloss{grid-template-columns:1fr; gap:18px}
+  .topics{grid-template-columns:1fr}
+  .sources ol{columns:1}
+  .feature{max-width:460px}
+  .feature.wide{max-width:460px}
+}
+@media (max-width:640px){
+  .cmp-head{display:none}
+  .cmp-row{grid-template-columns:1fr; padding:12px 0}
+  .cmp-row > div{border-left:0; padding:2px 0}
+  .cmp-row .k{color:var(--red); font-size:12px; letter-spacing:.1em}
+  .cmp-row .v::before{content:attr(data-label); display:block; font-size:11px; font-weight:800; letter-spacing:.06em; color:var(--soft); margin-top:5px}
+  .facts{grid-template-columns:1fr}
+  .fact{border-left:0; border-top:1px solid var(--faint); padding:12px 2px}
+  .fact:first-child{border-top:0}
+  .region{grid-template-columns:1fr; gap:6px}
+}
+
+
+/* ===== 핵심 강조 · 에디토리얼 하이브리드 (문단당 1~2곳만) ===== */
+.hl-b{font-weight:800; color:var(--ink)}
+.hl-u{text-decoration:underline; text-decoration-color:rgba(212,42,31,.62); text-decoration-thickness:2px; text-underline-offset:4px; text-decoration-skip-ink:auto}
+.hl-r{color:var(--red); font-weight:700}
+
+/* ===== 이해 도식 카드 ===== */
+.diag{margin:28px 0 8px; padding:18px 18px 16px; background:var(--paper2); border:1px solid rgba(20,18,16,.32); border-top:3px solid var(--ink); box-shadow:0 16px 30px -20px rgba(45,32,14,.45); position:relative}
+.diag::before{content:""; position:absolute; left:0; top:-3px; width:58px; height:3px; background:var(--red)}
+.diag-head{margin:0 0 15px}
+.diag-head .kicker{margin:0 0 8px; font-size:11.5px; letter-spacing:.18em}
+.diag-title{font-family:"Noto Serif KR",serif; font-weight:800; font-size:clamp(19px,2.1vw,22px); line-height:1.38; letter-spacing:-.015em; margin:0}
+.diag figcaption{margin-top:15px; padding-top:11px; border-top:1px dashed rgba(20,18,16,.32); font-size:12.5px; line-height:1.68}
+.diag .card-grid{gap:10px}
+.diag .card{padding:13px 13px 12px}
+
+
+/* 그림 1 · 위스키 다리 3단계 + 표면장력 */
+.lg-top{display:flex; justify-content:center; gap:12px; margin:0 0 12px}
+.lg-m{display:flex; flex-direction:column; align-items:center; width:50%; max-width:200px; text-align:center}
+.lg-m img{display:block; width:116px; height:116px; border:1px solid rgba(20,18,16,.3); background:var(--paper)}
+.lg-m span{font-size:12px; font-weight:800; line-height:1.4; margin-top:2px}
+.lg-flow{display:grid; grid-template-columns:1fr auto 1fr auto 1fr; align-items:stretch; gap:6px; margin:0 0 12px}
+.lg-step{display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; border:1px solid rgba(20,18,16,.32); background:var(--white); padding:9px 6px; font-size:12px; line-height:1.4; font-weight:700}
+.lg-step b{font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:18px; color:var(--red); line-height:1; margin-bottom:4px}
+.lg-step.hi{border-color:var(--red); background:#fdf3e6}
+.lg-arrow{align-self:center; font-family:"Cormorant Garamond",Georgia,serif; font-size:20px; color:var(--red); line-height:1}
+.lg-bars{display:grid; gap:6px; margin:0 0 4px}
+.lg-bar{display:grid; grid-template-columns:92px minmax(0,1fr) 46px; gap:8px; align-items:center; font-size:11.5px; font-weight:800; line-height:1.2}
+.lg-lab{white-space:nowrap}
+.lg-track{display:block; height:14px; border-radius:999px; background:var(--white); box-shadow:inset 0 0 0 1px rgba(20,18,16,.25); overflow:hidden}
+.lg-fill{display:block; height:100%; background:linear-gradient(90deg,#f0d08c,#d9a441)}
+.lg-fill.w1{width:100%}
+.lg-fill.w2{width:41%}
+.lg-fill.w3{width:30%}
+.lg-val{text-align:right; color:var(--red)}
+@media (max-width:480px){
+  .lg-m img{width:98px; height:98px}
+  .lg-flow{grid-template-columns:1fr; gap:4px}
+  .lg-arrow{transform:rotate(90deg); justify-self:center}
+  .lg-bar{grid-template-columns:84px minmax(0,1fr) 40px}
+}
+
+/* v3: 핵심 3줄 박스를 표지(제목·부제목 바로 아래)에 둘 때 */
+.hero-copy .keybox{margin:22px 0 0}
+
+/* ===== language switch (KO | EN) ===== */
+.lang-switch{display:flex; justify-content:flex-end; align-items:center; gap:8px; margin:10px 2px 0; padding:0 4px; font:700 12.5px/1 "Noto Sans KR",system-ui,sans-serif; letter-spacing:.1em; color:var(--soft)}
+.lang-switch a{color:var(--soft); text-decoration:none; padding-bottom:2px; border-bottom:1.5px solid transparent}
+.lang-switch a:hover,.lang-switch a:focus-visible{color:var(--red); border-bottom-color:var(--red); outline:none}
+.lang-switch .lang-cur{color:var(--ink); padding-bottom:2px; border-bottom:2px solid var(--red)}
+.lang-switch .lang-sep{color:var(--faint); font-weight:500}
+@media (max-width:640px){
+  .lang-switch{gap:7px; margin:8px 0 0; font-size:12px}
+}
+
+/* ===== English edition: heading, masthead and hero sizing (Latin text is wider than Korean) ===== */
+@media (min-width:881px){
+  .hero{grid-template-columns:1.15fr .85fr; gap:28px}
+  .hero h1{font-size:clamp(28px, 2.9vw, 37px); line-height:1.24}
+  .chapter h2{font-size:clamp(24px, 2.5vw, 30px)}
+  .closing h2{font-size:clamp(24px, 2.4vw, 30px)}
+  .diag-title{font-size:clamp(18px, 1.9vw, 21px)}
+}
+@media (max-width:880px){
+  .hero h1{font-size:clamp(28px, 8vw, 38px)}
+  .masthead{gap:10px}
+  .masthead .brand{font-size:16.5px; white-space:nowrap}
+  .masthead .handle{font-size:18px; white-space:nowrap}
+}
+</style>
+</head>
+<body data-story-id="whisky-legs-tears">
+<div class="page">
+
+  <header class="masthead">
+    <a class="brand" href="../../">Whisky Humanities</a>
+    <span class="handle">@whi_riny</span>
+  </header>
+
+  <main>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="../../whisky-legs-tears/" hreflang="ko" lang="ko">KO</a>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <span class="lang-cur" aria-current="true">EN</span>
+    </nav>
+    <article class="story">
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">CRAFT · TASTING</p>
+          <h1>Before the legs<br>run down, they climb</h1>
+          <p class="deck">Whisky legs and tears — surface tension climbing the glass</p>
+          <p class="byline">By <b>Wiriny</b> · 3 min read</p>
+
+          <aside class="keybox">
+            <h2>THE SHORT VERSION</h2>
+            <ul>
+              <li>Legs are spirit climbing the glass wall and falling back</li>
+              <li>Faster ethanol evaporation creates the surface-tension difference that lifts it</li>
+              <li>A rough hint at strength at best — not evidence of age or quality</li>
+            </ul>
+          </aside>
+        </div>
+        <figure class="hero-figure">
+          <img src="../../whisky-legs-tears/assets/cover-whisky-legs-tears.webp" width="864" height="1152" alt="On a dark oak table in window light, small beads and lines of spirit cling to the upper inside of a tulip-shaped tasting glass of amber whisky, with an empty glass beside it" loading="eager" decoding="async">
+          <figcaption>A thin film on the glass wall is where the legs begin.</figcaption>
+        </figure>
+      </header>
+
+      <section class="intro">
+        <p class="lead">Swirl the glass and the beads of spirit on the wall gather into lines and slide down. You may have heard that thick, slow legs mean a well-aged whisky. Physicists see something a little different: before the legs run down, <span class="hl-b">the liquid climbs</span>.</p>
+      </section>
+
+      <section class="chapter">
+        <p class="section-label"><span>01</span> THE CLIMBING FORCE</p>
+        <h2>It climbs first: the Marangoni effect</h2>
+        <p>In 1855 the British physicist James Thomson published a note on the way wine gathers on the wall of a glass like dew and then breaks into drops. Fifteen years later, the Italian physicist Carlo Marangoni gave the phenomenon its name.</p>
+        <p>In the thin film left on the glass wall, ethanol evaporates faster than water. At 20 °C the vapour pressure of pure ethanol is <span class="hl-r">about 2.5 times</span> that of pure water (this compares the pure liquids; it does not mean the mixture evaporates 2.5 times faster). As ethanol leaves, the film moves closer to water and its surface tension rises. For reference at 20–25 °C: water about 73, pure ethanol about 22, and a 40% ABV mixture about 30 mN/m. The higher-tension film pulls on the liquid below, and spirit climbs the wall. When the film grows heavy, it beads and falls.</p>
+      </section>
+
+      <figure class="diag diag-lg" aria-label="Diagram of the three stages of whisky legs and the difference in surface tension">
+        <div class="diag-head">
+          <p class="kicker">FIGURE 1 · THE TEAR CYCLE</p>
+          <p class="diag-title">Climb, bead, fall: three stages</p>
+        </div>
+        <div class="lg-top">
+          <div class="lg-m"><img src="../../whisky-legs-tears/assets/mascot-tears-glass.webp" width="512" height="512" alt="A cute whisky glass character dabbing tears with a handkerchief" loading="lazy" decoding="async"><span>The crying glass</span></div>
+          <div class="lg-m"><img src="../../whisky-legs-tears/assets/mascot-ethanol-drop.webp" width="512" height="512" alt="A cute ethanol droplet with little wings rising upward" loading="lazy" decoding="async"><span>Ethanol leaving</span></div>
+        </div>
+        <div class="lg-flow">
+          <div class="lg-step"><b>01</b><span>Thin film<br>on the glass</span></div>
+          <div class="lg-arrow" aria-hidden="true">→</div>
+          <div class="lg-step hi"><b>02</b><span>Ethanol evaporates<br>surface tension ↑</span></div>
+          <div class="lg-arrow" aria-hidden="true">→</div>
+          <div class="lg-step"><b>03</b><span>Spirit beads<br>and falls</span></div>
+        </div>
+        <div class="lg-bars" aria-label="Surface tension comparison">
+          <div class="lg-bar"><span class="lg-lab">Water</span><span class="lg-track"><span class="lg-fill w1"></span></span><span class="lg-val">73</span></div>
+          <div class="lg-bar"><span class="lg-lab">40% ABV</span><span class="lg-track"><span class="lg-fill w2"></span></span><span class="lg-val">~30</span></div>
+          <div class="lg-bar"><span class="lg-lab">Ethanol</span><span class="lg-track"><span class="lg-fill w3"></span></span><span class="lg-val">22</span></div>
+        </div>
+        <figcaption>Surface tension (mN/m, reference values at 20–25 °C). 40% ABV means alcohol by volume; ~30 is a literature value for a 40% ABV ethanol–water mixture, not a measurement of an individual whisky. Cover the glass and evaporation stops, so the legs stop too. Glass shape, detergent residue, humidity and temperature all change them.</figcaption>
+      </figure>
+
+      <figure class="feature wide">
+        <img src="../../whisky-legs-tears/assets/whisky-legs-tears-swirl.webp" width="864" height="1152" alt="Inside a slightly tilted tulip-shaped whisky glass, a thin amber film coats the wall and small beads form and run down" loading="lazy" decoding="async">
+        <figcaption>As ethanol leaves the film left by the swirl, the surface tension rises.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>02</span> STRENGTH AND AGE</p>
+        <h2>You can see strength. You can't see age.</h2>
+        <p>Legs are clearest when <span class="hl-b">ethanol and water are both present</span>. Water alone rarely makes them, and pure ethanol alone does not produce a clear line of drops either. Mixed with water, ethanol reaches its highest viscosity <span class="hl-b">around 40%</span> (water 1.0, ethanol 1.1, 40% about 2.9 mPa·s). A 2015 study found that the cooling from evaporation also contributes to the flow. So legs can be a rough hint at strength, but they do not scale with it.</p>
+        <p>As evidence of age, body or quality, though, legs are weak. A 2022 fluid-mechanics review concludes that stronger legs do not mean a sweeter or better whisky — <span class="hl-u">it is simply physics</span>. Glass shape, leftover detergent, humidity and temperature all change the legs of the very same bottle.</p>
+      </section>
+
+      <section class="compare" aria-label="Common claims about whisky legs compared with what happens">
+        <p class="kicker">AT A GLANCE</p>
+        <h2>What people say about legs vs what they are</h2>
+        <div class="cmp-grid">
+          <div class="cmp-head"><div>Item</div><div>They say</div><div>Actually</div></div>
+          <div class="cmp-row"><div class="k">Strength</div><div class="v" data-label="They say">Higher strength gives thicker legs</div><div class="v" data-label="Actually"><strong>At best a rough tendency</strong>. Compared side by side under the same conditions they may look different, but legs do not scale with ABV</div></div>
+          <div class="cmp-row"><div class="k">Age &amp; body</div><div class="v" data-label="They say">Slow legs mean a good whisky</div><div class="v" data-label="Actually">Weak support. A few hundred mg/L of oak extract does not noticeably change viscosity</div></div>
+          <div class="cmp-row"><div class="k">Sweetness</div><div class="v" data-label="They say">More legs means sweeter</div><div class="v" data-label="Actually">Glycerol (boiling point about 290 °C) barely carries over into the distillate. Unrelated to sweetness</div></div>
+          <div class="cmp-row"><div class="k">Cover the glass</div><div class="v" data-label="They say">The legs still form</div><div class="v" data-label="Actually">No. When evaporation stops, the Marangoni flow weakens and legs hardly form</div></div>
+        </div>
+        <p class="note">Sources: Thomson 1855; Venerus &amp; Nieto Simavilla 2015 (Sci Rep); Mathijssen et al. 2022 review. Viscosity and surface-tension figures are literature reference values at 20–25 °C, not measurements of individual whiskies.</p>
+      </section>
+
+      <figure class="feature wide">
+        <img src="../../whisky-legs-tears/assets/whisky-legs-tears-light.webp" width="864" height="1152" alt="Amber beads running down the inside wall of a whisky glass catch warm window light, the surface of the whisky below softly out of focus" loading="lazy" decoding="async">
+        <figcaption>How fast a bead falls depends on viscosity and film thickness — the combined result of strength, glass and surroundings.</figcaption>
+      </figure>
+
+      <section class="chapter">
+        <p class="section-label"><span>03</span> HOW TO READ THEM</p>
+        <h2>So what can you actually do with legs?</h2>
+        <p><span class="hl-b">Same glass, same room, same temperature, two glasses side by side</span> — and a difference in strength can be roughly visible. But comparing tonight's glass with the one you had in another bar last night, or guessing an age from the legs alone, tells you nothing.</p>
+        <p>In wine, legs are sometimes read as 'proof of glycerol', but glycerol boils at <span class="hl-r">about 290 °C</span> and barely carries over through the still into the whisky. One columnist noted that a 45% vodka and a bourbon had almost identical legs. Keep legs as a rough hint at strength; read the age on the label.</p>
+      </section>
+
+      <div class="facts"><div class="fact"><span class="num">1855</span><span class="lbl">First note on the effect</span><span class="desc">James Thomson, Phil. Mag.</span></div><div class="fact"><span class="num">2.5×</span><span class="lbl">Pure ethanol vapour pressure (20 °C)</span><span class="desc">Compared with pure water</span></div><div class="fact"><span class="num">2.9</span><span class="lbl">40% mix viscosity (mPa·s)</span><span class="desc">About 2.5× water (1.0) and ethanol (1.1)</span></div></div>
+
+      <section class="closing" aria-label="Today's sip">
+        <p class="kicker">TODAY'S SIP</p>
+        <h2>Legs are<br>a strength story</h2>
+        <p>Legs are pretty, but they are not a clue to age or quality. Swirl the glass to wake the aroma — just don't judge the whisky by its legs.</p>
+        <button type="button" class="btnlike" data-copy-link>Copy link</button><span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+        <p class="sign">@whi_riny · <span>Wiriny</span></p>
+      </section>
+
+      <section class="terms" aria-label="3 key terms">
+        <div class="terms-head">
+          <p class="kicker">3 KEY TERMS</p>
+          <h2>The words that unlock this story</h2>
+        </div>
+        <div class="gloss">
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">01</span><b>Legs<i>tears of wine</i></b><p>Spirit climbing the wall of the glass, beading and falling back — the result of Marangoni flow.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">02</span><b>Marangoni effect<i>Marangoni effect</i></b><p>When surface tension varies, liquid is pulled toward the higher-tension side.</p></div>
+          <div class="gloss-card"><span class="g-no" aria-hidden="true">03</span><b>Vapour pressure<i>vapor pressure</i></b><p>The pressure at which a liquid turns to vapour at a given temperature. At 20 °C pure ethanol is about 2.5× pure water (not the evaporation rate of a mixture).</p></div>
+        </div>
+      </section>
+    </article>
+
+    <section class="sources" aria-label="Sources">
+      <div class="sources-head">
+        <p class="kicker">SOURCES</p>
+        <h2>Sources checked</h2>
+      </div>
+      <ol>
+        <li><a href="https://doi.org/10.1080/14786445508641982" target="_blank" rel="noopener" title="James C. Thomson 1855, Philosophical Magazine 10(67):330–333">Thomson 1855 — On certain curious motions observable at the surfaces of wine (DOI)</a></li>
+        <li><a href="https://www.nature.com/articles/srep16162" target="_blank" rel="noopener" title="Venerus &amp; Nieto Simavilla 2015, Scientific Reports 5:16162 — Tears of wine: new insights on an old phenomenon">Venerus &amp; Nieto Simavilla 2015, Sci Rep — tears of wine revisited</a></li>
+        <li><a href="https://arxiv.org/abs/2201.12128" target="_blank" rel="noopener" title="Mathijssen et al. 2022 — Culinary fluid mechanics and other currents in food science">Mathijssen et al. 2022 — culinary fluid mechanics review (arXiv)</a></li>
+        <li><a href="https://doi.org/10.1016/j.cis.2018.05.001" target="_blank" rel="noopener" title="Nikolov, Wasan, Lee 2018, Advances in Colloid and Interface Science — Tears of wine: The dance of the droplets">Nikolov et al. 2018 — the dance of the droplets (DOI)</a></li>
+        <li><a href="https://hdl.handle.net/2013/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/352860" target="_blank" rel="noopener" title="Parimalanathan, Rednikov, Colinet 2022 — Tears of Wine in strong alcoholic beverages">Parimalanathan et al. 2022 — tears of wine in strong alcoholic beverages (ULB)</a></li>
+        <li><a href="https://doi.org/10.36961/si10420" target="_blank" rel="noopener" title="Kadlec, Henke, Bubník 2010, Sugar Industry — Properties of ethanol and ethanol-water solutions">Kadlec et al. 2010 — properties of ethanol and ethanol–water solutions (DOI)</a></li>
+        <li><a href="https://catalogimages.wiley.com/images/db/pdf/9781118627808.excerpt.pdf" target="_blank" rel="noopener" title="Waterhouse, Sacks, Jeffery 2016, Understanding Wine Chemistry — Table 1.2">Waterhouse et al. 2016 — Understanding Wine Chemistry, chapter 1 property tables (PDF)</a></li>
+        <li><a href="https://thewhiskeywash.com/lifestyle/whiskeys-legs-matter/" target="_blank" rel="noopener" title="The Whiskey Wash 2017 — Do Whiskey's Legs Matter?">The Whiskey Wash 2017 — do whiskey's legs matter?</a></li>
+      </ol>
+      <p class="extra">Also read: <a href="../../glencairn-vs-rocks-glass/">The science of whisky glasses (KO)</a> · <a href="../../how-to-add-water/">A drop of water in whisky (KO)</a> · <a href="../../chill-filtration/">What is chill filtration? (KO)</a></p>
+    </section>
+
+    <section class="next" aria-label="Read next">
+      <div class="next-head">
+        <p class="kicker" style="margin:0">Read next</p>
+        <h2>Keep reading</h2>
+      </div>
+      <div class="topics">
+        <a class="topic" href="../ep07/" data-story-id="ep07" data-topic="Is the 'angel's share' really an old tradition?">Is the 'angel's share' really an old tradition?<small>What vanishes from the cask — and where the name came from</small></a>
+        <a class="topic" href="../scotch-regions/" data-story-id="scotch-regions" data-topic="The five Scotch whisky regions — reading a map from the bottle">The five Scotch whisky regions — reading a map from the bottle<small>Highland, Lowland, Speyside, Islay, Campbeltown — and “Islands”</small></a>
+        <a class="topic" href="../" data-story-id="en-index" data-topic="All English editions">All English editions<small>Three stories in English, plus the Korean archive</small></a>
+      </div>
+    </section>
+  </main>
+
+  <p class="ai-disclosure">Photographs and illustrations on this page were generated with AI to support the text and set the scene.</p>
+
+  <footer><span>Whisky Humanities</span><span>@whi_riny · <span class="red">Wiriny</span></span></footer>
+</div>
+
+<script>
+(function(){
+  // Instagram traffic: remember utm_source=instagram for this visit and attach it to events.
+  var params = new URLSearchParams(location.search);
+  var src = params.get('utm_source');
+  try { if (src) sessionStorage.setItem('whi_src', src); src = src || sessionStorage.getItem('whi_src'); } catch(e){}
+  var fromInstagram = (src || '').toLowerCase() === 'instagram';
+  var EPISODE = 'whisky-legs-tears';
+
+  function track(name, data){
+    data = Object.assign({ episode: EPISODE, from_instagram: fromInstagram }, data || {});
+    if (GA4_ID) { gtag('event', name, data); }
+    else { console.info('[measurement pending - no GA4 ID]', name, data); }
+  }
+  // Exposed for shared scripts that send next_topic_click.
+  window.whiTrack = track;
+
+  // 70% scroll depth: once per visit
+  var sent70 = false;
+  function onScroll(){
+    if (sent70) return;
+    var doc = document.documentElement;
+    var seen = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (seen >= 0.7) { sent70 = true; track('scroll_70'); window.removeEventListener('scroll', onScroll); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // Copy link button
+  var copyBtn = document.querySelector('[data-copy-link]');
+  var copyStatus = document.querySelector('[data-copy-status]');
+  var copyTimer = null;
+  function showCopyStatus(msg){
+    if (!copyStatus) return;
+    copyStatus.textContent = msg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){ copyStatus.textContent = ''; }, 2600);
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function cleanUrl(){
+    // Share URL: strip only utm_* parameters
+    try {
+      var u = new URL(location.href);
+      var drop = [];
+      u.searchParams.forEach(function(v, k){ if (/^utm_/i.test(k)) drop.push(k); });
+      drop.forEach(function(k){ u.searchParams.delete(k); });
+      return u.toString();
+    } catch (e) { return location.origin + location.pathname; }
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = cleanUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function(){ showCopyStatus('Link copied!'); },
+          function(){
+            if (fallbackCopy(url)) showCopyStatus('Link copied!');
+            else showCopyStatus('Copy was blocked. Long-press the address bar to copy the link.');
+          }
+        );
+      } else if (fallbackCopy(url)) {
+        showCopyStatus('Link copied!');
+      } else {
+        showCopyStatus('Copy was blocked. Long-press the address bar to copy the link.');
+      }
+    });
+  }
+})();
+</script>
+<script src="../../assets/toc-en.js" defer></script>
+</body>
+</html>

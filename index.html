@@ -12,6 +12,9 @@
 <meta property="og:image" content="https://supanu-a.github.io/whiriny-site/chill-filtration/assets/cover-cloud.webp">
 <meta property="og:url" content="https://supanu-a.github.io/whiriny-site/">
 <link rel="canonical" href="https://supanu-a.github.io/whiriny-site/">
+<link rel="alternate" hreflang="ko" href="https://supanu-a.github.io/whiriny-site/">
+<link rel="alternate" hreflang="en" href="https://supanu-a.github.io/whiriny-site/en/">
+<link rel="alternate" hreflang="x-default" href="https://supanu-a.github.io/whiriny-site/">
 <link rel="privacy-policy" href="https://supanu-a.github.io/whiriny-site/privacy.html">
 <meta name="theme-color" content="#f3ecdd">
 <!-- GA4: 측정 ID를 받으면 아래 따옴표 안에만 넣으면 돼요. 비어 있으면 gtag.js를 불러오지 않아요. -->
@@ -207,6 +210,16 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
   .sec{margin-top:44px}
   .sec-head h2{font-size:40px}
 }
+
+/* ===== 언어 전환 (KO | EN) ===== */
+.lang-switch{display:flex; justify-content:flex-end; align-items:center; gap:8px; margin:-8px 2px 14px; padding:0 4px; font:700 12.5px/1 "Noto Sans KR",system-ui,sans-serif; letter-spacing:.1em; color:var(--soft)}
+.lang-switch a{color:var(--soft); text-decoration:none; padding-bottom:2px; border-bottom:1.5px solid transparent}
+.lang-switch a:hover,.lang-switch a:focus-visible{color:var(--red); border-bottom-color:var(--red); outline:none}
+.lang-switch .lang-cur{color:var(--ink); padding-bottom:2px; border-bottom:2px solid var(--red)}
+.lang-switch .lang-sep{color:rgba(20,18,16,.3); font-weight:500}
+@media (max-width:640px){
+  .lang-switch{gap:7px; margin:-8px 0 12px; font-size:12px}
+}
 </style>
 </head>
 <body data-story-id="index">
@@ -216,6 +229,12 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
     <span class="display">위스키 인문학</span>
     <span class="hand">@whi_riny</span>
   </div>
+
+  <nav class="lang-switch" aria-label="언어 선택">
+    <span class="lang-cur" aria-current="true">KO</span>
+    <span class="lang-sep" aria-hidden="true">|</span>
+    <a href="en/" hreflang="en" lang="en">EN</a>
+  </nav>
 
   <header class="hero" aria-label="위스키 인문학 · 전체 31편">
     <div class="hero-copy">
