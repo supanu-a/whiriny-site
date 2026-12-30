@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Whisky Humanities — whisky stories in English (@whi_riny)</title>
-<meta name="description" content="English editions of Whisky Humanities (@whi_riny): the angel's share, the five Scotch whisky regions, and whisky legs. Three stories are in English so far; the other 28 are in Korean for now.">
+<meta name="description" content="English editions of Whisky Humanities (@whi_riny): the angels' share, the five Scotch whisky regions, and whisky legs. Three stories are in English so far; the other 28 are in Korean for now.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Whisky Humanities — whisky stories in English (@whi_riny)">
-<meta property="og:description" content="Three stories in English — the angel's share, the five Scotch whisky regions, and whisky legs. The other 28 are in Korean for now.">
+<meta property="og:description" content="Three stories in English — the angels' share, the five Scotch whisky regions, and whisky legs. The other 28 are in Korean for now.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:image" content="https://supanu-a.github.io/whiriny-site/ep07/assets/cover-angel.webp">
@@ -232,6 +232,26 @@ footer{display:flex; justify-content:space-between; gap:10px; border-top:var(--l
 body[data-story-id="index"] .story-card h3{text-decoration:none}
 .featured-grid .story-card .sub{min-height:0}
 .ko-only .story-card .chip{background:var(--cream); color:var(--ink); border:2px solid var(--ink)}
+/* Korean-only archive: collapsed by default, opens on request */
+.ko-details{margin-top:6px}
+.ko-toggle{display:flex; align-items:center; justify-content:space-between; gap:16px; list-style:none; cursor:pointer; padding:16px 18px; background:var(--paper2); border:var(--line); box-shadow:7px 7px 0 var(--ink); -webkit-tap-highlight-color:transparent}
+.ko-toggle::-webkit-details-marker{display:none}
+.ko-toggle::marker{content:""}
+.ko-toggle:hover,.ko-toggle:focus-visible{box-shadow:7px 7px 0 var(--red); outline:none}
+.ko-toggle-text{display:flex; flex-direction:column; align-items:flex-start; gap:8px; min-width:0}
+.ko-toggle-title{font-size:clamp(20px, 2.4vw, 28px); line-height:1.25}
+.ko-toggle-sub{font-size:14.5px; line-height:1.5; color:var(--soft)}
+.ko-toggle-mark{flex:none; display:flex; align-items:center; justify-content:center; width:42px; height:42px; border:2.5px solid var(--ink); background:var(--white); font:900 24px/1 "Noto Sans KR", sans-serif; color:var(--ink); box-shadow:3px 3px 0 var(--ink)}
+.ko-details[open] .ko-toggle{box-shadow:7px 7px 0 var(--red)}
+.ko-details[open] .ko-toggle-mark{background:var(--ink); color:var(--paper)}
+.ko-when-open{display:none}
+.ko-details[open] .ko-when-closed{display:none}
+.ko-details[open] .ko-when-open{display:inline}
+.ko-panel{padding-top:22px}
+@media (max-width:680px){
+  .ko-toggle{padding:14px 14px; gap:12px}
+  .ko-toggle-mark{width:36px; height:36px; font-size:21px}
+}
 @media (max-width:640px){
   .lang-switch{gap:7px; margin:-8px 0 12px; font-size:12px}
 }
@@ -280,16 +300,16 @@ body[data-story-id="index"] .story-card h3{text-decoration:none}
     </div>
     <div class="featured-grid">
       <a class="story-card featured-card" href="ep07/" hreflang="en" data-story-id="ep07">
-        <figure class="thumb"><img src="../ep07/assets/cover-angel.webp" alt="" width="864" height="1152" loading="eager" decoding="async"></figure>
+        <figure class="thumb"><img src="../ep07/assets/cover-angel.webp" alt="Rows of oak casks in a stone warehouse — cover for the angels' share story" width="864" height="1152" loading="eager" decoding="async"></figure>
         <div class="card-body">
-          <span class="chip">CRAFT · AGING</span>
-          <h3 class="display">Is the 'angel's share' really an old tradition?</h3>
+          <span class="chip">CRAFT · AGEING</span>
+          <h3 class="display">Is the angels' share really an old tradition?</h3>
           <p class="sub hand">What vanishes from the cask — and where the name came from</p>
           <span class="go">Read →</span>
         </div>
       </a>
       <a class="story-card featured-card" href="scotch-regions/" hreflang="en" data-story-id="scotch-regions">
-        <figure class="thumb"><img src="../scotch-regions/assets/coast-distillery.webp" alt="" width="864" height="1152" loading="eager" decoding="async"></figure>
+        <figure class="thumb"><img src="../scotch-regions/assets/coast-distillery.webp" alt="A distillery on the Scottish coast — cover for the Scotch whisky regions story" width="864" height="1152" loading="eager" decoding="async"></figure>
         <div class="card-body">
           <span class="chip">CULTURE · REGIONS</span>
           <h3 class="display">The five Scotch whisky regions</h3>
@@ -298,7 +318,7 @@ body[data-story-id="index"] .story-card h3{text-decoration:none}
         </div>
       </a>
       <a class="story-card featured-card" href="whisky-legs-tears/" hreflang="en" data-story-id="whisky-legs-tears">
-        <figure class="thumb"><img src="../whisky-legs-tears/assets/cover-whisky-legs-tears.webp" alt="" width="864" height="1152" loading="eager" decoding="async"></figure>
+        <figure class="thumb"><img src="../whisky-legs-tears/assets/cover-whisky-legs-tears.webp" alt="Amber whisky beads on the inside wall of a tasting glass — cover for the whisky legs story" width="864" height="1152" loading="eager" decoding="async"></figure>
         <div class="card-body">
           <span class="chip">CRAFT · TASTING</span>
           <h3 class="display">Whisky legs: are they proof of strength?</h3>
@@ -310,12 +330,17 @@ body[data-story-id="index"] .story-card h3{text-decoration:none}
   </section>
 
   <section class="sec ko-only" id="korean" aria-label="Korean only for now">
-    <div class="sec-head">
-      <p class="caption">Korean only for now · 28 stories</p>
-      <h2 class="display">The rest of the archive</h2>
-    </div>
-    <p class="sec-note">These 28 stories have not been translated yet. <b>Korean only for now</b> — each link opens the Korean edition.</p>
-    <div class="story-grid">
+    <details class="ko-details">
+      <summary class="ko-toggle">
+        <span class="ko-toggle-text">
+          <span class="caption">Korean only for now · 28 stories</span>
+          <span class="ko-toggle-title display"><span class="ko-when-closed">Show 28 Korean-only stories</span><span class="ko-when-open">Hide 28 Korean-only stories</span></span>
+          <span class="ko-toggle-sub hand">These 28 stories have not been translated yet — each link opens the Korean edition.</span>
+        </span>
+        <span class="ko-toggle-mark" aria-hidden="true"><span class="ko-when-closed">+</span><span class="ko-when-open">−</span></span>
+      </summary>
+      <div class="ko-panel">
+        <div class="story-grid" lang="ko">
       <a class="story-card list-card" href="../devils-cut/" hreflang="ko" lang="ko" data-story-id="devils-cut">
         <figure class="thumb"><img src="../devils-cut/assets/cover-devil.webp" alt="" width="864" height="1152" loading="lazy" decoding="async"></figure>
         <div class="card-body">
@@ -541,11 +566,13 @@ body[data-story-id="index"] .story-card h3{text-decoration:none}
         </div>
       </a>
     </div>
+      </div>
+    </details>
   </section>
 
   <p class="ai-disclosure">Photographs and illustrations on this site were generated with AI to support the text and set the scene.</p>
 
-  <footer><span>Whisky Humanities · <a href="../privacy.html" style="color:inherit">Privacy</a> · <a href="../" hreflang="ko" lang="ko" style="color:inherit">한국어 홈</a></span><span>@whi_riny · <span class="red">Wiriny</span></span></footer>
+  <footer><span>Whisky Humanities · <a href="../privacy.html" style="color:inherit">Privacy</a> · <a href="../" hreflang="ko" lang="ko" style="color:inherit">한국어 홈</a></span><span class="red">@whi_riny</span></footer>
 </div>
 
 <script>
