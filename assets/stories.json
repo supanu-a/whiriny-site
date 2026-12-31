@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "groups": [
     "숙성·오크통",
@@ -177,7 +177,8 @@
         "irish-whiskey",
         "what-is-scotch",
         "cask-finish",
-        "canadian-whisky"
+        "canadian-whisky",
+        "single-grain-whisky"
       ],
       "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
@@ -256,7 +257,8 @@
         "how-to-add-water",
         "ice-ball-vs-crushed",
         "bottle-aging",
-        "whisky-legs-tears"
+        "whisky-legs-tears",
+        "highball-science"
       ],
       "cover": "chill-filtration/assets/cover-cloud.webp"
     },
@@ -302,7 +304,8 @@
         "how-to-add-water",
         "glencairn-vs-rocks-glass",
         "cask-finish",
-        "whisky-legs-tears"
+        "whisky-legs-tears",
+        "proof-vs-abv"
       ],
       "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
     },
@@ -327,7 +330,8 @@
         "water-of-life",
         "single-cask-vs-cask-strength",
         "japanese-whisky",
-        "what-is-scotch"
+        "what-is-scotch",
+        "single-grain-whisky"
       ],
       "cover": "scotch-regions/assets/coast-distillery.webp"
     },
@@ -381,7 +385,9 @@
         "whisky-vs-whiskey",
         "what-is-bourbon",
         "what-is-scotch",
-        "cask-finish"
+        "cask-finish",
+        "highball-science",
+        "single-grain-whisky"
       ],
       "cover": "japanese-whisky/assets/cover-japanese-whisky.webp"
     },
@@ -406,7 +412,8 @@
         "ice-ball-vs-crushed",
         "glencairn-vs-rocks-glass",
         "whisky-legs-tears",
-        "old-fashioned-history"
+        "old-fashioned-history",
+        "highball-science"
       ],
       "cover": "how-to-add-water/assets/cover-how-to-add-water.webp"
     },
@@ -427,7 +434,8 @@
         "how-to-add-water",
         "chill-filtration",
         "glencairn-vs-rocks-glass",
-        "whisky-legs-tears"
+        "whisky-legs-tears",
+        "highball-science"
       ],
       "cover": "ice-ball-vs-crushed/assets/cover-ice-ball-vs-crushed.webp"
     },
@@ -453,7 +461,8 @@
         "prohibition",
         "what-is-scotch",
         "cask-finish",
-        "canadian-whisky"
+        "canadian-whisky",
+        "single-grain-whisky"
       ],
       "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
     },
@@ -475,7 +484,8 @@
         "peat",
         "single-cask-vs-cask-strength",
         "ice-ball-vs-crushed",
-        "whisky-legs-tears"
+        "whisky-legs-tears",
+        "highball-science"
       ],
       "cover": "glencairn-vs-rocks-glass/assets/cover-glencairn-vs-rocks-glass.webp"
     },
@@ -550,7 +560,8 @@
         "tennessee-whiskey",
         "cask-finish",
         "barrel-char-vs-toast",
-        "old-fashioned-history"
+        "old-fashioned-history",
+        "proof-vs-abv"
       ],
       "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
     },
@@ -574,7 +585,9 @@
         "bourbon-vs-scotch",
         "what-is-bourbon",
         "cask-finish",
-        "canadian-whisky"
+        "canadian-whisky",
+        "proof-vs-abv",
+        "single-grain-whisky"
       ],
       "cover": "what-is-scotch/assets/cover-what-is-scotch.webp"
     },
@@ -599,7 +612,8 @@
         "prohibition",
         "tennessee-whiskey",
         "canadian-whisky",
-        "old-fashioned-history"
+        "old-fashioned-history",
+        "proof-vs-abv"
       ],
       "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
     },
@@ -623,7 +637,8 @@
         "three-year-rule",
         "tennessee-whiskey",
         "cask-finish",
-        "old-fashioned-history"
+        "old-fashioned-history",
+        "proof-vs-abv"
       ],
       "cover": "bottled-in-bond/assets/cover-bottled-in-bond.webp"
     },
@@ -647,7 +662,8 @@
         "rye-whiskey",
         "bottled-in-bond",
         "prohibition",
-        "barrel-char-vs-toast"
+        "barrel-char-vs-toast",
+        "proof-vs-abv"
       ],
       "cover": "tennessee-whiskey/assets/cover-tennessee-whiskey.webp"
     },
@@ -671,7 +687,9 @@
         "what-is-scotch",
         "three-year-rule",
         "single-malt-vs-blended",
-        "barrel-char-vs-toast"
+        "barrel-char-vs-toast",
+        "proof-vs-abv",
+        "single-grain-whisky"
       ],
       "cover": "canadian-whisky/assets/cover-canadian-whisky.webp"
     },
@@ -695,7 +713,8 @@
         "devils-cut",
         "what-is-scotch",
         "what-is-bourbon",
-        "barrel-char-vs-toast"
+        "barrel-char-vs-toast",
+        "single-grain-whisky"
       ],
       "cover": "cask-finish/assets/cover-cask-finish.webp"
     },
@@ -741,7 +760,8 @@
         "how-to-add-water",
         "chill-filtration",
         "ice-ball-vs-crushed",
-        "single-cask-vs-cask-strength"
+        "single-cask-vs-cask-strength",
+        "highball-science"
       ],
       "cover": "whisky-legs-tears/assets/cover-whisky-legs-tears.webp"
     },
@@ -767,6 +787,76 @@
         "whisky-vs-whiskey"
       ],
       "cover": "old-fashioned-history/assets/cover-old-fashioned-history.webp"
+    },
+    {
+      "id": "proof-vs-abv",
+      "eyebrow": "CRAFT · 라벨",
+      "group": "라벨·법규",
+      "title": "100프루프는 50도일까, 57도일까? — 프루프와 ABV, 같은 도수를 재는 두 자",
+      "subtitle": "같은 도수, 다른 잣대",
+      "path": "proof-vs-abv/",
+      "tags": [
+        "프루프",
+        "ABV",
+        "도수",
+        "라벨",
+        "미국",
+        "영국"
+      ],
+      "related": [
+        "bottled-in-bond",
+        "single-cask-vs-cask-strength",
+        "what-is-bourbon",
+        "what-is-scotch",
+        "canadian-whisky"
+      ],
+      "cover": "proof-vs-abv/assets/cover-proof-vs-abv.webp"
+    },
+    {
+      "id": "highball-science",
+      "eyebrow": "CRAFT · 과학",
+      "group": "제조·과학",
+      "title": "하이볼의 과학 — 탄산은 왜 금방 빠질까?",
+      "subtitle": "차갑게, 1 대 4로, 조용히",
+      "path": "highball-science/",
+      "tags": [
+        "하이볼",
+        "탄산",
+        "이산화탄소",
+        "기핵",
+        "일본"
+      ],
+      "related": [
+        "how-to-add-water",
+        "ice-ball-vs-crushed",
+        "glencairn-vs-rocks-glass",
+        "chill-filtration",
+        "whisky-legs-tears"
+      ],
+      "cover": "highball-science/assets/cover-highball-science.webp"
+    },
+    {
+      "id": "single-grain-whisky",
+      "eyebrow": "CRAFT · 용어",
+      "group": "지역·종류",
+      "title": "싱글 그레인 위스키란? — 이름은 낯설어도 블렌드의 심장",
+      "subtitle": "한 증류소에서 나온 그레인 위스키",
+      "path": "single-grain-whisky/",
+      "tags": [
+        "싱글그레인",
+        "그레인",
+        "컬럼스틸",
+        "블렌디드",
+        "스카치"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "what-is-scotch",
+        "canadian-whisky",
+        "cask-finish",
+        "irish-whiskey"
+      ],
+      "cover": "single-grain-whisky/assets/cover-single-grain-whisky.webp"
     }
   ]
 }

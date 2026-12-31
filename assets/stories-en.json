@@ -1,6 +1,6 @@
 {
   "site": "Whisky Humanities (@whi_riny)",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "English editions listed first, then the Korean-only archive. New English episodes go at the end of \"en_rows\" order.",
   "groups": [
     "In English",
@@ -316,6 +316,36 @@
       "subtitle": "'예전 방식으로'라고 주문한 술",
       "path": "old-fashioned-history/",
       "cover": "old-fashioned-history/assets/cover-old-fashioned-history.webp"
+    },
+    {
+      "id": "proof-vs-abv",
+      "num": "32",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "100프루프는 50도일까, 57도일까? — 프루프와 ABV, 같은 도수를 재는 두 자",
+      "subtitle": "같은 도수, 다른 잣대",
+      "path": "proof-vs-abv/",
+      "cover": "proof-vs-abv/assets/cover-proof-vs-abv.webp"
+    },
+    {
+      "id": "highball-science",
+      "num": "33",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "하이볼의 과학 — 탄산은 왜 금방 빠질까?",
+      "subtitle": "차갑게, 1 대 4로, 조용히",
+      "path": "highball-science/",
+      "cover": "highball-science/assets/cover-highball-science.webp"
+    },
+    {
+      "id": "single-grain-whisky",
+      "num": "34",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "싱글 그레인 위스키란? — 이름은 낯설어도 블렌드의 심장",
+      "subtitle": "한 증류소에서 나온 그레인 위스키",
+      "path": "single-grain-whisky/",
+      "cover": "single-grain-whisky/assets/cover-single-grain-whisky.webp"
     }
   ]
 }
