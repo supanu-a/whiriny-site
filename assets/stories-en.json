@@ -1,6 +1,6 @@
 {
   "site": "Whisky Humanities (@whi_riny)",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "English editions listed first, then the Korean-only archive. New English episodes go at the end of \"en_rows\" order.",
   "groups": [
     "In English",
@@ -346,6 +346,36 @@
       "subtitle": "한 증류소에서 나온 그레인 위스키",
       "path": "single-grain-whisky/",
       "cover": "single-grain-whisky/assets/cover-single-grain-whisky.webp"
+    },
+    {
+      "id": "how-to-read-whisky-label",
+      "num": "35",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "위스키 라벨 읽는 법 — 종류·나이·지역·통·도수, 다섯 칸",
+      "subtitle": "라벨에서 먼저 볼 다섯 칸",
+      "path": "how-to-read-whisky-label/",
+      "cover": "how-to-read-whisky-label/assets/cover-how-to-read-whisky-label.webp"
+    },
+    {
+      "id": "blend-recipe-history",
+      "num": "36",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "블렌디드 위스키 레시피의 역사 — 식료품점 주인은 왜 위스키를 섞었을까?",
+      "subtitle": "식료품점에서 시작된 한 병",
+      "path": "blend-recipe-history/",
+      "cover": "blend-recipe-history/assets/cover-blend-recipe-history.webp"
+    },
+    {
+      "id": "grain-and-mashbill",
+      "num": "37",
+      "lang": "ko",
+      "group": "Korean only for now",
+      "title": "위스키 매시빌이란? — 보리·옥수수·호밀·밀이 만드는 차이",
+      "subtitle": "곡물 비율표를 읽는 법",
+      "path": "grain-and-mashbill/",
+      "cover": "grain-and-mashbill/assets/cover-grain-and-mashbill.webp"
     }
   ]
 }

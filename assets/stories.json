@@ -1,6 +1,6 @@
 {
   "site": "위스키 인문학 (@whi_riny)",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
   "groups": [
     "숙성·오크통",
@@ -99,7 +99,8 @@
         "devils-cut",
         "prohibition",
         "what-is-scotch",
-        "old-fashioned-history"
+        "old-fashioned-history",
+        "blend-recipe-history"
       ],
       "cover": "water-of-life/assets/cover-friar.webp"
     },
@@ -178,7 +179,9 @@
         "what-is-scotch",
         "cask-finish",
         "canadian-whisky",
-        "single-grain-whisky"
+        "single-grain-whisky",
+        "how-to-read-whisky-label",
+        "blend-recipe-history"
       ],
       "cover": "single-malt-vs-blended/assets/cover-blender.webp"
     },
@@ -280,7 +283,8 @@
         "single-cask-vs-cask-strength",
         "bourbon-vs-scotch",
         "japanese-whisky",
-        "bottle-aging"
+        "bottle-aging",
+        "how-to-read-whisky-label"
       ],
       "cover": "nas-vs-age/assets/cover-nas-vs-age.webp"
     },
@@ -305,7 +309,8 @@
         "glencairn-vs-rocks-glass",
         "cask-finish",
         "whisky-legs-tears",
-        "proof-vs-abv"
+        "proof-vs-abv",
+        "how-to-read-whisky-label"
       ],
       "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
     },
@@ -331,7 +336,8 @@
         "single-cask-vs-cask-strength",
         "japanese-whisky",
         "what-is-scotch",
-        "single-grain-whisky"
+        "single-grain-whisky",
+        "how-to-read-whisky-label"
       ],
       "cover": "scotch-regions/assets/coast-distillery.webp"
     },
@@ -360,7 +366,8 @@
         "what-is-scotch",
         "rye-whiskey",
         "tennessee-whiskey",
-        "cask-finish"
+        "cask-finish",
+        "grain-and-mashbill"
       ],
       "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
     },
@@ -462,7 +469,8 @@
         "what-is-scotch",
         "cask-finish",
         "canadian-whisky",
-        "single-grain-whisky"
+        "single-grain-whisky",
+        "blend-recipe-history"
       ],
       "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
     },
@@ -561,7 +569,8 @@
         "cask-finish",
         "barrel-char-vs-toast",
         "old-fashioned-history",
-        "proof-vs-abv"
+        "proof-vs-abv",
+        "grain-and-mashbill"
       ],
       "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
     },
@@ -587,7 +596,8 @@
         "cask-finish",
         "canadian-whisky",
         "proof-vs-abv",
-        "single-grain-whisky"
+        "single-grain-whisky",
+        "blend-recipe-history"
       ],
       "cover": "what-is-scotch/assets/cover-what-is-scotch.webp"
     },
@@ -613,7 +623,8 @@
         "tennessee-whiskey",
         "canadian-whisky",
         "old-fashioned-history",
-        "proof-vs-abv"
+        "proof-vs-abv",
+        "grain-and-mashbill"
       ],
       "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
     },
@@ -663,7 +674,8 @@
         "bottled-in-bond",
         "prohibition",
         "barrel-char-vs-toast",
-        "proof-vs-abv"
+        "proof-vs-abv",
+        "grain-and-mashbill"
       ],
       "cover": "tennessee-whiskey/assets/cover-tennessee-whiskey.webp"
     },
@@ -808,7 +820,8 @@
         "single-cask-vs-cask-strength",
         "what-is-bourbon",
         "what-is-scotch",
-        "canadian-whisky"
+        "canadian-whisky",
+        "how-to-read-whisky-label"
       ],
       "cover": "proof-vs-abv/assets/cover-proof-vs-abv.webp"
     },
@@ -854,9 +867,81 @@
         "what-is-scotch",
         "canadian-whisky",
         "cask-finish",
-        "irish-whiskey"
+        "irish-whiskey",
+        "blend-recipe-history",
+        "grain-and-mashbill"
       ],
       "cover": "single-grain-whisky/assets/cover-single-grain-whisky.webp"
+    },
+    {
+      "id": "how-to-read-whisky-label",
+      "eyebrow": "CRAFT · 라벨",
+      "group": "라벨·법규",
+      "title": "위스키 라벨 읽는 법 — 종류·나이·지역·통·도수, 다섯 칸",
+      "subtitle": "라벨에서 먼저 볼 다섯 칸",
+      "path": "how-to-read-whisky-label/",
+      "tags": [
+        "라벨",
+        "나이",
+        "NAS",
+        "산지",
+        "도수"
+      ],
+      "related": [
+        "nas-vs-age",
+        "scotch-regions",
+        "single-cask-vs-cask-strength",
+        "proof-vs-abv",
+        "single-malt-vs-blended"
+      ],
+      "cover": "how-to-read-whisky-label/assets/cover-how-to-read-whisky-label.webp"
+    },
+    {
+      "id": "blend-recipe-history",
+      "eyebrow": "CRAFT · 역사",
+      "group": "역사·문화",
+      "title": "블렌디드 위스키 레시피의 역사 — 식료품점 주인은 왜 위스키를 섞었을까?",
+      "subtitle": "식료품점에서 시작된 한 병",
+      "path": "blend-recipe-history/",
+      "tags": [
+        "블렌딩",
+        "역사",
+        "블렌디드",
+        "스코틀랜드",
+        "주류법"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "single-grain-whisky",
+        "what-is-scotch",
+        "irish-whiskey",
+        "water-of-life"
+      ],
+      "cover": "blend-recipe-history/assets/cover-blend-recipe-history.webp"
+    },
+    {
+      "id": "grain-and-mashbill",
+      "eyebrow": "CRAFT · 제조",
+      "group": "제조·과학",
+      "title": "위스키 매시빌이란? — 보리·옥수수·호밀·밀이 만드는 차이",
+      "subtitle": "곡물 비율표를 읽는 법",
+      "path": "grain-and-mashbill/",
+      "tags": [
+        "매시빌",
+        "곡물",
+        "옥수수",
+        "호밀",
+        "밀",
+        "보리"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "rye-whiskey",
+        "bourbon-vs-scotch",
+        "tennessee-whiskey",
+        "single-grain-whisky"
+      ],
+      "cover": "grain-and-mashbill/assets/cover-grain-and-mashbill.webp"
     }
   ]
 }
