@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "id": "kr-traveler-spirits",
+    "schema_version": 2,
+    "effective_date": "2025-03-21",
+    "verified_date": "2026-12-26",
+    "scope": "한국 입국 여행자 휴대품 주류(위스키·진·보드카·럼·데킬라·꼬냑·브랜디) 면세 한도와 세액 계산",
+    "notes": [
+      "면세 한도와 병 수 제한 폐지는 관세법 시행규칙 제48조(2025-03-21 개정) 및 관세청 「여행자 및 승무원 휴대품 통관에 관한 고시」 제19조에 따릅니다.",
+      "면세 범위를 넘으면 면세 범위 안의 술(병 기준)은 면세하고, 그 밖의 면세 범위를 초과하는 구간에 있는 술은 전체 취득가격에 대하여 과세합니다.",
+      "과세가격은 영수증 등 실제 취득가격을 기준으로 하며, 실제 세액은 입국 시점 관세청 고시환율과 세관 판단에 따라 달라질 수 있습니다.",
+      "6주종 모두 증류주류로 주세 72%·교육세 30%·부가가치세 10%는 같고, 관세만 다릅니다. 위스키·진·보드카·럼·데킬라는 20%, 꼬냑·포도 브랜디는 15%를 관세청 여행자 휴대품 예상세액 조회가 적용합니다(2026-12-26 사이트 스크립트 확인).",
+      "주류는 간이세율 적용 대상에서 제외됩니다(관세법 시행령 별표 2 제4호 단서, 여행자 휴대품 통관 고시 제26조). 그래서 관세·주세·교육세·부가세를 단계별로 각각 계산합니다.",
+      "FTA 협정세율은 여행자 휴대품에도 적용될 수 있습니다(고시 제27조). 협정상대국에서 산 협정상대국 원산지 물품이면 신고서에 협정관세 적용을 신청해 관세만 낮출 수 있고(예: EU·영국산 스카치 0%), 주세·교육세·부가세는 그대로입니다. 이 계산기는 원산지 증빙이 있다고 가정하지 않고 일반(국제협력관세) 기준으로 계산합니다.",
+      "세목별 세액은 10원 미만 절사(Math.floor(x/10)*10)입니다. 국고금 관리법 제47조 및 관세청 여행자 휴대품 예상세액 조회 스크립트(expcXamtCalculation.js)와 같은 방식입니다.",
+      "자진신고 감면은 감면 전 관세의 30%(최대 20만 원)를 관세에서 먼저 빼고, 감면 후 관세(10원 절사)를 기준으로 주세·교육세·부가세를 다시 계산합니다(관세청 스크립트 fn_trifRdexPrcs·fn_cmdtXamtClcl와 동일).",
+      "가향·가당 럼 등 예외 세번 주의: 상품명만으로는 HS 품목번호와 세율을 확정할 수 없으므로 세관 품목분류 확인이 필요합니다."
+    ]
+  },
+  "sources": [
+    {
+      "name": "관세청 여행자 휴대품 예상세액 조회 (세율 스크립트 expcXamtCalculation.js)",
+      "url": "https://www.customs.go.kr/kcs/ad/tax/ItemTaxCalculation.do"
+    },
+    {
+      "name": "관세법 시행규칙 제48조 (관세가 면제되는 여행자 휴대품 등)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026550995"
+    },
+    {
+      "name": "여행자 및 승무원 휴대품 통관에 관한 고시 (관세청고시 제2026-16호, 2026-04-01 시행)",
+      "url": "https://law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000276768"
+    },
+    {
+      "name": "관세청 여행자 휴대품 통관 길라잡이",
+      "url": "https://www.customs.go.kr/common/nttFileDownload.do?fileKey=0ec4db5ef2360e89022e1b8f5149dca9"
+    },
+    {
+      "name": "법제처 찾기쉬운 생활법령정보 — 면세점 이용·통관 (2026-11-15 기준)",
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=715&itrfldNo=3&itritmNo=1&itrrlNo=2"
+    },
+    {
+      "name": "주세법 제8조 (세율)",
+      "url": "https://www.law.go.kr/lsLinkProc.do?lsNm=%EC%A3%BC%EC%84%B8%EB%B2%95&joNo=000800"
+    },
+    {
+      "name": "관세법 제51조 국제협력관세 / 품목번호별 관세율표(2026-02-11)",
+      "url": "https://unipass.customs.go.kr/clip/hsinfosrch/openULS0201007Q.do?cntyCd=KR&searchVal=2208301000"
+    }
+  ],
+  "allowance": {
+    "volume_ml": 2000,
+    "value_usd": 400,
+    "bottle_limit": null,
+    "bottle_limit_abolished_date": "2025-03-21",
+    "separate_from_general_allowance": true,
+    "general_allowance_usd": 800,
+    "minor_age": 19,
+    "rule": "술은 합산 용량 2L 이하이고 총 가격이 US$400 이하이면 병 수와 관계없이 면세(2025-03-21 병 수 제한 폐지). 기본면세 US$800과 별도."
+  },
+  "spirit_classes": {
+    "spirits_20": {
+      "label": "증류주(위스키·진·보드카·럼·데킬라) · 관세 20%",
+      "customs_duty_rate": 0.2,
+      "customs_duty_basis": "국제협력관세 20% (기본세율·WTO협정세율은 30%)",
+      "liquor_tax_rate": 0.72,
+      "education_tax_rate": 0.3,
+      "vat_rate": 0.1,
+      "liquor_tax_base": "과세가격 + 관세",
+      "education_tax_base": "주세액",
+      "vat_base": "과세가격 + 관세 + 주세 + 교육세",
+      "effective_rate_before_discount": 1.55552,
+      "effective_rate_voluntary": 1.427744,
+      "hs_codes": [
+        "2208.30 (위스키류)",
+        "2208.40 (럼)",
+        "2208.50 (진)",
+        "2208.60 (보드카)",
+        "2208.90-7000 (데킬라)"
+      ],
+      "note": "관세청 예상세액 조회 기준: 위스키 20%, 기타 증류주(데낄라·보드카·럼·진 등) 20%. 주세 72%(주세법 제8조 증류주류), 교육세는 주세율이 70%를 초과하는 주류라 주세액의 30%(교육세법 제5조), 부가세 10%.",
+      "effective_rate_voluntary_note": "자진신고 감면 후: 관세 20%→14%로 줄인 뒤 그 관세를 기준으로 주세·교육세·부가세를 재계산한 이론값"
+    },
+    "brandy_15": {
+      "label": "꼬냑·포도 브랜디(HS 2208.20) · 관세 15%",
+      "customs_duty_rate": 0.15,
+      "customs_duty_basis": "국제협력관세 15% (2208.20 꼬냑의 2026년 국제협력관세)",
+      "liquor_tax_rate": 0.72,
+      "education_tax_rate": 0.3,
+      "vat_rate": 0.1,
+      "liquor_tax_base": "과세가격 + 관세",
+      "education_tax_base": "주세액",
+      "vat_base": "과세가격 + 관세 + 주세 + 교육세",
+      "effective_rate_before_discount": 1.44904,
+      "effective_rate_voluntary": 1.353208,
+      "hs_codes": [
+        "2208.20-1000 (꼬냑)",
+        "2208.20-9000 (포도 증류 브랜디 등)"
+      ],
+      "note": "관세청 예상세액 조회의 '브랜디(꼬냑, 카뮤, 레미마르탱, 헤네시 등)' 항목이 관세 15%를 적용합니다. 국제협력관세 별표에서도 2208.20-1000(꼬냑)·2208.20-9000(포도주·포도즙 찌꺼기 증류 브랜디)이 15%입니다. 그 밖의 과실 브랜디(2208.90-1000)는 관세 20%이므로 fruit_brandy_20 클래스를 따로 둡니다. 브랜디·꼬냑은 관세만 15%이고 주세 72%·교육세 30%·부가세 10%는 다른 증류주와 같습니다.",
+      "effective_rate_voluntary_note": "자진신고 감면 후: 관세 15%→10.5%로 줄인 뒤 그 관세를 기준으로 주세·교육세·부가세를 재계산한 이론값"
+    },
+    "fruit_brandy_20": {
+      "label": "기타 과실 브랜디(HS 2208.90-1000) · 관세 20%",
+      "customs_duty_rate": 0.2,
+      "customs_duty_basis": "국제협력관세 20% (2208.90-1000: 2208.20 외의 과실 브랜디류)",
+      "liquor_tax_rate": 0.72,
+      "education_tax_rate": 0.3,
+      "vat_rate": 0.1,
+      "liquor_tax_base": "과세가격 + 관세",
+      "education_tax_base": "주세액",
+      "vat_base": "과세가격 + 관세 + 주세 + 교육세",
+      "effective_rate_before_discount": 1.55552,
+      "effective_rate_voluntary": 1.427744,
+      "effective_rate_voluntary_note": "자진신고 감면 후: 관세 20%→14%로 줄인 뒤 그 관세를 기준으로 주세·교육세·부가세를 재계산한 이론값",
+      "hs_codes": [
+        "2208.90-1000 (그 외 과실 브랜디류, 예: 사과·체리 브랜디)"
+      ],
+      "note": "2208.20(꼬냑·포도 브랜디)이 아닌 과실 브랜디는 국제협력관세 20%입니다. 관세청 예상세액 조회에는 별도 품목이 없어 '기타 증류주(데낄라·보드카·럼·진 등)'와 같은 20% 세율로 계산합니다. 가향·가당 럼처럼 세번이 달라질 수 있는 제품은 세관 품목분류 확인이 필요합니다."
+    }
+  },
+  "spirit_to_class": {
+    "whisky": "spirits_20",
+    "gin": "spirits_20",
+    "vodka": "spirits_20",
+    "rum": "spirits_20",
+    "tequila": "spirits_20",
+    "cognac": "brandy_15",
+    "fruit_brandy": "fruit_brandy_20"
+  },
+  "whisky": {
+    "legacy_alias_of": "spirits_20",
+    "label": "위스키·증류주",
+    "customs_duty_rate": 0.2,
+    "liquor_tax_rate": 0.72,
+    "education_tax_rate": 0.3,
+    "vat_rate": 0.1,
+    "liquor_tax_base": "과세가격 + 관세",
+    "education_tax_base": "주세액",
+    "vat_base": "과세가격 + 관세 + 주세 + 교육세",
+    "note": "기존 index.html 호환용 별칭. 새 코드는 spirit_classes[spirit_to_class[spirit]]를 읽을 것. 여행자 휴대품 통관 고시상 위스키 최종세율 약 156%(관세 20% 기준)."
+  },
+  "voluntary_declaration": {
+    "discount_rate": 0.3,
+    "cap_krw": 200000,
+    "applies_to": "관세(감면 전 관세액)",
+    "note": "관세법 제96조 제2항: 여행자가 자진신고하는 경우 해당 물품에 부과될 관세의 30%(20만 원 한도)를 경감. 관세청 여행자 휴대품 예상세액 조회 스크립트는 경감 후 관세를 과세표준에 넣어 주세·교육세·부가세를 재계산합니다.",
+    "method": "관세청 스크립트와 동일: 감면 전 관세의 30%(최대 20만 원)를 관세에서 먼저 빼고, 감면 후 관세(10원 절사)를 기준으로 주세·교육세·부가세를 다시 계산. 세목별 합계가 최종 합계와 정확히 일치."
+  },
+  "penalty_not_declared": {
+    "rate": 0.4,
+    "repeat_rate": 0.6,
+    "note": "신고하지 않아 과세되는 경우 납부할 세액의 40% 가산세(입국일 기준 2년 내 2회 이상이면 60%)."
+  },
+  "valuation": {
+    "whole_bottle": true,
+    "taxed_value_rule": "면세 범위를 초과하는 구간에 있는 술의 전체 취득가격. 1병 단독으로 2L 또는 US$400을 넘으면 그 1병 가격 전체가 과세가격.",
+    "exempt_within_limit": "한도 초과 시에도 면세 범위 안의 술(병 기준)은 면세 가능. 세액이 가장 적게 나오는 병 조합을 기준으로 계산.",
+    "currency_conversion": "면세 한도(US$400) 판정은 미국 달러로 환산하고, 세액은 원화로 환산한 과세가격 기준으로 계산.",
+    "rounding": "과세가격은 원 단위 반올림. 세목별 세액(관세·주세·교육세·부가세)과 감면 후 관세는 10원 미만 절사(Math.floor(x/10)*10). 관세청 여행자 휴대품 예상세액 조회 스크립트와 동일."
+  },
+  "calculator_spirits": [
+    {
+      "id": "whisky",
+      "label": "위스키"
+    },
+    {
+      "id": "gin",
+      "label": "진"
+    },
+    {
+      "id": "vodka",
+      "label": "보드카"
+    },
+    {
+      "id": "rum",
+      "label": "럼"
+    },
+    {
+      "id": "tequila",
+      "label": "데킬라"
+    },
+    {
+      "id": "cognac",
+      "label": "꼬냑·포도 브랜디"
+    },
+    {
+      "id": "fruit_brandy",
+      "label": "기타 과실 브랜디"
+    }
+  ],
+  "rounding": {
+    "unit_krw": 10,
+    "rule": "세목별 세액을 10원 미만 절사(Math.floor(x/10)*10). 국고금 관리법 제47조, 관세청 여행자 휴대품 예상세액 조회 스크립트(expcXamtCalculation.js)와 동일.",
+    "order": [
+      "관세(감면 전) = floor(과세가격 × 관세율 / 10) × 10",
+      "자진신고 감면 = min(관세(감면 전) × 30%, 200,000원)",
+      "관세(감면 후) = floor((과세가격 × 관세율 − 감면) / 10) × 10",
+      "주세 = floor((과세가격 + 관세(감면 후)) × 72% / 10) × 10",
+      "교육세 = floor(주세 × 30% / 10) × 10",
+      "부가세 = floor((과세가격 + 관세(감면 후) + 주세 + 교육세) × 10% / 10) × 10",
+      "합계 = 관세(감면 후) + 주세 + 교육세 + 부가세"
+    ]
+  },
+  "fta": {
+    "applied_by_default": false,
+    "clause": "여행자 및 승무원 휴대품 통관에 관한 고시(관세청고시 제2026-16호) 제27조",
+    "summary": "협정당사국에서 취득한 협정당사국 원산지 물품에만 협정관세 적용을 신청할 수 있고, 영수증·원산지 표시 등 증빙 확인이 필요합니다.",
+    "zero_duty_effective_rate": 1.1296,
+    "zero_duty_note": "관세 0%를 가정해도 주세 72%·교육세(주세의 30%)·부가세 10% 합계는 과세가격의 약 112.96%입니다. 산 나라만으로 0%라고 단정할 수 없습니다.",
+    "how_to_check": "관세청 여행자 휴대품 예상세액 조회 또는 관세청 상담 125",
+    "source_url": "https://www.customs.go.kr/kcs/ad/tax/ItemTaxCalculation.do"
+  },
+  "caveats": [
+    "가향·가당 럼 등 예외 세번 주의: 상품명만으로는 HS 품목번호와 세율을 확정할 수 없어요 — 세관 품목분류·관세청 125에서 확인하세요.",
+    "꼬냑·포도 브랜디(HS 2208.20)는 관세 15%, 그 밖의 과실 브랜디(HS 2208.90-1000)는 관세 20%입니다. 가향·가당 럼처럼 상품명만으로 세율을 확정할 수 없는 병은 '세율 확인 필요'로 표시합니다."
+  ]
+}

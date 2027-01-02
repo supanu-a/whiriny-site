@@ -1,0 +1,94 @@
+{
+  "base": "KRW",
+  "as_of": "2026-12-24",
+  "updated_at": "2026-12-24T16:00:00+09:00",
+  "note": "정적 참고 기준 환율입니다. 실제 카드 결제·환전 환율과 다를 수 있고, 관세청은 입국 시점 고시환율로 과세합니다. 현장 환율이 다르면 화면의 '환율 직접 수정'에서 바로 고칠 수 있어요.",
+  "usd_krw": 1338.69,
+  "usd_base_date": "2026-12-23",
+  "currencies": {
+    "JPY": {
+      "label": "일본",
+      "name": "일본 엔",
+      "symbol": "¥",
+      "prefix": true,
+      "krw_per_unit": 8.2754,
+      "base_date": "2026-12-23",
+      "source": "Frankfurter (ECB reference rates)",
+      "default_mode": "included",
+      "hints": {
+        "included": "일본 매장 진열가·영수증의 결제가(소비세 포함)를 넣으세요.",
+        "exempt": "공항 면세점·택스프리 카운터 등 세금이 빠진 가격을 넣으세요."
+      }
+    },
+    "TWD": {
+      "label": "대만",
+      "name": "대만 달러",
+      "symbol": "NT$",
+      "prefix": true,
+      "krw_per_unit": 40.4106,
+      "base_date": "2026-12-24",
+      "source": "ExchangeRate-API",
+      "default_mode": "included",
+      "hints": {
+        "included": "대만 매장 진열가·영수증의 결제가를 넣으세요.",
+        "exempt": "세금이 빠진 가격(면세점 등)을 넣으세요."
+      }
+    },
+    "EUR": {
+      "label": "유럽",
+      "name": "유로",
+      "symbol": "€",
+      "prefix": true,
+      "krw_per_unit": 1429.47,
+      "base_date": "2026-12-23",
+      "source": "Frankfurter (ECB reference rates)",
+      "default_mode": "included",
+      "hints": {
+        "included": "유럽 매장 진열가·결제가(VAT 포함)를 넣으세요.",
+        "exempt": "부가세를 뺀 세전 가격을 넣으세요."
+      }
+    },
+    "GBP": {
+      "label": "영국",
+      "name": "파운드",
+      "symbol": "£",
+      "prefix": true,
+      "krw_per_unit": 1708.44,
+      "base_date": "2026-12-23",
+      "source": "Frankfurter (ECB reference rates)",
+      "default_mode": "included",
+      "hints": {
+        "included": "영국 매장 진열가·결제가(VAT 포함)를 넣으세요.",
+        "exempt": "부가세를 뺀 세전 가격을 넣으세요."
+      }
+    },
+    "USD": {
+      "label": "미국",
+      "name": "미국 달러",
+      "symbol": "$",
+      "prefix": true,
+      "krw_per_unit": 1338.69,
+      "base_date": "2026-12-23",
+      "source": "Frankfurter (ECB reference rates)",
+      "default_mode": "exempt",
+      "hints": {
+        "included": "영수증에 찍힌 세일즈택스 포함 최종 결제가를 넣으세요.",
+        "exempt": "미국 선반가(세전)를 넣으세요. 세일즈택스는 계산대에서 붙어요."
+      }
+    },
+    "KRW": {
+      "label": "국내·인터넷면세",
+      "name": "한국 원",
+      "symbol": "₩",
+      "prefix": true,
+      "krw_per_unit": 1,
+      "base_date": null,
+      "source": "기준 통화",
+      "default_mode": "exempt",
+      "hints": {
+        "included": "국내 매장 결제가(원)를 넣으세요.",
+        "exempt": "국내·인터넷 면세점 결제가(원)를 넣으세요."
+      }
+    }
+  }
+}

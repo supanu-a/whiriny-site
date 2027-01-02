@@ -1,0 +1,947 @@
+{
+  "site": "위스키 인문학 (@whi_riny)",
+  "updated": "2027-01-01",
+  "note": "새 편을 추가할 때는 stories 배열에 항목 하나만 더하면 됩니다. path는 사이트 루트 기준 폴더 경로, cover는 루트 페이지 카드에 쓸 표지 이미지 경로(없으면 글의 og:image를 대신 읽음), tags는 주제 태그, related는 직접 이어지는 글의 id 목록입니다. related.js가 related 포함(+3점)과 태그 겹침(1개당 +1점)으로 점수를 매겨, 연관된 글 중에서만 무작위로 최대 3개를 보여줍니다.",
+  "groups": [
+    "숙성·오크통",
+    "제조·과학",
+    "라벨·법규",
+    "지역·종류",
+    "역사·문화"
+  ],
+  "stories": [
+    {
+      "id": "ep07",
+      "eyebrow": "CRAFT · 숙성",
+      "group": "숙성·오크통",
+      "title": "'천사의 몫'은 정말 오래된 전통일까",
+      "subtitle": "오크통에서 사라지는 술, 그 이름의 정체",
+      "path": "ep07/",
+      "tags": [
+        "숙성",
+        "오크통",
+        "증발"
+      ],
+      "related": [
+        "devils-cut",
+        "whisky-color",
+        "water-of-life",
+        "three-year-rule",
+        "nas-vs-age",
+        "how-to-add-water",
+        "bottle-aging",
+        "barrel-char-vs-toast"
+      ],
+      "cover": "ep07/assets/cover-angel.webp"
+    },
+    {
+      "id": "devils-cut",
+      "eyebrow": "CRAFT · 숙성",
+      "group": "숙성·오크통",
+      "title": "'악마의 몫'은 정말 사라진 것일까",
+      "subtitle": "오크에 스며들어 회수하기 어려운 위스키",
+      "path": "devils-cut/",
+      "tags": [
+        "숙성",
+        "오크통",
+        "증발"
+      ],
+      "related": [
+        "ep07",
+        "whisky-color",
+        "water-of-life",
+        "three-year-rule",
+        "bottle-aging",
+        "cask-finish",
+        "barrel-char-vs-toast"
+      ],
+      "cover": "devils-cut/assets/cover-devil.webp"
+    },
+    {
+      "id": "whisky-color",
+      "eyebrow": "CRAFT · 색",
+      "group": "숙성·오크통",
+      "title": "위스키는 왜 투명하게 태어나 갈색이 될까",
+      "subtitle": "위스키 색의 비밀",
+      "path": "whisky-color/",
+      "tags": [
+        "숙성",
+        "오크통",
+        "색",
+        "제조"
+      ],
+      "related": [
+        "devils-cut",
+        "ep07",
+        "water-of-life",
+        "bottle-aging",
+        "cask-finish",
+        "barrel-char-vs-toast"
+      ],
+      "cover": "whisky-color/assets/cover-color.webp"
+    },
+    {
+      "id": "water-of-life",
+      "eyebrow": "CULTURE · 어원",
+      "group": "역사·문화",
+      "title": "'생명의 물' 위스키 이름의 어원",
+      "subtitle": "위스키라는 이름은 어디서 왔을까",
+      "path": "water-of-life/",
+      "tags": [
+        "어원",
+        "역사",
+        "용어",
+        "스코틀랜드"
+      ],
+      "related": [
+        "ep07",
+        "whisky-color",
+        "devils-cut",
+        "prohibition",
+        "what-is-scotch",
+        "old-fashioned-history",
+        "blend-recipe-history"
+      ],
+      "cover": "water-of-life/assets/cover-friar.webp"
+    },
+    {
+      "id": "whisky-vs-whiskey",
+      "eyebrow": "CULTURE · 어원",
+      "group": "역사·문화",
+      "title": "whisky vs whiskey — 왜 'e'가 붙고 빠질까",
+      "subtitle": "한 글자에 담긴 서로 다른 자존심",
+      "path": "whisky-vs-whiskey/",
+      "tags": [
+        "어원",
+        "역사",
+        "용어",
+        "스코틀랜드",
+        "아일랜드"
+      ],
+      "related": [
+        "water-of-life",
+        "single-malt-vs-blended",
+        "ep07",
+        "bourbon-vs-scotch",
+        "japanese-whisky",
+        "irish-whiskey",
+        "old-fashioned-history"
+      ],
+      "cover": "whisky-vs-whiskey/assets/cover-e.webp"
+    },
+    {
+      "id": "sherry-vs-bourbon",
+      "eyebrow": "CRAFT · 오크통",
+      "group": "숙성·오크통",
+      "title": "셰리 캐스크 vs 버번 캐스크 — 같은 술인데 왜 맛과 색이 다를까",
+      "subtitle": "오크통 하나가 바꾸는 향·맛·색",
+      "path": "sherry-vs-bourbon/",
+      "tags": [
+        "숙성",
+        "오크통",
+        "색",
+        "제조"
+      ],
+      "related": [
+        "whisky-color",
+        "devils-cut",
+        "ep07",
+        "three-year-rule",
+        "bourbon-vs-scotch",
+        "what-is-bourbon",
+        "cask-finish",
+        "barrel-char-vs-toast"
+      ],
+      "cover": "sherry-vs-bourbon/assets/cover-casks.webp"
+    },
+    {
+      "id": "single-malt-vs-blended",
+      "eyebrow": "CRAFT · 용어",
+      "group": "지역·종류",
+      "title": "싱글 몰트 vs 블렌디드 — '싱글'은 통 하나라는 뜻이 아니다?",
+      "subtitle": "초보가 가장 많이 헷갈리는 스카치 용어",
+      "path": "single-malt-vs-blended/",
+      "tags": [
+        "제조",
+        "스코틀랜드",
+        "용어",
+        "역사"
+      ],
+      "related": [
+        "whisky-vs-whiskey",
+        "sherry-vs-bourbon",
+        "whisky-color",
+        "peat",
+        "three-year-rule",
+        "single-cask-vs-cask-strength",
+        "scotch-regions",
+        "irish-whiskey",
+        "what-is-scotch",
+        "cask-finish",
+        "canadian-whisky",
+        "single-grain-whisky",
+        "how-to-read-whisky-label",
+        "blend-recipe-history"
+      ],
+      "cover": "single-malt-vs-blended/assets/cover-blender.webp"
+    },
+    {
+      "id": "peat",
+      "eyebrow": "CRAFT · 피트",
+      "group": "제조·과학",
+      "title": "피트(Peat) — 왜 병원 소독약 냄새가 매력적일까",
+      "subtitle": "아일라 스모키 향의 정체, PPM이라는 숫자",
+      "path": "peat/",
+      "tags": [
+        "피트",
+        "스모키",
+        "아일라"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "chill-filtration",
+        "whisky-color",
+        "scotch-regions",
+        "how-to-add-water",
+        "glencairn-vs-rocks-glass",
+        "barrel-char-vs-toast"
+      ],
+      "cover": "peat/assets/cover-peat.webp"
+    },
+    {
+      "id": "three-year-rule",
+      "eyebrow": "CRAFT · 숙성",
+      "group": "라벨·법규",
+      "title": "스카치는 왜 3년 이상 숙성할까 — 법으로 정한 기다림",
+      "subtitle": "1915년 전시법에서 스카치 규정 2009까지",
+      "path": "three-year-rule/",
+      "tags": [
+        "숙성",
+        "역사",
+        "스코틀랜드",
+        "아일랜드",
+        "제조"
+      ],
+      "related": [
+        "ep07",
+        "devils-cut",
+        "sherry-vs-bourbon",
+        "single-malt-vs-blended",
+        "whisky-vs-whiskey",
+        "nas-vs-age",
+        "bourbon-vs-scotch",
+        "japanese-whisky",
+        "bottle-aging",
+        "what-is-scotch",
+        "canadian-whisky",
+        "cask-finish",
+        "barrel-char-vs-toast"
+      ],
+      "cover": "three-year-rule/assets/cover-3year.webp"
+    },
+    {
+      "id": "chill-filtration",
+      "eyebrow": "CRAFT · 여과",
+      "group": "제조·과학",
+      "title": "냉각 여과 vs 비냉각 여과 — 물 타면 왜 뿌옇게 변할까",
+      "subtitle": "46% ABV라는 경계와 플록 현상",
+      "path": "chill-filtration/",
+      "tags": [
+        "제조",
+        "색",
+        "여과",
+        "병입"
+      ],
+      "related": [
+        "peat",
+        "whisky-color",
+        "three-year-rule",
+        "single-cask-vs-cask-strength",
+        "how-to-add-water",
+        "ice-ball-vs-crushed",
+        "bottle-aging",
+        "whisky-legs-tears",
+        "highball-science"
+      ],
+      "cover": "chill-filtration/assets/cover-cloud.webp"
+    },
+    {
+      "id": "nas-vs-age",
+      "eyebrow": "CRAFT · 라벨",
+      "group": "라벨·법규",
+      "title": "숙성 연수 표기 vs NAS — 숫자가 없을 때 병을 읽는 법",
+      "subtitle": "라벨의 '12년'은 가장 어린 술의 나이",
+      "path": "nas-vs-age/",
+      "tags": [
+        "숙성",
+        "라벨",
+        "숙성 연수"
+      ],
+      "related": [
+        "three-year-rule",
+        "ep07",
+        "single-cask-vs-cask-strength",
+        "bourbon-vs-scotch",
+        "japanese-whisky",
+        "bottle-aging",
+        "how-to-read-whisky-label"
+      ],
+      "cover": "nas-vs-age/assets/cover-nas-vs-age.webp"
+    },
+    {
+      "id": "single-cask-vs-cask-strength",
+      "eyebrow": "CRAFT · 병입",
+      "group": "라벨·법규",
+      "title": "싱글 캐스크 vs 스몰 배치 vs 캐스크 스트렝스 — 라벨의 세 가지 단서",
+      "subtitle": "한 통에서 나왔는지, 몇 통을 섞었는지, 물을 탔는지",
+      "path": "single-cask-vs-cask-strength/",
+      "tags": [
+        "라벨",
+        "병입",
+        "캐스크"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "chill-filtration",
+        "nas-vs-age",
+        "scotch-regions",
+        "how-to-add-water",
+        "glencairn-vs-rocks-glass",
+        "cask-finish",
+        "whisky-legs-tears",
+        "proof-vs-abv",
+        "how-to-read-whisky-label"
+      ],
+      "cover": "single-cask-vs-cask-strength/assets/cover-single-cask-vs-cask-strength.webp"
+    },
+    {
+      "id": "scotch-regions",
+      "eyebrow": "CULTURE · 지역",
+      "group": "지역·종류",
+      "title": "스코틀랜드 5대 위스키 지역 — 한 병에서 지도를 읽는 법",
+      "subtitle": "하이랜드·로우랜드·스페이사이드·아일라·캠벨타운",
+      "path": "scotch-regions/",
+      "tags": [
+        "지역",
+        "피트",
+        "아일라",
+        "스페이사이드",
+        "하이랜드",
+        "캠벨타운"
+      ],
+      "related": [
+        "peat",
+        "single-malt-vs-blended",
+        "water-of-life",
+        "single-cask-vs-cask-strength",
+        "japanese-whisky",
+        "what-is-scotch",
+        "single-grain-whisky",
+        "how-to-read-whisky-label"
+      ],
+      "cover": "scotch-regions/assets/coast-distillery.webp"
+    },
+    {
+      "id": "bourbon-vs-scotch",
+      "eyebrow": "CRAFT · 비교",
+      "group": "지역·종류",
+      "title": "버번 vs 스카치 — 옥수수와 보리가 만든 완전히 다른 술",
+      "subtitle": "곡물과 새 오크통이 바꾸는 맛의 결",
+      "path": "bourbon-vs-scotch/",
+      "tags": [
+        "버번",
+        "스카치",
+        "오크통",
+        "법규",
+        "제조"
+      ],
+      "related": [
+        "sherry-vs-bourbon",
+        "three-year-rule",
+        "whisky-vs-whiskey",
+        "nas-vs-age",
+        "irish-whiskey",
+        "what-is-bourbon",
+        "prohibition",
+        "what-is-scotch",
+        "rye-whiskey",
+        "tennessee-whiskey",
+        "cask-finish",
+        "grain-and-mashbill"
+      ],
+      "cover": "bourbon-vs-scotch/assets/cover-bourbon-vs-scotch.webp"
+    },
+    {
+      "id": "japanese-whisky",
+      "eyebrow": "CULTURE · 지역",
+      "group": "지역·종류",
+      "title": "재패니즈 위스키 — 정말 일본에서 만든 술일까?",
+      "subtitle": "법이 아니라 협회 자율 기준이 만든 반전",
+      "path": "japanese-whisky/",
+      "tags": [
+        "일본",
+        "라벨",
+        "법규",
+        "역사",
+        "숙성"
+      ],
+      "related": [
+        "three-year-rule",
+        "scotch-regions",
+        "nas-vs-age",
+        "whisky-vs-whiskey",
+        "what-is-bourbon",
+        "what-is-scotch",
+        "cask-finish",
+        "highball-science",
+        "single-grain-whisky"
+      ],
+      "cover": "japanese-whisky/assets/cover-japanese-whisky.webp"
+    },
+    {
+      "id": "how-to-add-water",
+      "eyebrow": "CRAFT · 테이스팅",
+      "group": "제조·과학",
+      "title": "위스키에 물 한 방울 — 정말 맛이 달라질까?",
+      "subtitle": "에탄올과 향 분자, 그리고 취향의 경계",
+      "path": "how-to-add-water/",
+      "tags": [
+        "테이스팅",
+        "과학",
+        "도수",
+        "여과"
+      ],
+      "related": [
+        "chill-filtration",
+        "single-cask-vs-cask-strength",
+        "peat",
+        "ep07",
+        "ice-ball-vs-crushed",
+        "glencairn-vs-rocks-glass",
+        "whisky-legs-tears",
+        "old-fashioned-history",
+        "highball-science"
+      ],
+      "cover": "how-to-add-water/assets/cover-how-to-add-water.webp"
+    },
+    {
+      "id": "ice-ball-vs-crushed",
+      "eyebrow": "CRAFT · 과학",
+      "group": "제조·과학",
+      "title": "얼음 모양이 맛을 바꿀까? — 아이스볼 vs 각얼음 vs 크러시드",
+      "subtitle": "표면적이 바꾸는 희석의 속도",
+      "path": "ice-ball-vs-crushed/",
+      "tags": [
+        "얼음",
+        "희석",
+        "과학",
+        "테이스팅"
+      ],
+      "related": [
+        "how-to-add-water",
+        "chill-filtration",
+        "glencairn-vs-rocks-glass",
+        "whisky-legs-tears",
+        "highball-science"
+      ],
+      "cover": "ice-ball-vs-crushed/assets/cover-ice-ball-vs-crushed.webp"
+    },
+    {
+      "id": "irish-whiskey",
+      "eyebrow": "CULTURE · 지역",
+      "group": "지역·종류",
+      "title": "아이리시 위스키 — 3번 증류가 만든 부드러움의 비밀",
+      "subtitle": "전통은 3회, 그러나 전부는 아니다",
+      "path": "irish-whiskey/",
+      "tags": [
+        "아일랜드",
+        "지역",
+        "법규",
+        "역사",
+        "증류"
+      ],
+      "related": [
+        "whisky-vs-whiskey",
+        "bourbon-vs-scotch",
+        "single-malt-vs-blended",
+        "three-year-rule",
+        "prohibition",
+        "what-is-scotch",
+        "cask-finish",
+        "canadian-whisky",
+        "single-grain-whisky",
+        "blend-recipe-history"
+      ],
+      "cover": "irish-whiskey/assets/cover-irish-whiskey.webp"
+    },
+    {
+      "id": "glencairn-vs-rocks-glass",
+      "eyebrow": "CRAFT · 테이스팅",
+      "group": "제조·과학",
+      "title": "위스키 잔의 과학 — 글렌캐런 vs 록스 잔, 왜 튤립 모양일까?",
+      "subtitle": "모양이 향의 길을 만든다",
+      "path": "glencairn-vs-rocks-glass/",
+      "tags": [
+        "테이스팅",
+        "잔",
+        "도구",
+        "향"
+      ],
+      "related": [
+        "how-to-add-water",
+        "peat",
+        "single-cask-vs-cask-strength",
+        "ice-ball-vs-crushed",
+        "whisky-legs-tears",
+        "highball-science"
+      ],
+      "cover": "glencairn-vs-rocks-glass/assets/cover-glencairn-vs-rocks-glass.webp"
+    },
+    {
+      "id": "bottle-aging",
+      "eyebrow": "CRAFT · 숙성",
+      "group": "숙성·오크통",
+      "title": "병 속에서도 위스키는 숙성될까? — 올드보틀 이펙트의 진실",
+      "subtitle": "병입하는 순간 멈추는 숙성 시계",
+      "path": "bottle-aging/",
+      "tags": [
+        "숙성",
+        "병입",
+        "올드보틀",
+        "과학"
+      ],
+      "related": [
+        "ep07",
+        "devils-cut",
+        "nas-vs-age",
+        "chill-filtration",
+        "three-year-rule",
+        "whisky-color"
+      ],
+      "cover": "bottle-aging/assets/cover-bottle-aging.webp"
+    },
+    {
+      "id": "prohibition",
+      "eyebrow": "CULTURE · 역사",
+      "group": "역사·문화",
+      "title": "금주법 시대, 위스키를 마시는 건 불법이었을까?",
+      "subtitle": "금지된 건 마시기가 아니었다",
+      "path": "prohibition/",
+      "tags": [
+        "역사",
+        "금주법",
+        "미국",
+        "법규"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "bourbon-vs-scotch",
+        "irish-whiskey",
+        "water-of-life",
+        "bottled-in-bond",
+        "tennessee-whiskey",
+        "old-fashioned-history"
+      ],
+      "cover": "prohibition/assets/cover-prohibition.webp"
+    },
+    {
+      "id": "what-is-bourbon",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "버번 위스키의 진짜 조건 — 꼭 켄터키에서만 만들어야 할까?",
+      "subtitle": "켄터키가 아니어도 버번이다",
+      "path": "what-is-bourbon/",
+      "tags": [
+        "버번",
+        "법규",
+        "미국",
+        "제조"
+      ],
+      "related": [
+        "bourbon-vs-scotch",
+        "sherry-vs-bourbon",
+        "prohibition",
+        "three-year-rule",
+        "japanese-whisky",
+        "rye-whiskey",
+        "bottled-in-bond",
+        "tennessee-whiskey",
+        "cask-finish",
+        "barrel-char-vs-toast",
+        "old-fashioned-history",
+        "proof-vs-abv",
+        "grain-and-mashbill"
+      ],
+      "cover": "what-is-bourbon/assets/cover-what-is-bourbon.webp"
+    },
+    {
+      "id": "what-is-scotch",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "스카치 위스키의 조건 — 스코틀랜드가 지키는 다섯 숫자",
+      "subtitle": "스카치라는 이름을 얻는 다섯 숫자",
+      "path": "what-is-scotch/",
+      "tags": [
+        "스카치",
+        "스코틀랜드",
+        "법규",
+        "역사"
+      ],
+      "related": [
+        "three-year-rule",
+        "scotch-regions",
+        "single-malt-vs-blended",
+        "bourbon-vs-scotch",
+        "what-is-bourbon",
+        "cask-finish",
+        "canadian-whisky",
+        "proof-vs-abv",
+        "single-grain-whisky",
+        "blend-recipe-history"
+      ],
+      "cover": "what-is-scotch/assets/cover-what-is-scotch.webp"
+    },
+    {
+      "id": "rye-whiskey",
+      "eyebrow": "CRAFT · 법규",
+      "group": "지역·종류",
+      "title": "라이 위스키란? — 호밀 51%, 미국과 캐나다가 다른 이유",
+      "subtitle": "같은 '라이', 다른 법",
+      "path": "rye-whiskey/",
+      "tags": [
+        "라이",
+        "호밀",
+        "법규",
+        "미국",
+        "캐나다"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "bottled-in-bond",
+        "bourbon-vs-scotch",
+        "prohibition",
+        "tennessee-whiskey",
+        "canadian-whisky",
+        "old-fashioned-history",
+        "proof-vs-abv",
+        "grain-and-mashbill"
+      ],
+      "cover": "rye-whiskey/assets/cover-rye-whiskey.webp"
+    },
+    {
+      "id": "bottled-in-bond",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "병입 보증(Bottled-in-Bond)이란? — 100프루프, 4년, 한 증류소의 약속",
+      "subtitle": "라벨의 'Bottled in Bond'가 보증하는 것",
+      "path": "bottled-in-bond/",
+      "tags": [
+        "병입",
+        "법규",
+        "미국",
+        "역사"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "rye-whiskey",
+        "prohibition",
+        "three-year-rule",
+        "tennessee-whiskey",
+        "cask-finish",
+        "old-fashioned-history",
+        "proof-vs-abv"
+      ],
+      "cover": "bottled-in-bond/assets/cover-bottled-in-bond.webp"
+    },
+    {
+      "id": "tennessee-whiskey",
+      "eyebrow": "CRAFT · 법규",
+      "group": "라벨·법규",
+      "title": "테네시 위스키와 링컨 카운티 공정 — 버번과 진짜 뭐가 다를까?",
+      "subtitle": "다른 건 숯 한 겹뿐",
+      "path": "tennessee-whiskey/",
+      "tags": [
+        "테네시",
+        "버번",
+        "링컨카운티",
+        "법규",
+        "미국"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "bourbon-vs-scotch",
+        "rye-whiskey",
+        "bottled-in-bond",
+        "prohibition",
+        "barrel-char-vs-toast",
+        "proof-vs-abv",
+        "grain-and-mashbill"
+      ],
+      "cover": "tennessee-whiskey/assets/cover-tennessee-whiskey.webp"
+    },
+    {
+      "id": "canadian-whisky",
+      "eyebrow": "CRAFT · 법규",
+      "group": "지역·종류",
+      "title": "캐나디안 위스키 — 왜 ‘라이’라고 적혀 있어도 호밀이 적을까?",
+      "subtitle": "라이 이름표, 호밀은 필수가 아니다",
+      "path": "canadian-whisky/",
+      "tags": [
+        "캐나다",
+        "라이",
+        "법규",
+        "블렌딩",
+        "가향"
+      ],
+      "related": [
+        "rye-whiskey",
+        "what-is-bourbon",
+        "what-is-scotch",
+        "three-year-rule",
+        "single-malt-vs-blended",
+        "barrel-char-vs-toast",
+        "proof-vs-abv",
+        "single-grain-whisky"
+      ],
+      "cover": "canadian-whisky/assets/cover-canadian-whisky.webp"
+    },
+    {
+      "id": "cask-finish",
+      "eyebrow": "CRAFT · 숙성",
+      "group": "숙성·오크통",
+      "title": "캐스크 피니시(Cask Finish)란? — 숙성 끝에 잠깐 옮겨 담은 통의 마법",
+      "subtitle": "마지막 한 통이 향을 바꾼다",
+      "path": "cask-finish/",
+      "tags": [
+        "숙성",
+        "오크통",
+        "피니시",
+        "셰리",
+        "버번"
+      ],
+      "related": [
+        "sherry-vs-bourbon",
+        "whisky-color",
+        "devils-cut",
+        "what-is-scotch",
+        "what-is-bourbon",
+        "barrel-char-vs-toast",
+        "single-grain-whisky"
+      ],
+      "cover": "cask-finish/assets/cover-cask-finish.webp"
+    },
+    {
+      "id": "barrel-char-vs-toast",
+      "eyebrow": "CRAFT · 오크통",
+      "group": "숙성·오크통",
+      "title": "오크통 차링 vs 토스팅 — 검게 굽는 통과 노릇하게 굽는 통",
+      "subtitle": "숯층은 거르고, 향은 그 아래에서",
+      "path": "barrel-char-vs-toast/",
+      "tags": [
+        "오크통",
+        "차링",
+        "토스팅",
+        "숯",
+        "바닐린"
+      ],
+      "related": [
+        "whisky-color",
+        "cask-finish",
+        "what-is-bourbon",
+        "sherry-vs-bourbon",
+        "devils-cut"
+      ],
+      "cover": "barrel-char-vs-toast/assets/cover-barrel-char-vs-toast.webp"
+    },
+    {
+      "id": "whisky-legs-tears",
+      "eyebrow": "CRAFT · 테이스팅",
+      "group": "제조·과학",
+      "title": "위스키 다리(눈물)는 도수의 증거일까? — 잔벽을 오르는 표면장력",
+      "subtitle": "다리는 먼저 위로 올라간다",
+      "path": "whisky-legs-tears/",
+      "tags": [
+        "다리",
+        "눈물",
+        "표면장력",
+        "마랑고니",
+        "테이스팅"
+      ],
+      "related": [
+        "glencairn-vs-rocks-glass",
+        "how-to-add-water",
+        "chill-filtration",
+        "ice-ball-vs-crushed",
+        "single-cask-vs-cask-strength",
+        "highball-science"
+      ],
+      "cover": "whisky-legs-tears/assets/cover-whisky-legs-tears.webp"
+    },
+    {
+      "id": "old-fashioned-history",
+      "eyebrow": "CRAFT · 역사",
+      "group": "역사·문화",
+      "title": "올드 패션드(Old Fashioned) — '칵테일'이라는 말이 태어난 자리",
+      "subtitle": "'예전 방식으로'라고 주문한 술",
+      "path": "old-fashioned-history/",
+      "tags": [
+        "올드패션드",
+        "칵테일",
+        "역사",
+        "비터스",
+        "미국"
+      ],
+      "related": [
+        "prohibition",
+        "what-is-bourbon",
+        "rye-whiskey",
+        "water-of-life",
+        "whisky-vs-whiskey"
+      ],
+      "cover": "old-fashioned-history/assets/cover-old-fashioned-history.webp"
+    },
+    {
+      "id": "proof-vs-abv",
+      "eyebrow": "CRAFT · 라벨",
+      "group": "라벨·법규",
+      "title": "100프루프는 50도일까, 57도일까? — 프루프와 ABV, 같은 도수를 재는 두 자",
+      "subtitle": "같은 도수, 다른 잣대",
+      "path": "proof-vs-abv/",
+      "tags": [
+        "프루프",
+        "ABV",
+        "도수",
+        "라벨",
+        "미국",
+        "영국"
+      ],
+      "related": [
+        "bottled-in-bond",
+        "single-cask-vs-cask-strength",
+        "what-is-bourbon",
+        "what-is-scotch",
+        "canadian-whisky",
+        "how-to-read-whisky-label"
+      ],
+      "cover": "proof-vs-abv/assets/cover-proof-vs-abv.webp"
+    },
+    {
+      "id": "highball-science",
+      "eyebrow": "CRAFT · 과학",
+      "group": "제조·과학",
+      "title": "하이볼의 과학 — 탄산은 왜 금방 빠질까?",
+      "subtitle": "차갑게, 1 대 4로, 조용히",
+      "path": "highball-science/",
+      "tags": [
+        "하이볼",
+        "탄산",
+        "이산화탄소",
+        "기핵",
+        "일본"
+      ],
+      "related": [
+        "how-to-add-water",
+        "ice-ball-vs-crushed",
+        "glencairn-vs-rocks-glass",
+        "chill-filtration",
+        "whisky-legs-tears"
+      ],
+      "cover": "highball-science/assets/cover-highball-science.webp"
+    },
+    {
+      "id": "single-grain-whisky",
+      "eyebrow": "CRAFT · 용어",
+      "group": "지역·종류",
+      "title": "싱글 그레인 위스키란? — 이름은 낯설어도 블렌드의 심장",
+      "subtitle": "한 증류소에서 나온 그레인 위스키",
+      "path": "single-grain-whisky/",
+      "tags": [
+        "싱글그레인",
+        "그레인",
+        "컬럼스틸",
+        "블렌디드",
+        "스카치"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "what-is-scotch",
+        "canadian-whisky",
+        "cask-finish",
+        "irish-whiskey",
+        "blend-recipe-history",
+        "grain-and-mashbill"
+      ],
+      "cover": "single-grain-whisky/assets/cover-single-grain-whisky.webp"
+    },
+    {
+      "id": "how-to-read-whisky-label",
+      "eyebrow": "CRAFT · 라벨",
+      "group": "라벨·법규",
+      "title": "위스키 라벨 읽는 법 — 종류·나이·지역·통·도수, 다섯 칸",
+      "subtitle": "라벨에서 먼저 볼 다섯 칸",
+      "path": "how-to-read-whisky-label/",
+      "tags": [
+        "라벨",
+        "나이",
+        "NAS",
+        "산지",
+        "도수"
+      ],
+      "related": [
+        "nas-vs-age",
+        "scotch-regions",
+        "single-cask-vs-cask-strength",
+        "proof-vs-abv",
+        "single-malt-vs-blended"
+      ],
+      "cover": "how-to-read-whisky-label/assets/cover-how-to-read-whisky-label.webp"
+    },
+    {
+      "id": "blend-recipe-history",
+      "eyebrow": "CRAFT · 역사",
+      "group": "역사·문화",
+      "title": "블렌디드 위스키 레시피의 역사 — 식료품점 주인은 왜 위스키를 섞었을까?",
+      "subtitle": "식료품점에서 시작된 한 병",
+      "path": "blend-recipe-history/",
+      "tags": [
+        "블렌딩",
+        "역사",
+        "블렌디드",
+        "스코틀랜드",
+        "주류법"
+      ],
+      "related": [
+        "single-malt-vs-blended",
+        "single-grain-whisky",
+        "what-is-scotch",
+        "irish-whiskey",
+        "water-of-life"
+      ],
+      "cover": "blend-recipe-history/assets/cover-blend-recipe-history.webp"
+    },
+    {
+      "id": "grain-and-mashbill",
+      "eyebrow": "CRAFT · 제조",
+      "group": "제조·과학",
+      "title": "위스키 매시빌이란? — 보리·옥수수·호밀·밀이 만드는 차이",
+      "subtitle": "곡물 비율표를 읽는 법",
+      "path": "grain-and-mashbill/",
+      "tags": [
+        "매시빌",
+        "곡물",
+        "옥수수",
+        "호밀",
+        "밀",
+        "보리"
+      ],
+      "related": [
+        "what-is-bourbon",
+        "rye-whiskey",
+        "bourbon-vs-scotch",
+        "tennessee-whiskey",
+        "single-grain-whisky"
+      ],
+      "cover": "grain-and-mashbill/assets/cover-grain-and-mashbill.webp"
+    }
+  ]
+}
